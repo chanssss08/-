@@ -1,0 +1,336 @@
+{
+  "status": "AUDIT_ONLY_NO_AUTO_JOIN",
+  "warning": "Candidates are diagnostic only. No candidate is joined to results or used by backtests.",
+  "results_dataset": "openfootball_2018_2025.jsonl",
+  "xg_dataset": "understat_xg_2018_2026.jsonl",
+  "result_rows": 14285,
+  "xg_rows": 14630,
+  "exact_unique_matches": 14266,
+  "unmatched_result_rows": 19,
+  "duplicate_xg_keys": 0,
+  "duplicate_result_keys": 0,
+  "unmatched_class_counts": {
+    "unique_date_offset_candidate": 16,
+    "unresolved": 3
+  },
+  "unmatched_candidates": [
+    {
+      "result_match_id": "openfootball:2021-22:fr.1:2022-02-01:Olympique Lyonnais:Olympique Marseille",
+      "league": "france_ligue_1",
+      "date": "2022-02-01",
+      "home_team": "Olympique Lyonnais",
+      "away_team": "Olympique Marseille",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "france_ligue_1",
+          "date": "2022-02-02",
+          "home_team": "Lyon",
+          "away_team": "Marseille",
+          "date_offset_days": 1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2021-22:es.1:2022-05-14:RCD Espanyol de Barcelona:Valencia CF",
+      "league": "spain_la_liga",
+      "date": "2022-05-14",
+      "home_team": "RCD Espanyol de Barcelona",
+      "away_team": "Valencia CF",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "spain_la_liga",
+          "date": "2022-05-15",
+          "home_team": "Espanyol",
+          "away_team": "Valencia",
+          "date_offset_days": 1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2022-23:fr.1:2023-04-28:RC Strasbourg:Olympique Lyonnais",
+      "league": "france_ligue_1",
+      "date": "2023-04-28",
+      "home_team": "RC Strasbourg",
+      "away_team": "Olympique Lyonnais",
+      "category": "unresolved",
+      "date_offset_candidates": [],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2023-24:fr.1:2023-08-11:OGC Nice:Lille OSC",
+      "league": "france_ligue_1",
+      "date": "2023-08-11",
+      "home_team": "OGC Nice",
+      "away_team": "Lille OSC",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "france_ligue_1",
+          "date": "2023-08-12",
+          "home_team": "Nice",
+          "away_team": "Lille",
+          "date_offset_days": 1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2023-24:fr.1:2023-08-13:Stade Brestois 29:Racing Club de Lens",
+      "league": "france_ligue_1",
+      "date": "2023-08-13",
+      "home_team": "Stade Brestois 29",
+      "away_team": "Racing Club de Lens",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "france_ligue_1",
+          "date": "2023-08-12",
+          "home_team": "Brest",
+          "away_team": "Lens",
+          "date_offset_days": -1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2023-24:es.1:2023-12-11:Granada CF:Athletic Club",
+      "league": "spain_la_liga",
+      "date": "2023-12-11",
+      "home_team": "Granada CF",
+      "away_team": "Athletic Club",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "spain_la_liga",
+          "date": "2023-12-12",
+          "home_team": "Granada",
+          "away_team": "Athletic Club",
+          "date_offset_days": 1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2023-24:it.1:2024-04-25:Udinese Calcio:AS Roma",
+      "league": "italy_serie_a",
+      "date": "2024-04-25",
+      "home_team": "Udinese Calcio",
+      "away_team": "AS Roma",
+      "category": "unresolved",
+      "date_offset_candidates": [],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2023-24:it.1:2024-05-23:Cagliari Calcio:ACF Fiorentina",
+      "league": "italy_serie_a",
+      "date": "2024-05-23",
+      "home_team": "Cagliari Calcio",
+      "away_team": "ACF Fiorentina",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "italy_serie_a",
+          "date": "2024-05-24",
+          "home_team": "Cagliari",
+          "away_team": "Fiorentina",
+          "date_offset_days": 1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2024-25:de.1:2024-11-29:FC St. Pauli 1910:Holstein Kiel",
+      "league": "germany_bundesliga",
+      "date": "2024-11-29",
+      "home_team": "FC St. Pauli 1910",
+      "away_team": "Holstein Kiel",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "germany_bundesliga",
+          "date": "2024-11-30",
+          "home_team": "St. Pauli",
+          "away_team": "Holstein Kiel",
+          "date_offset_days": 1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2024-25:it.1:2025-05-17:Genoa CFC:Atalanta BC",
+      "league": "italy_serie_a",
+      "date": "2025-05-17",
+      "home_team": "Genoa CFC",
+      "away_team": "Atalanta BC",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "italy_serie_a",
+          "date": "2025-05-18",
+          "home_team": "Genoa",
+          "away_team": "Atalanta",
+          "date_offset_days": 1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2025-26:es.1:2025-09-30:Valencia CF:Real Oviedo",
+      "league": "spain_la_liga",
+      "date": "2025-09-30",
+      "home_team": "Valencia CF",
+      "away_team": "Real Oviedo",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "spain_la_liga",
+          "date": "2025-09-29",
+          "home_team": "Valencia",
+          "away_team": "Real Oviedo",
+          "date_offset_days": -1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2025-26:fr.1:2026-02-06:FC Metz:Lille OSC",
+      "league": "france_ligue_1",
+      "date": "2026-02-06",
+      "home_team": "FC Metz",
+      "away_team": "Lille OSC",
+      "category": "unresolved",
+      "date_offset_candidates": [],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2025-26:fr.1:2026-02-07:FC Nantes:Olympique Lyonnais",
+      "league": "france_ligue_1",
+      "date": "2026-02-07",
+      "home_team": "FC Nantes",
+      "away_team": "Olympique Lyonnais",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "france_ligue_1",
+          "date": "2026-02-08",
+          "home_team": "Nantes",
+          "away_team": "Lyon",
+          "date_offset_days": 1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2025-26:fr.1:2026-02-07:Racing Club de Lens:Stade Rennais FC 1901",
+      "league": "france_ligue_1",
+      "date": "2026-02-07",
+      "home_team": "Racing Club de Lens",
+      "away_team": "Stade Rennais FC 1901",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "france_ligue_1",
+          "date": "2026-02-08",
+          "home_team": "Lens",
+          "away_team": "Rennes",
+          "date_offset_days": 1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2025-26:fr.1:2026-02-07:Stade Brestois 29:FC Lorient",
+      "league": "france_ligue_1",
+      "date": "2026-02-07",
+      "home_team": "Stade Brestois 29",
+      "away_team": "FC Lorient",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "france_ligue_1",
+          "date": "2026-02-08",
+          "home_team": "Brest",
+          "away_team": "Lorient",
+          "date_offset_days": 1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2025-26:fr.1:2026-05-02:FC Metz:AS Monaco FC",
+      "league": "france_ligue_1",
+      "date": "2026-05-02",
+      "home_team": "FC Metz",
+      "away_team": "AS Monaco FC",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "france_ligue_1",
+          "date": "2026-05-03",
+          "home_team": "Metz",
+          "away_team": "Monaco",
+          "date_offset_days": 1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2025-26:fr.1:2026-05-02:FC Nantes:Olympique de Marseille",
+      "league": "france_ligue_1",
+      "date": "2026-05-02",
+      "home_team": "FC Nantes",
+      "away_team": "Olympique de Marseille",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "france_ligue_1",
+          "date": "2026-05-03",
+          "home_team": "Nantes",
+          "away_team": "Marseille",
+          "date_offset_days": 1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2025-26:fr.1:2026-05-02:OGC Nice:Racing Club de Lens",
+      "league": "france_ligue_1",
+      "date": "2026-05-02",
+      "home_team": "OGC Nice",
+      "away_team": "Racing Club de Lens",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "france_ligue_1",
+          "date": "2026-05-03",
+          "home_team": "Nice",
+          "away_team": "Lens",
+          "date_offset_days": 1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    },
+    {
+      "result_match_id": "openfootball:2025-26:fr.1:2026-05-02:Paris Saint-Germain FC:FC Lorient",
+      "league": "france_ligue_1",
+      "date": "2026-05-02",
+      "home_team": "Paris Saint-Germain FC",
+      "away_team": "FC Lorient",
+      "category": "unique_date_offset_candidate",
+      "date_offset_candidates": [
+        {
+          "league": "france_ligue_1",
+          "date": "2026-05-03",
+          "home_team": "Paris Saint Germain",
+          "away_team": "Lorient",
+          "date_offset_days": 1
+        }
+      ],
+      "same_date_team_name_candidates": []
+    }
+  ]
+}

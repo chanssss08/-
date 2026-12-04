@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "status": "M100_P30_EIGHT_MATCH_POSTMATCH_GOAL_SHAPE_CHECK_RESEARCH_ONLY",
+  "source_review_blob_sha": "1d68e8f0ab5a43946b129370b5b5053c8fb3afec",
+  "source_review_path": "data/matches/reviews/m100_chat_postmatch_2026_11_16_001_008_verified.json",
+  "scope": "Eight actual UEFA matchday-6 scores, not eight verified original prematch score matrices",
+  "match_count": 8,
+  "actual_counts": {
+    "over_2_5": 6,
+    "btts_yes": 2,
+    "over_2_5_without_btts": 4,
+    "one_sided_3plus": 4,
+    "one_sided_5plus": 1,
+    "home_wins_by_3plus": 3,
+    "away_wins_by_3plus": 1
+  },
+  "records": [
+    {
+      "match_number": "001",
+      "final_score": "1-0",
+      "total_goals": 1,
+      "over_2_5": false,
+      "btts_yes": false,
+      "over_2_5_without_btts": false,
+      "one_sided_3plus": false,
+      "one_sided_5plus": false,
+      "home_wins_by_3plus": false,
+      "away_wins_by_3plus": false
+    },
+    {
+      "match_number": "002",
+      "final_score": "2-2",
+      "total_goals": 4,
+      "over_2_5": true,
+      "btts_yes": true,
+      "over_2_5_without_btts": false,
+      "one_sided_3plus": false,
+      "one_sided_5plus": false,
+      "home_wins_by_3plus": false,
+      "away_wins_by_3plus": false
+    },
+    {
+      "match_number": "003",
+      "final_score": "2-1",
+      "total_goals": 3,
+      "over_2_5": true,
+      "btts_yes": true,
+      "over_2_5_without_btts": false,
+      "one_sided_3plus": false,
+      "one_sided_5plus": false,
+      "home_wins_by_3plus": false,
+      "away_wins_by_3plus": false
+    },
+    {
+      "match_number": "004",
+      "final_score": "3-0",
+      "total_goals": 3,
+      "over_2_5": true,
+      "btts_yes": false,
+      "over_2_5_without_btts": true,
+      "one_sided_3plus": true,
+      "one_sided_5plus": false,
+      "home_wins_by_3plus": true,
+      "away_wins_by_3plus": false
+    },
+    {
+      "match_number": "005",
+      "final_score": "4-0",
+      "total_goals": 4,
+      "over_2_5": true,
+      "btts_yes": false,
+      "over_2_5_without_btts": true,
+      "one_sided_3plus": true,
+      "one_sided_5plus": false,
+      "home_wins_by_3plus": true,
+      "away_wins_by_3plus": false
+    },
+    {
+      "match_number": "006",
+      "final_score": "5-0",
+      "total_goals": 5,
+      "over_2_5": true,
+      "btts_yes": false,
+      "over_2_5_without_btts": true,
+      "one_sided_3plus": true,
+      "one_sided_5plus": true,
+      "home_wins_by_3plus": true,
+      "away_wins_by_3plus": false
+    },
+    {
+      "match_number": "007",
+      "final_score": "0-3",
+      "total_goals": 3,
+      "over_2_5": true,
+      "btts_yes": false,
+      "over_2_5_without_btts": true,
+      "one_sided_3plus": true,
+      "one_sided_5plus": false,
+      "home_wins_by_3plus": false,
+      "away_wins_by_3plus": true
+    },
+    {
+      "match_number": "008",
+      "final_score": "1-0",
+      "total_goals": 1,
+      "over_2_5": false,
+      "btts_yes": false,
+      "over_2_5_without_btts": false,
+      "one_sided_3plus": false,
+      "one_sided_5plus": false,
+      "home_wins_by_3plus": false,
+      "away_wins_by_3plus": false
+    }
+  ],
+  "critical_observations": [
+    "Four of the eight matches finished Over 2.5 with BTTS No.",
+    "One-sided 3+ results were 3-0, 4-0, 5-0 and 0-3.",
+    "These eight retrospective outcomes are too few for reweighting, fitting or production accuracy claims."
+  ],
+  "prediction_calibration_performed": false,
+  "source_prematch_timestamps_authenticated": false,
+  "all_historical_archive_replay_completed": false,
+  "model_weights_changed": false,
+  "production_ready": false,
+  "selection_recommendation": "NO_CALL"
+}

@@ -1,0 +1,514 @@
+{
+  "status": "CALENDAR_ABLATION_DIAGNOSTIC_NOT_AUTHENTICATED",
+  "model": "M100_HISTORICAL_XG_V1",
+  "source_project": "Understat",
+  "total_archive_rows": 14630,
+  "evaluated_matches": 13571,
+  "skipped": {
+    "insufficient_prior_history": 1059
+  },
+  "candidates": [
+    "full_xg",
+    "league_only",
+    "attack_only",
+    "defence_only",
+    "neutralize_league_venue_rate"
+  ],
+  "overall": {
+    "full_xg": {
+      "matches": 13571,
+      "log_loss": 1.009147,
+      "brier": 0.602801,
+      "top_choice_accuracy": 0.506595
+    },
+    "league_only": {
+      "matches": 13571,
+      "log_loss": 1.073332,
+      "brier": 0.649555,
+      "top_choice_accuracy": 0.434087
+    },
+    "attack_only": {
+      "matches": 13571,
+      "log_loss": 1.027449,
+      "brier": 0.615808,
+      "top_choice_accuracy": 0.489352
+    },
+    "defence_only": {
+      "matches": 13571,
+      "log_loss": 1.044427,
+      "brier": 0.628094,
+      "top_choice_accuracy": 0.475204
+    },
+    "neutralize_league_venue_rate": {
+      "matches": 13571,
+      "log_loss": 1.019578,
+      "brier": 0.609996,
+      "top_choice_accuracy": 0.504237
+    }
+  },
+  "by_season": {
+    "2018": {
+      "full_xg": {
+        "matches": 1319,
+        "log_loss": 1.004747,
+        "brier": 0.599707,
+        "top_choice_accuracy": 0.517058
+      },
+      "league_only": {
+        "matches": 1319,
+        "log_loss": 1.06555,
+        "brier": 0.643859,
+        "top_choice_accuracy": 0.457923
+      },
+      "attack_only": {
+        "matches": 1319,
+        "log_loss": 1.024493,
+        "brier": 0.613763,
+        "top_choice_accuracy": 0.49583
+      },
+      "defence_only": {
+        "matches": 1319,
+        "log_loss": 1.038491,
+        "brier": 0.624048,
+        "top_choice_accuracy": 0.484458
+      },
+      "neutralize_league_venue_rate": {
+        "matches": 1319,
+        "log_loss": 1.023334,
+        "brier": 0.612687,
+        "top_choice_accuracy": 0.495072
+      }
+    },
+    "2019": {
+      "full_xg": {
+        "matches": 1590,
+        "log_loss": 1.009038,
+        "brier": 0.603209,
+        "top_choice_accuracy": 0.50566
+      },
+      "league_only": {
+        "matches": 1590,
+        "log_loss": 1.068198,
+        "brier": 0.646189,
+        "top_choice_accuracy": 0.442138
+      },
+      "attack_only": {
+        "matches": 1590,
+        "log_loss": 1.027556,
+        "brier": 0.616209,
+        "top_choice_accuracy": 0.48805
+      },
+      "defence_only": {
+        "matches": 1590,
+        "log_loss": 1.040192,
+        "brier": 0.625764,
+        "top_choice_accuracy": 0.479874
+      },
+      "neutralize_league_venue_rate": {
+        "matches": 1590,
+        "log_loss": 1.022649,
+        "brier": 0.612754,
+        "top_choice_accuracy": 0.503774
+      }
+    },
+    "2020": {
+      "full_xg": {
+        "matches": 1728,
+        "log_loss": 1.016178,
+        "brier": 0.607463,
+        "top_choice_accuracy": 0.493056
+      },
+      "league_only": {
+        "matches": 1728,
+        "log_loss": 1.0855,
+        "brier": 0.658423,
+        "top_choice_accuracy": 0.40162
+      },
+      "attack_only": {
+        "matches": 1728,
+        "log_loss": 1.034964,
+        "brier": 0.621192,
+        "top_choice_accuracy": 0.479745
+      },
+      "defence_only": {
+        "matches": 1728,
+        "log_loss": 1.055368,
+        "brier": 0.635813,
+        "top_choice_accuracy": 0.458912
+      },
+      "neutralize_league_venue_rate": {
+        "matches": 1728,
+        "log_loss": 1.023897,
+        "brier": 0.613226,
+        "top_choice_accuracy": 0.505787
+      }
+    },
+    "2021": {
+      "full_xg": {
+        "matches": 1759,
+        "log_loss": 1.013427,
+        "brier": 0.605479,
+        "top_choice_accuracy": 0.504832
+      },
+      "league_only": {
+        "matches": 1759,
+        "log_loss": 1.076853,
+        "brier": 0.651976,
+        "top_choice_accuracy": 0.426379
+      },
+      "attack_only": {
+        "matches": 1759,
+        "log_loss": 1.031034,
+        "brier": 0.618288,
+        "top_choice_accuracy": 0.494031
+      },
+      "defence_only": {
+        "matches": 1759,
+        "log_loss": 1.047884,
+        "brier": 0.630076,
+        "top_choice_accuracy": 0.477544
+      },
+      "neutralize_league_venue_rate": {
+        "matches": 1759,
+        "log_loss": 1.023672,
+        "brier": 0.613003,
+        "top_choice_accuracy": 0.49062
+      }
+    },
+    "2022": {
+      "full_xg": {
+        "matches": 1766,
+        "log_loss": 1.010853,
+        "brier": 0.604398,
+        "top_choice_accuracy": 0.500566
+      },
+      "league_only": {
+        "matches": 1766,
+        "log_loss": 1.064354,
+        "brier": 0.64307,
+        "top_choice_accuracy": 0.456965
+      },
+      "attack_only": {
+        "matches": 1766,
+        "log_loss": 1.022195,
+        "brier": 0.612373,
+        "top_choice_accuracy": 0.496602
+      },
+      "defence_only": {
+        "matches": 1766,
+        "log_loss": 1.040317,
+        "brier": 0.624971,
+        "top_choice_accuracy": 0.487542
+      },
+      "neutralize_league_venue_rate": {
+        "matches": 1766,
+        "log_loss": 1.024948,
+        "brier": 0.614351,
+        "top_choice_accuracy": 0.494904
+      }
+    },
+    "2023": {
+      "full_xg": {
+        "matches": 1702,
+        "log_loss": 1.005605,
+        "brier": 0.600472,
+        "top_choice_accuracy": 0.505288
+      },
+      "league_only": {
+        "matches": 1702,
+        "log_loss": 1.078159,
+        "brier": 0.652604,
+        "top_choice_accuracy": 0.429495
+      },
+      "attack_only": {
+        "matches": 1702,
+        "log_loss": 1.028098,
+        "brier": 0.616181,
+        "top_choice_accuracy": 0.480024
+      },
+      "defence_only": {
+        "matches": 1702,
+        "log_loss": 1.044892,
+        "brier": 0.628159,
+        "top_choice_accuracy": 0.465335
+      },
+      "neutralize_league_venue_rate": {
+        "matches": 1702,
+        "log_loss": 1.007874,
+        "brier": 0.600808,
+        "top_choice_accuracy": 0.515276
+      }
+    },
+    "2024": {
+      "full_xg": {
+        "matches": 1712,
+        "log_loss": 0.998759,
+        "brier": 0.595457,
+        "top_choice_accuracy": 0.518107
+      },
+      "league_only": {
+        "matches": 1712,
+        "log_loss": 1.077301,
+        "brier": 0.652634,
+        "top_choice_accuracy": 0.421729
+      },
+      "attack_only": {
+        "matches": 1712,
+        "log_loss": 1.026431,
+        "brier": 0.614872,
+        "top_choice_accuracy": 0.492407
+      },
+      "defence_only": {
+        "matches": 1712,
+        "log_loss": 1.038244,
+        "brier": 0.624031,
+        "top_choice_accuracy": 0.482477
+      },
+      "neutralize_league_venue_rate": {
+        "matches": 1712,
+        "log_loss": 1.004353,
+        "brier": 0.598912,
+        "top_choice_accuracy": 0.525701
+      }
+    },
+    "2025": {
+      "full_xg": {
+        "matches": 1702,
+        "log_loss": 1.016867,
+        "brier": 0.607717,
+        "top_choice_accuracy": 0.506463
+      },
+      "league_only": {
+        "matches": 1702,
+        "log_loss": 1.070144,
+        "brier": 0.647112,
+        "top_choice_accuracy": 0.440658
+      },
+      "attack_only": {
+        "matches": 1702,
+        "log_loss": 1.026794,
+        "brier": 0.614842,
+        "top_choice_accuracy": 0.487662
+      },
+      "defence_only": {
+        "matches": 1702,
+        "log_loss": 1.050462,
+        "brier": 0.632113,
+        "top_choice_accuracy": 0.463572
+      },
+      "neutralize_league_venue_rate": {
+        "matches": 1702,
+        "log_loss": 1.030662,
+        "brier": 0.617509,
+        "top_choice_accuracy": 0.499412
+      }
+    },
+    "2026": {
+      "full_xg": {
+        "matches": 293,
+        "log_loss": 0.988518,
+        "brier": 0.589218,
+        "top_choice_accuracy": 0.532423
+      },
+      "league_only": {
+        "matches": 293,
+        "log_loss": 1.064727,
+        "brier": 0.644216,
+        "top_choice_accuracy": 0.443686
+      },
+      "attack_only": {
+        "matches": 293,
+        "log_loss": 1.011976,
+        "brier": 0.60583,
+        "top_choice_accuracy": 0.498294
+      },
+      "defence_only": {
+        "matches": 293,
+        "log_loss": 1.031987,
+        "brier": 0.62035,
+        "top_choice_accuracy": 0.498294
+      },
+      "neutralize_league_venue_rate": {
+        "matches": 293,
+        "log_loss": 0.996168,
+        "brier": 0.59406,
+        "top_choice_accuracy": 0.515358
+      }
+    }
+  },
+  "by_league": {
+    "england_premier_league": {
+      "full_xg": {
+        "matches": 2896,
+        "log_loss": 0.992757,
+        "brier": 0.590817,
+        "top_choice_accuracy": 0.530041
+      },
+      "league_only": {
+        "matches": 2896,
+        "log_loss": 1.066847,
+        "brier": 0.645636,
+        "top_choice_accuracy": 0.439572
+      },
+      "attack_only": {
+        "matches": 2896,
+        "log_loss": 1.018157,
+        "brier": 0.609149,
+        "top_choice_accuracy": 0.507597
+      },
+      "defence_only": {
+        "matches": 2896,
+        "log_loss": 1.028418,
+        "brier": 0.616966,
+        "top_choice_accuracy": 0.502072
+      },
+      "neutralize_league_venue_rate": {
+        "matches": 2896,
+        "log_loss": 1.000047,
+        "brier": 0.595942,
+        "top_choice_accuracy": 0.529351
+      }
+    },
+    "france_ligue_1": {
+      "full_xg": {
+        "matches": 2571,
+        "log_loss": 1.019668,
+        "brier": 0.610963,
+        "top_choice_accuracy": 0.48697
+      },
+      "league_only": {
+        "matches": 2571,
+        "log_loss": 1.073635,
+        "brier": 0.649881,
+        "top_choice_accuracy": 0.431739
+      },
+      "attack_only": {
+        "matches": 2571,
+        "log_loss": 1.032392,
+        "brier": 0.619982,
+        "top_choice_accuracy": 0.478802
+      },
+      "defence_only": {
+        "matches": 2571,
+        "log_loss": 1.051119,
+        "brier": 0.633203,
+        "top_choice_accuracy": 0.465578
+      },
+      "neutralize_league_venue_rate": {
+        "matches": 2571,
+        "log_loss": 1.030733,
+        "brier": 0.618951,
+        "top_choice_accuracy": 0.493971
+      }
+    },
+    "germany_bundesliga": {
+      "full_xg": {
+        "matches": 2295,
+        "log_loss": 1.014577,
+        "brier": 0.606425,
+        "top_choice_accuracy": 0.498475
+      },
+      "league_only": {
+        "matches": 2295,
+        "log_loss": 1.074985,
+        "brier": 0.650737,
+        "top_choice_accuracy": 0.433115
+      },
+      "attack_only": {
+        "matches": 2295,
+        "log_loss": 1.029983,
+        "brier": 0.617212,
+        "top_choice_accuracy": 0.485403
+      },
+      "defence_only": {
+        "matches": 2295,
+        "log_loss": 1.047748,
+        "brier": 0.630554,
+        "top_choice_accuracy": 0.472331
+      },
+      "neutralize_league_venue_rate": {
+        "matches": 2295,
+        "log_loss": 1.021065,
+        "brier": 0.610563,
+        "top_choice_accuracy": 0.499346
+      }
+    },
+    "italy_serie_a": {
+      "full_xg": {
+        "matches": 2893,
+        "log_loss": 1.010191,
+        "brier": 0.603193,
+        "top_choice_accuracy": 0.507777
+      },
+      "league_only": {
+        "matches": 2893,
+        "log_loss": 1.083266,
+        "brier": 0.656394,
+        "top_choice_accuracy": 0.412375
+      },
+      "attack_only": {
+        "matches": 2893,
+        "log_loss": 1.033656,
+        "brier": 0.619861,
+        "top_choice_accuracy": 0.487038
+      },
+      "defence_only": {
+        "matches": 2893,
+        "log_loss": 1.047454,
+        "brier": 0.629792,
+        "top_choice_accuracy": 0.469063
+      },
+      "neutralize_league_venue_rate": {
+        "matches": 2893,
+        "log_loss": 1.016669,
+        "brier": 0.607654,
+        "top_choice_accuracy": 0.512271
+      }
+    },
+    "spain_la_liga": {
+      "full_xg": {
+        "matches": 2916,
+        "log_loss": 1.010838,
+        "brier": 0.604267,
+        "top_choice_accuracy": 0.50583
+      },
+      "league_only": {
+        "matches": 2916,
+        "log_loss": 1.068348,
+        "brier": 0.645445,
+        "top_choice_accuracy": 0.453018
+      },
+      "attack_only": {
+        "matches": 2916,
+        "log_loss": 1.024165,
+        "brier": 0.613617,
+        "top_choice_accuracy": 0.48594
+      },
+      "defence_only": {
+        "matches": 2916,
+        "log_loss": 1.048808,
+        "brier": 0.63102,
+        "top_choice_accuracy": 0.465364
+      },
+      "neutralize_league_venue_rate": {
+        "matches": 2916,
+        "log_loss": 1.030857,
+        "brier": 0.617935,
+        "top_choice_accuracy": 0.484225
+      }
+    }
+  },
+  "same_fixture_pairing": true,
+  "model_market_blend_weight": 0,
+  "model_recent_goals_independent_weight": 0,
+  "model_lineup_weight": 0,
+  "model_injury_weight": 0,
+  "venue_diagnostic_is_partial": true,
+  "target_score_not_a_feature": true,
+  "same_day_history_excluded": true,
+  "historical_availability_verified": false,
+  "untouched_holdout_verified": false,
+  "production_ready": false,
+  "warning": "Source was captured after many matches; only historical match-date ordering is guaranteed. These already inspected seasons cannot calibrate and then validate a production improvement.",
+  "source_archive_sha256": "2db69af4c70acaaaf85a9ad08d56e8bc102a35dbcb72e1c26af00ee0d0ee585a"
+}

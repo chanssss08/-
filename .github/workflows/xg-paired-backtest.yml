@@ -1,0 +1,39 @@
+name: M99 historical xG paired backtest
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/backtest_historical_xg.py"
+      - "scripts/audit_xg_unmatched_candidates.py"
+      - ".github/workflows/xg-paired-backtest.yml"
+      - "data/matches/understat_xg_manifest.json"
+      - "data/matches/understat_xg_join_audit.json"
+concurrency:
+  group: m99-shared-report-writes
+  queue: max
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile experiments
+        run: python -m py_compile scripts/backtest_historical_xg.py scripts/audit_xg_unmatched_candidates.py
+      - name: Audit unmatched xG fixtures (candidate-only)
+        run: python scripts/audit_xg_unmatched_candidates.py
+      - name: Run paired chronological backtest
+        run: python scripts/backtest_historical_xg.py
+      - name: Commit report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+users.noreply.github.com"
+          git add data/matches/xg_paired_backtest.json data/matches/understat_xg_unmatched_audit.json
+          if git diff --cached --quiet; then echo "Report unchanged."; exit 0; fi
+          git commit -m "Add leakage-safe historical xG paired backtest"
+          git pull --rebase origin main
+          git push

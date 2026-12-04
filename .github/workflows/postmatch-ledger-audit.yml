@@ -1,0 +1,41 @@
+name: M99 post-match ledger audit
+on:
+  push:
+    paths:
+      - "scripts/build_postmatch_audit_ledger.py"
+      - "scripts/__init__.py"
+      - "tests/test_postmatch_audit_ledger.py"
+      - ".github/workflows/postmatch-ledger-audit.yml"
+      - "data/matches/openfootball_2018_2025.jsonl"
+      - "data/matches/prematch_predictions.jsonl"
+      - "data/matches/frozen_predictions.jsonl"
+      - "data/matches/prediction_archive.jsonl"
+  pull_request:
+    paths:
+      - "scripts/build_postmatch_audit_ledger.py"
+      - "tests/test_postmatch_audit_ledger.py"
+      - ".github/workflows/postmatch-ledger-audit.yml"
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile audit builder
+        run: python -m py_compile scripts/build_postmatch_audit_ledger.py
+      - name: Run audit ledger unit tests
+        run: python tests/test_postmatch_audit_ledger.py -v
+      - name: Build full historical audit ledger
+        run: python scripts/build_postmatch_audit_ledger.py
+      - name: Upload audit ledger and summary
+        uses: actions/upload-artifact@v4
+        with:
+          name: m99-postmatch-audit-ledger
+          path: |
+            data/matches/postmatch_audit_ledger.json
+            data/matches/postmatch_audit_ledger.jsonl
+          if-no-files-found: error
+          retention-days: 30

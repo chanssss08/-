@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "status": "P40_FOUR_REAL_RESULT_QUARTER_LINE_SETTLEMENTS_ONLY",
+  "scope": "Mathematical settlement on previously verified Brazil 001-004 final scores; not an actual bookmaker price or verified placed wager",
+  "recorded_local_date": "2026-11-19",
+  "postmatch_recap_source": {
+    "path": "data/matches/m100_chat_recap_2026_11_19_brazil_001_004_research.json",
+    "git_blob_sha": "2ac19a41dce6019fa6585fa2248ae0c0c8dfa9db"
+  },
+  "matches": [
+    {
+      "number": "001",
+      "match": "Coritiba vs Santos",
+      "actual": "0-1",
+      "total_goals": 1,
+      "explicit_pre_match_over25": true,
+      "was_binary_total_choice": true,
+      "research_reference_lines": [
+        {
+          "line": 2.5,
+          "over": "loss",
+          "under": "win"
+        },
+        {
+          "line": 2.75,
+          "over": "loss",
+          "under": "win"
+        }
+      ]
+    },
+    {
+      "number": "002",
+      "match": "Flamengo vs Athletico Paranaense",
+      "actual": "2-1",
+      "total_goals": 3,
+      "explicit_pre_match_over25": true,
+      "was_binary_total_choice": true,
+      "research_reference_lines": [
+        {
+          "line": 2.5,
+          "over": "win",
+          "under": "loss"
+        },
+        {
+          "line": 3,
+          "over": "push",
+          "under": "push"
+        },
+        {
+          "line": 3.25,
+          "over": "half_loss",
+          "under": "half_win"
+        }
+      ]
+    },
+    {
+      "number": "003",
+      "match": "Corinthians vs Botafogo",
+      "actual": "4-0",
+      "total_goals": 4,
+      "explicit_pre_match_over25": false,
+      "was_binary_total_choice": false,
+      "research_reference_lines": [
+        {
+          "line": 2.5,
+          "over": "win",
+          "under": "loss"
+        },
+        {
+          "line": 2.75,
+          "over": "win",
+          "under": "loss"
+        }
+      ]
+    },
+    {
+      "number": "004",
+      "match": "Gremio vs Bahia",
+      "actual": "0-0",
+      "total_goals": 0,
+      "explicit_pre_match_over25": true,
+      "was_binary_total_choice": true,
+      "research_reference_lines": [
+        {
+          "line": 2.5,
+          "over": "loss",
+          "under": "win"
+        },
+        {
+          "line": 2.75,
+          "over": "loss",
+          "under": "win"
+        }
+      ]
+    }
+  ],
+  "official_prematch_probabilities_available": false,
+  "real_original_3657_score_matrices_replayed_in_this_stage": false,
+  "model_brier_backtest_completed": false,
+  "model_weights_changed": false,
+  "production_ready": false,
+  "selection_recommendation": "NO_CALL"
+}

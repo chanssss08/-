@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "status": "P41_FROZEN_FORECAST_COVERAGE_GAP_RECONCILED_RESEARCH_ONLY",
+  "audit_date_local": "2026-11-19",
+  "source_git_blob_sha": {
+    "m100_forward_freeze_registry.json": "3eb2d99017d67c310ead6f54cfca578f01163046",
+    "m100_durable_frozen_forecasts_index.json": "3cbe3fb6d263e0ea251f5e63d59e96c655358b40",
+    "m100_forward_first_confirmed_scores.json": "4f4e6d352b0f83ec2838a18370ed91df191f6981",
+    "m100_forward_pending_lifecycle.json": "f91c5d637b8200bae962f6ee35a9fb5d62c35b7f"
+  },
+  "evidence_scope": "Existing GitHub source index records and first scorecard metadata; stored compressed forecast bodies and original scoreboard responses were NOT decompressed or reauthenticated in this run",
+  "denominators": {
+    "all_registered_unique_fixtures": 50,
+    "original_frozen_prediction_index_cases": 34,
+    "original_first_score_reference_cases": 15,
+    "missing_original_prediction_index_records": 16,
+    "frozen_prediction_cases_without_first_score_reference": 19,
+    "first_score_reference_coverage_of_all_registered": 0.3,
+    "first_score_reference_coverage_of_frozen_cases": 0.44117647,
+    "earliest_owner_frozen_runs": 15
+  },
+  "original_prediction_index_missing_match_ids": [
+    "espn:eng.1:401878762",
+    "espn:eng.1:401879246",
+    "espn:esp.1:401882821",
+    "espn:esp.1:401882823",
+    "espn:esp.1:401882826",
+    "espn:fra.1:401876414",
+    "espn:fra.1:401876415",
+    "espn:fra.1:401876417",
+    "espn:fra.1:401876418",
+    "espn:fra.1:401876419",
+    "espn:ger.1:401884750",
+    "espn:ita.1:401874949",
+    "espn:ita.1:401874963",
+    "espn:ita.1:401874968",
+    "espn:ita.1:401874971",
+    "espn:ita.1:401874983"
+  ],
+  "frozen_without_first_score_match_ids": [
+    "espn:eng.1:401878764",
+    "espn:eng.1:401878765",
+    "espn:eng.1:401879252",
+    "espn:eng.1:401879254",
+    "espn:esp.1:401882828",
+    "espn:esp.1:401882829",
+    "espn:esp.1:401882832",
+    "espn:esp.1:401882833",
+    "espn:esp.1:401882835",
+    "espn:fra.1:401876422",
+    "espn:fra.1:401876424",
+    "espn:fra.1:401876425",
+    "espn:fra.1:401876426",
+    "espn:fra.1:401876430",
+    "espn:ger.1:401884759",
+    "espn:ger.1:401884760",
+    "espn:ita.1:401874772",
+    "espn:ita.1:401874779",
+    "espn:ita.1:401875036"
+  ],
+  "replay_of_original_first_score_metadata": {
+    "records_crosschecked": 15,
+    "metric_issues": [],
+    "top_choice_hits": 7,
+    "top_choice_fraction": 0.46666667,
+    "one_x_two_brier": 0.63517064,
+    "one_x_two_log_loss": 1.05359415,
+    "equal_one_third_three_class_brier": 0.66666667,
+    "equal_one_third_log_loss": 1.09861229,
+    "research_subset_not_unbiased_or_predeclared_holdout": true
+  },
+  "by_league_selected_observed_only": {
+    "eng.1": {
+      "first_score_references": 3,
+      "top_choice_hits": 1,
+      "one_x_two_brier": 0.62576702
+    },
+    "esp.1": {
+      "first_score_references": 2,
+      "top_choice_hits": 1,
+      "one_x_two_brier": 0.65225255
+    },
+    "fra.1": {
+      "first_score_references": 2,
+      "top_choice_hits": 1,
+      "one_x_two_brier": 0.61691431
+    },
+    "ger.1": {
+      "first_score_references": 4,
+      "top_choice_hits": 1,
+      "one_x_two_brier": 0.83500617
+    },
+    "ita.1": {
+      "first_score_references": 4,
+      "top_choice_hits": 3,
+      "one_x_two_brier": 0.44297504
+    }
+  },
+  "not_completed": [
+    "Cannot recover missing original prescore predictions from hindsight",
+    "Original compressed forecasts and scoreboard raw bytes not reverified in this run",
+    "Publisher signature/source clock still unverified",
+    "No original same-fixture OU/Asian full-grid prospectively frozen scoring",
+    "Current main full 3657 Python archive replay not performed"
+  ],
+  "official_accuracy_authorized": false,
+  "new_model_weights_learned": false,
+  "production_ready": false,
+  "selection_recommendation": "NO_CALL"
+}

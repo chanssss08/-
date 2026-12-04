@@ -1,0 +1,40 @@
+name: M99 signal audit regression
+
+on:
+  push:
+    paths:
+      - "model.py"
+      - "engine.py"
+      - "tests/test_signal_audit.py"
+      - "tests/test_optional_lineups.py"
+      - "prematch_xg_gate.py"
+      - "tests/test_prematch_xg_gate.py"
+      - ".github/workflows/m99-signal-audit.yml"
+  pull_request:
+    paths:
+      - "model.py"
+      - "engine.py"
+      - "tests/test_signal_audit.py"
+      - "tests/test_optional_lineups.py"
+      - "prematch_xg_gate.py"
+      - "tests/test_prematch_xg_gate.py"
+      - ".github/workflows/m99-signal-audit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  signal-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile core
+        run: python -m py_compile model.py engine.py
+      - name: Run signal audit regression tests
+        run: python -m unittest discover -s tests -p "test_signal_audit.py" -v && python -m unittest discover -s tests -p "test_optional_lineups.py" -v && python -m unittest discover -s tests -p "test_prematch_xg_gate.py" -v

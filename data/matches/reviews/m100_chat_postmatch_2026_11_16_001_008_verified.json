@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "status": "POSTMATCH_EIGHT_MATCH_CONVERSATION_FORECAST_VS_UEFA_RESULTS_AUDIT_NO_PRODUCTION_PROMOTION",
+  "batch": "2026-11-16 UEFA Nations League matchday 6 Chinese-language fixture nos 001–008",
+  "review_date": "2026-11-17",
+  "sources": [
+    {
+      "type": "official_results",
+      "url": "https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e846509e7-1000--2026-uefa-nations-league-all-the-league-phase-fixtures-a/"
+    },
+    {
+      "type": "official_matchday_review",
+      "url": "https://www.uefa.com/uefanationsleague/news/02ab-22146db70e40-12d581ab82a9-1000--uefa-nations-league-matchday-6-highlights-germany-nether/"
+    }
+  ],
+  "forecast_provenance": "immediately preceding user-conversation last-final-picks message (not the interim drafts); not a cryptographically authenticated independently timestamped forecast",
+  "forecast_freeze_time_independently_authenticated": false,
+  "market_line_basis": "user-visible prior assistant final recommendations only, not certified contemporaneous bookmaker quotes or current closing lines",
+  "asian_settlement_basis": "the hypothetical listed handicap with European + / - notation for selected team; quarter goals split into two half-stakes; no price/ROI calculation",
+  "evaluation_policy": "1X2 primary direction is scored alone; an annotated defensive alternative does not convert a miss to a primary hit; under/over uses stated 2.5 or 2.75 line; exact score assessed first option, second option separately",
+  "summary": {
+    "primary_1x2_correct": 6,
+    "primary_1x2_denominator": 8,
+    "total_correct": 4,
+    "total_denominator": 8,
+    "asian_settlements": {
+      "half_loss": 1,
+      "win": 5,
+      "loss": 1,
+      "half_win": 1
+    },
+    "btts_correct": 5,
+    "btts_evaluated": 7,
+    "first_score_correct": 0,
+    "alternative_score_correct": 2,
+    "alternative_score_evaluated": 8
+  },
+  "matches": [
+    {
+      "number": "001",
+      "home": "Faroe Islands",
+      "away": "Moldova",
+      "actual_home_goals": 1,
+      "actual_away_goals": 0,
+      "actual_1x2": "H",
+      "actual_total_goals": 1,
+      "forecast_primary_1x2": "D",
+      "forecast_defensive_outcome_options": [
+        "D",
+        "H"
+      ],
+      "forecast_goals": "U2.5",
+      "forecast_asian_side": "away",
+      "forecast_asian_handicap": 0.75,
+      "forecast_btts": "N",
+      "forecast_first_score": "1-1",
+      "forecast_alternative_score": "2-1",
+      "graded": {
+        "primary_1x2": false,
+        "coverage": true,
+        "total_market": true,
+        "asian_settlement": "half_loss",
+        "btts": true,
+        "first_exact_score": false,
+        "alternative_exact_score": false
+      },
+      "failure_analysis": "连续五平形成平局锚定；正确识别小球，未将必须争胜与摩尔多瓦防守缺陷充分转化为主胜主方向"
+    },
+    {
+      "number": "002",
+      "home": "Kazakhstan",
+      "away": "Slovakia",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2,
+      "actual_1x2": "D",
+      "actual_total_goals": 4,
+      "forecast_primary_1x2": "A",
+      "forecast_defensive_outcome_options": [
+        "A",
+        "D"
+      ],
+      "forecast_goals": "U2.5",
+      "forecast_asian_side": "home",
+      "forecast_asian_handicap": 0.5,
+      "forecast_btts": "Y",
+      "forecast_first_score": "1-1",
+      "forecast_alternative_score": "1-2",
+      "graded": {
+        "primary_1x2": false,
+        "coverage": true,
+        "total_market": false,
+        "asian_settlement": "win",
+        "btts": true,
+        "first_exact_score": false,
+        "alternative_exact_score": false
+      },
+      "failure_analysis": "平局防范兑现，但首选仍被历史实力权重牵向客胜；四球打破小球方向，补时扳平凸显高波动"
+    },
+    {
+      "number": "003",
+      "home": "Estonia",
+      "away": "Bulgaria",
+      "actual_home_goals": 2,
+      "actual_away_goals": 1,
+      "actual_1x2": "H",
+      "actual_total_goals": 3,
+      "forecast_primary_1x2": "H",
+      "forecast_defensive_outcome_options": [
+        "H"
+      ],
+      "forecast_goals": "U2.5",
+      "forecast_asian_side": "home",
+      "forecast_asian_handicap": -0.25,
+      "forecast_btts": "N",
+      "forecast_first_score": "1-0",
+      "forecast_alternative_score": "2-0",
+      "graded": {
+        "primary_1x2": true,
+        "coverage": true,
+        "total_market": false,
+        "asian_settlement": "win",
+        "btts": false,
+        "first_exact_score": false,
+        "alternative_exact_score": false
+      },
+      "failure_analysis": "胜负方向正确，但过度沿用爱沙尼亚此前低失球与低进球样本，低估两队进球及BTTS"
+    },
+    {
+      "number": "004",
+      "home": "Iceland",
+      "away": "Luxembourg",
+      "actual_home_goals": 3,
+      "actual_away_goals": 0,
+      "actual_1x2": "H",
+      "actual_total_goals": 3,
+      "forecast_primary_1x2": "H",
+      "forecast_defensive_outcome_options": [
+        "H"
+      ],
+      "forecast_goals": "O2.5",
+      "forecast_asian_side": "home",
+      "forecast_asian_handicap": -1.5,
+      "forecast_btts": "N",
+      "forecast_first_score": "2-0",
+      "forecast_alternative_score": "3-0",
+      "graded": {
+        "primary_1x2": true,
+        "coverage": true,
+        "total_market": true,
+        "asian_settlement": "win",
+        "btts": true,
+        "first_exact_score": false,
+        "alternative_exact_score": true
+      },
+      "failure_analysis": "胜负、大小、盘口、BTTS均符合，备选比分3-0命中；主胜和穿盘必须分开评估"
+    },
+    {
+      "number": "005",
+      "home": "Switzerland",
+      "away": "Scotland",
+      "actual_home_goals": 4,
+      "actual_away_goals": 0,
+      "actual_1x2": "H",
+      "actual_total_goals": 4,
+      "forecast_primary_1x2": "H",
+      "forecast_defensive_outcome_options": [
+        "H",
+        "D"
+      ],
+      "forecast_goals": "U2.5",
+      "forecast_asian_side": "away",
+      "forecast_asian_handicap": 0.75,
+      "forecast_btts": "N",
+      "forecast_first_score": "1-0",
+      "forecast_alternative_score": "1-1",
+      "graded": {
+        "primary_1x2": true,
+        "coverage": true,
+        "total_market": false,
+        "asian_settlement": "loss",
+        "btts": true,
+        "first_exact_score": false,
+        "alternative_exact_score": false
+      },
+      "failure_analysis": "主胜方向正确但低估差距，苏格兰受让和小球均失败；不能将瑞士已出线直接等同强度下降，实际出现乌龙和下半场连续进球"
+    },
+    {
+      "number": "006",
+      "home": "Germany",
+      "away": "Netherlands",
+      "actual_home_goals": 5,
+      "actual_away_goals": 0,
+      "actual_1x2": "H",
+      "actual_total_goals": 5,
+      "forecast_primary_1x2": "H",
+      "forecast_defensive_outcome_options": [
+        "H",
+        "D"
+      ],
+      "forecast_goals": "O2.5",
+      "forecast_asian_side": "home",
+      "forecast_asian_handicap": -0.25,
+      "forecast_btts": "Y",
+      "forecast_first_score": "2-1",
+      "forecast_alternative_score": "2-2",
+      "graded": {
+        "primary_1x2": true,
+        "coverage": true,
+        "total_market": true,
+        "asian_settlement": "win",
+        "btts": false,
+        "first_exact_score": false,
+        "alternative_exact_score": false
+      },
+      "failure_analysis": "主胜及大球命中，但5-0与双方进球是明显模型失准；忽视德国主场战术状态可能让进球分布极不对称"
+    },
+    {
+      "number": "007",
+      "home": "North Macedonia",
+      "away": "Slovenia",
+      "actual_home_goals": 0,
+      "actual_away_goals": 3,
+      "actual_1x2": "A",
+      "actual_total_goals": 3,
+      "forecast_primary_1x2": "A",
+      "forecast_defensive_outcome_options": [
+        "A"
+      ],
+      "forecast_goals": "U2.5",
+      "forecast_asian_side": "away",
+      "forecast_asian_handicap": -0.75,
+      "forecast_btts": "N",
+      "forecast_first_score": "0-1",
+      "forecast_alternative_score": "0-2",
+      "graded": {
+        "primary_1x2": true,
+        "coverage": true,
+        "total_market": false,
+        "asian_settlement": "win",
+        "btts": true,
+        "first_exact_score": false,
+        "alternative_exact_score": false
+      },
+      "failure_analysis": "客胜/让球正确但3球导致小球失误；对弱势防守队的上尾总进球风险估计不足"
+    },
+    {
+      "number": "008",
+      "home": "Greece",
+      "away": "Serbia",
+      "actual_home_goals": 1,
+      "actual_away_goals": 0,
+      "actual_1x2": "H",
+      "actual_total_goals": 1,
+      "forecast_primary_1x2": "H",
+      "forecast_defensive_outcome_options": [
+        "H"
+      ],
+      "forecast_goals": "U2.75",
+      "forecast_asian_side": "away",
+      "forecast_asian_handicap": 1.25,
+      "forecast_btts": null,
+      "forecast_first_score": "2-1",
+      "forecast_alternative_score": "1-0",
+      "graded": {
+        "primary_1x2": true,
+        "coverage": true,
+        "total_market": true,
+        "asian_settlement": "half_win",
+        "btts": null,
+        "first_exact_score": false,
+        "alternative_exact_score": true
+      },
+      "failure_analysis": "主胜、小球与客受让赢半成立，备选1-0命中；提示较深亚洲盘不等于主队可以轻松穿盘"
+    }
+  ],
+  "confidence_limitations": [
+    "No fresh postmatch xG or play-by-play box score is derived by this audit; only final scores validated through UEFA and event descriptions where cited",
+    "Quoted forecast market lines were not independently verified against original bookmaker raw bytes; handicap grade is mathematical only",
+    "Not an authenticated prospective frozen forecast ledger, not a production backtest, not betting profitability",
+    "No production weights changed; no new lineup/starting-XI functionality"
+  ],
+  "production_ready": false,
+  "selection_recommendation": "NO_CALL",
+  "weights_auto_updated": false
+}

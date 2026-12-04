@@ -1,0 +1,125 @@
+name: Capture forward raw Understat xG sources
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 5 * * 1'
+  pull_request:
+    paths:
+      - 'scripts/capture_understat_history.py'
+      - 'scripts/extract_understat_history.py'
+      - 'scripts/verify_understat_capture_bundle.py'
+      - 'tests/test_understat_capture_bundle.py'
+      - '.github/workflows/capture-current-xg-evidence.yml'
+  push:
+    paths:
+      - 'scripts/capture_understat_history.py'
+      - 'scripts/extract_understat_history.py'
+      - 'scripts/verify_understat_capture_bundle.py'
+      - 'tests/test_understat_capture_bundle.py'
+      - '.github/workflows/capture-current-xg-evidence.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: m99-shared-report-writes
+  cancel-in-progress: false
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate captured byte and source identity regressions
+        run: |
+          python -m unittest discover -s tests -p 'test_understat_capture_bundle.py' -v
+          python -m unittest discover -s tests -p 'test_understat_history_extraction.py' -v
+          python -m unittest discover -s tests -p 'test_source_capture.py' -v
+
+  acquire:
+    needs: regression
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Acquire five real Understat AJAX responses and byte-bind match xG
+        env:
+          SOURCE_RUN_ID: ${{ github.run_id }}
+          SOURCE_COMMIT: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          from scripts.capture_understat_history import acquire
+          from scripts.extract_understat_history import extract_capture
+          from scripts.verify_understat_capture_bundle import verify_capture_bundle
+          from scripts.import_understat_xg import LEAGUES
+
+          root = Path('forward_xg_source_evidence')
+          extracted_dir = root / 'extracted'
+          extracted_dir.mkdir(parents=True, exist_ok=True)
+          manifest = {
+              'status': 'FORWARD_RAW_XG_EVIDENCE_RESEARCH_ONLY',
+              'season_start_year': 2026,
+              'run_id': os.environ['SOURCE_RUN_ID'],
+              'commit': os.environ['SOURCE_COMMIT'],
+              'raw_bytes_in_repository': False,
+              'artifact_retention_days': 90,
+              'historical_prematch_availability_verified': False,
+              'independent_source_authentication': False,
+              'production_ready': False,
+              'leagues': {},
+          }
+          for code, league in LEAGUES.items():
+              folder, receipt = acquire(code, 2026, root / 'captures')
+              history = extract_capture(folder, league_code=code, season=2026,
+                                        competition=league)
+              verified = verify_capture_bundle(folder, history)
+              if verified['archive_match_count'] < 1:
+                  raise SystemExit('No completed measured xG in ' + league)
+              (extracted_dir / (code + '.json')).write_text(
+                  json.dumps(history, ensure_ascii=False, indent=2,
+                             allow_nan=False) + '\n', encoding='utf-8')
+              manifest['leagues'][league] = {
+                  'match_count': verified['archive_match_count'],
+                  'body_sha256': verified['source_body_sha256'],
+                  'retrieved_at_utc': verified['source_capture_time'],
+                  'capture_path': str(folder.relative_to(root)),
+              }
+          if len(manifest['leagues']) != 5:
+              raise SystemExit('Incomplete five-league capture')
+          (root / 'manifest.json').write_text(
+              json.dumps(manifest, ensure_ascii=False, indent=2,
+                         allow_nan=False) + '\n', encoding='utf-8')
+          print(json.dumps(manifest, ensure_ascii=False))
+          PY
+      - name: Upload captured raw bytes and receipts (90 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: forward-five-league-xg-${{ github.run_id }}
+          path: forward_xg_source_evidence/
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Commit latest raw evidence index to main
+        if: github.ref == 'refs/heads/main' && success()
+        run: |
+          cp forward_xg_source_evidence/manifest.json data/matches/current_xg_forward_capture_index.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/matches/current_xg_forward_capture_index.json
+          if git diff --cached --quiet; then
+            echo 'No new capture index'
+          else
+            git commit -m 'Record forward five-league raw xG capture source SHA256'
+            git pull --rebase origin main
+            git push origin main
+          fi

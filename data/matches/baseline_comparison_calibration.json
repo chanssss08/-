@@ -1,0 +1,664 @@
+{
+  "generated_at_utc": "2026-10-25T07:38:15.323640+00:00",
+  "status": "COMPARISON_AND_CALIBRATION_DIAGNOSTIC_NOT_PRODUCTION_VALIDATION",
+  "comparison_scope": "Intersection of match IDs predicted by both models; metrics recomputed on identical matches.",
+  "overlapping_matches": 5330,
+  "score_only": {
+    "matches": 5330,
+    "log_loss": 1.07286,
+    "brier_score": 0.649151
+  },
+  "team_poisson": {
+    "matches": 5330,
+    "log_loss": 1.015915,
+    "brier_score": 0.607819
+  },
+  "by_season": {
+    "2022-23": {
+      "score_only": {
+        "matches": 1826,
+        "log_loss": 1.065278,
+        "brier_score": 0.643669
+      },
+      "team_poisson": {
+        "matches": 1826,
+        "log_loss": 1.014954,
+        "brier_score": 0.607186
+      },
+      "team_poisson_better_log_loss_share": 0.629792,
+      "team_poisson_better_brier_share": 0.622125
+    },
+    "2023-24": {
+      "score_only": {
+        "matches": 1752,
+        "log_loss": 1.075811,
+        "brier_score": 0.651128
+      },
+      "team_poisson": {
+        "matches": 1752,
+        "log_loss": 1.014099,
+        "brier_score": 0.606521
+      },
+      "team_poisson_better_log_loss_share": 0.63984,
+      "team_poisson_better_brier_share": 0.638128
+    },
+    "2024-25": {
+      "score_only": {
+        "matches": 1752,
+        "log_loss": 1.077812,
+        "brier_score": 0.652888
+      },
+      "team_poisson": {
+        "matches": 1752,
+        "log_loss": 1.018733,
+        "brier_score": 0.609778
+      },
+      "team_poisson_better_log_loss_share": 0.63242,
+      "team_poisson_better_brier_share": 0.626142
+    }
+  },
+  "by_league": {
+    "england_premier_league": {
+      "score_only": {
+        "matches": 1140,
+        "log_loss": 1.063077,
+        "brier_score": 0.642915
+      },
+      "team_poisson": {
+        "matches": 1140,
+        "log_loss": 1.007179,
+        "brier_score": 0.601788
+      },
+      "team_poisson_better_log_loss_share": 0.667544,
+      "team_poisson_better_brier_share": 0.657895
+    },
+    "france_ligue_1": {
+      "score_only": {
+        "matches": 992,
+        "log_loss": 1.072409,
+        "brier_score": 0.649303
+      },
+      "team_poisson": {
+        "matches": 992,
+        "log_loss": 1.025222,
+        "brier_score": 0.614976
+      },
+      "team_poisson_better_log_loss_share": 0.649194,
+      "team_poisson_better_brier_share": 0.649194
+    },
+    "germany_bundesliga": {
+      "score_only": {
+        "matches": 918,
+        "log_loss": 1.07521,
+        "brier_score": 0.650752
+      },
+      "team_poisson": {
+        "matches": 918,
+        "log_loss": 1.020547,
+        "brier_score": 0.610623
+      },
+      "team_poisson_better_log_loss_share": 0.602397,
+      "team_poisson_better_brier_share": 0.590414
+    },
+    "italy_serie_a": {
+      "score_only": {
+        "matches": 1140,
+        "log_loss": 1.086019,
+        "brier_score": 0.65787
+      },
+      "team_poisson": {
+        "matches": 1140,
+        "log_loss": 1.019759,
+        "brier_score": 0.610241
+      },
+      "team_poisson_better_log_loss_share": 0.646491,
+      "team_poisson_better_brier_share": 0.635965
+    },
+    "spain_la_liga": {
+      "score_only": {
+        "matches": 1140,
+        "log_loss": 1.067984,
+        "brier_score": 0.645247
+      },
+      "team_poisson": {
+        "matches": 1140,
+        "log_loss": 1.008979,
+        "brier_score": 0.602942
+      },
+      "team_poisson_better_log_loss_share": 0.6,
+      "team_poisson_better_brier_share": 0.605263
+    }
+  },
+  "team_poisson_better_on_same_match": {
+    "log_loss_count": 3379,
+    "log_loss_share": 0.633959,
+    "brier_count": 3351,
+    "brier_share": 0.628705
+  },
+  "score_only_calibration": {
+    "H": {
+      "binning": "equal-frequency target size with identical-probability ties kept together",
+      "expected_calibration_error": 0.030173,
+      "bins": [
+        {
+          "bin": 1,
+          "predicted_probability_min": 0.411396,
+          "predicted_probability_max": 0.414488,
+          "count": 533,
+          "mean_predicted_probability": 0.413513,
+          "observed_frequency": 0.433396
+        },
+        {
+          "bin": 2,
+          "predicted_probability_min": 0.414504,
+          "predicted_probability_max": 0.419474,
+          "count": 533,
+          "mean_predicted_probability": 0.416224,
+          "observed_frequency": 0.393996
+        },
+        {
+          "bin": 3,
+          "predicted_probability_min": 0.419492,
+          "predicted_probability_max": 0.423318,
+          "count": 533,
+          "mean_predicted_probability": 0.421682,
+          "observed_frequency": 0.467167
+        },
+        {
+          "bin": 4,
+          "predicted_probability_min": 0.423326,
+          "predicted_probability_max": 0.425737,
+          "count": 533,
+          "mean_predicted_probability": 0.424208,
+          "observed_frequency": 0.388368
+        },
+        {
+          "bin": 5,
+          "predicted_probability_min": 0.429017,
+          "predicted_probability_max": 0.438036,
+          "count": 534,
+          "mean_predicted_probability": 0.435601,
+          "observed_frequency": 0.479401
+        },
+        {
+          "bin": 6,
+          "predicted_probability_min": 0.438073,
+          "predicted_probability_max": 0.441136,
+          "count": 537,
+          "mean_predicted_probability": 0.439501,
+          "observed_frequency": 0.456238
+        },
+        {
+          "bin": 7,
+          "predicted_probability_min": 0.441146,
+          "predicted_probability_max": 0.443312,
+          "count": 538,
+          "mean_predicted_probability": 0.442214,
+          "observed_frequency": 0.446097
+        },
+        {
+          "bin": 8,
+          "predicted_probability_min": 0.443313,
+          "predicted_probability_max": 0.444667,
+          "count": 533,
+          "mean_predicted_probability": 0.444027,
+          "observed_frequency": 0.463415
+        },
+        {
+          "bin": 9,
+          "predicted_probability_min": 0.444673,
+          "predicted_probability_max": 0.445612,
+          "count": 534,
+          "mean_predicted_probability": 0.445122,
+          "observed_frequency": 0.464419
+        },
+        {
+          "bin": 10,
+          "predicted_probability_min": 0.445613,
+          "predicted_probability_max": 0.447619,
+          "count": 522,
+          "mean_predicted_probability": 0.44622,
+          "observed_frequency": 0.369732
+        }
+      ]
+    },
+    "D": {
+      "binning": "equal-frequency target size with identical-probability ties kept together",
+      "expected_calibration_error": 0.01759,
+      "bins": [
+        {
+          "bin": 1,
+          "predicted_probability_min": 0.218095,
+          "predicted_probability_max": 0.222048,
+          "count": 537,
+          "mean_predicted_probability": 0.220623,
+          "observed_frequency": 0.249534
+        },
+        {
+          "bin": 2,
+          "predicted_probability_min": 0.22208,
+          "predicted_probability_max": 0.224693,
+          "count": 536,
+          "mean_predicted_probability": 0.223213,
+          "observed_frequency": 0.214552
+        },
+        {
+          "bin": 3,
+          "predicted_probability_min": 0.224792,
+          "predicted_probability_max": 0.243446,
+          "count": 533,
+          "mean_predicted_probability": 0.239324,
+          "observed_frequency": 0.249531
+        },
+        {
+          "bin": 4,
+          "predicted_probability_min": 0.243478,
+          "predicted_probability_max": 0.254791,
+          "count": 534,
+          "mean_predicted_probability": 0.246408,
+          "observed_frequency": 0.269663
+        },
+        {
+          "bin": 5,
+          "predicted_probability_min": 0.25481,
+          "predicted_probability_max": 0.257722,
+          "count": 535,
+          "mean_predicted_probability": 0.25624,
+          "observed_frequency": 0.256075
+        },
+        {
+          "bin": 6,
+          "predicted_probability_min": 0.257727,
+          "predicted_probability_max": 0.262205,
+          "count": 536,
+          "mean_predicted_probability": 0.259872,
+          "observed_frequency": 0.238806
+        },
+        {
+          "bin": 7,
+          "predicted_probability_min": 0.262209,
+          "predicted_probability_max": 0.264842,
+          "count": 534,
+          "mean_predicted_probability": 0.263928,
+          "observed_frequency": 0.282772
+        },
+        {
+          "bin": 8,
+          "predicted_probability_min": 0.264843,
+          "predicted_probability_max": 0.274688,
+          "count": 535,
+          "mean_predicted_probability": 0.267172,
+          "observed_frequency": 0.250467
+        },
+        {
+          "bin": 9,
+          "predicted_probability_min": 0.274709,
+          "predicted_probability_max": 0.277726,
+          "count": 533,
+          "mean_predicted_probability": 0.276271,
+          "observed_frequency": 0.266417
+        },
+        {
+          "bin": 10,
+          "predicted_probability_min": 0.277731,
+          "predicted_probability_max": 0.286837,
+          "count": 517,
+          "mean_predicted_probability": 0.280653,
+          "observed_frequency": 0.241779
+        }
+      ]
+    },
+    "A": {
+      "binning": "equal-frequency target size with identical-probability ties kept together",
+      "expected_calibration_error": 0.017872,
+      "bins": [
+        {
+          "bin": 1,
+          "predicted_probability_min": 0.27469,
+          "predicted_probability_max": 0.278621,
+          "count": 536,
+          "mean_predicted_probability": 0.27737,
+          "observed_frequency": 0.302239
+        },
+        {
+          "bin": 2,
+          "predicted_probability_min": 0.278623,
+          "predicted_probability_max": 0.28149,
+          "count": 533,
+          "mean_predicted_probability": 0.280277,
+          "observed_frequency": 0.288931
+        },
+        {
+          "bin": 3,
+          "predicted_probability_min": 0.281498,
+          "predicted_probability_max": 0.312227,
+          "count": 533,
+          "mean_predicted_probability": 0.307314,
+          "observed_frequency": 0.335835
+        },
+        {
+          "bin": 4,
+          "predicted_probability_min": 0.312229,
+          "predicted_probability_max": 0.31453,
+          "count": 533,
+          "mean_predicted_probability": 0.313233,
+          "observed_frequency": 0.315197
+        },
+        {
+          "bin": 5,
+          "predicted_probability_min": 0.314536,
+          "predicted_probability_max": 0.318244,
+          "count": 535,
+          "mean_predicted_probability": 0.316495,
+          "observed_frequency": 0.319626
+        },
+        {
+          "bin": 6,
+          "predicted_probability_min": 0.318247,
+          "predicted_probability_max": 0.321061,
+          "count": 533,
+          "mean_predicted_probability": 0.319777,
+          "observed_frequency": 0.32833
+        },
+        {
+          "bin": 7,
+          "predicted_probability_min": 0.32109,
+          "predicted_probability_max": 0.327482,
+          "count": 534,
+          "mean_predicted_probability": 0.32338,
+          "observed_frequency": 0.292135
+        },
+        {
+          "bin": 8,
+          "predicted_probability_min": 0.327491,
+          "predicted_probability_max": 0.331585,
+          "count": 533,
+          "mean_predicted_probability": 0.330018,
+          "observed_frequency": 0.332083
+        },
+        {
+          "bin": 9,
+          "predicted_probability_min": 0.331587,
+          "predicted_probability_max": 0.335089,
+          "count": 533,
+          "mean_predicted_probability": 0.333372,
+          "observed_frequency": 0.318949
+        },
+        {
+          "bin": 10,
+          "predicted_probability_min": 0.335132,
+          "predicted_probability_max": 0.346457,
+          "count": 527,
+          "mean_predicted_probability": 0.338442,
+          "observed_frequency": 0.282732
+        }
+      ]
+    }
+  },
+  "team_poisson_calibration": {
+    "H": {
+      "binning": "equal-frequency target size with identical-probability ties kept together",
+      "expected_calibration_error": 0.065123,
+      "bins": [
+        {
+          "bin": 1,
+          "predicted_probability_min": 0.162725,
+          "predicted_probability_max": 0.311008,
+          "count": 533,
+          "mean_predicted_probability": 0.272869,
+          "observed_frequency": 0.198874
+        },
+        {
+          "bin": 2,
+          "predicted_probability_min": 0.311106,
+          "predicted_probability_max": 0.348779,
+          "count": 533,
+          "mean_predicted_probability": 0.330789,
+          "observed_frequency": 0.266417
+        },
+        {
+          "bin": 3,
+          "predicted_probability_min": 0.348813,
+          "predicted_probability_max": 0.376332,
+          "count": 533,
+          "mean_predicted_probability": 0.362718,
+          "observed_frequency": 0.288931
+        },
+        {
+          "bin": 4,
+          "predicted_probability_min": 0.37637,
+          "predicted_probability_max": 0.40138,
+          "count": 533,
+          "mean_predicted_probability": 0.388988,
+          "observed_frequency": 0.339587
+        },
+        {
+          "bin": 5,
+          "predicted_probability_min": 0.401393,
+          "predicted_probability_max": 0.42419,
+          "count": 533,
+          "mean_predicted_probability": 0.412584,
+          "observed_frequency": 0.393996
+        },
+        {
+          "bin": 6,
+          "predicted_probability_min": 0.424322,
+          "predicted_probability_max": 0.45007,
+          "count": 533,
+          "mean_predicted_probability": 0.436948,
+          "observed_frequency": 0.463415
+        },
+        {
+          "bin": 7,
+          "predicted_probability_min": 0.45011,
+          "predicted_probability_max": 0.473492,
+          "count": 533,
+          "mean_predicted_probability": 0.46147,
+          "observed_frequency": 0.476548
+        },
+        {
+          "bin": 8,
+          "predicted_probability_min": 0.473615,
+          "predicted_probability_max": 0.502512,
+          "count": 533,
+          "mean_predicted_probability": 0.48799,
+          "observed_frequency": 0.570356
+        },
+        {
+          "bin": 9,
+          "predicted_probability_min": 0.502521,
+          "predicted_probability_max": 0.548684,
+          "count": 533,
+          "mean_predicted_probability": 0.523982,
+          "observed_frequency": 0.636023
+        },
+        {
+          "bin": 10,
+          "predicted_probability_min": 0.548865,
+          "predicted_probability_max": 0.738367,
+          "count": 533,
+          "mean_predicted_probability": 0.594698,
+          "observed_frequency": 0.729831
+        }
+      ]
+    },
+    "D": {
+      "binning": "equal-frequency target size with identical-probability ties kept together",
+      "expected_calibration_error": 0.019487,
+      "bins": [
+        {
+          "bin": 1,
+          "predicted_probability_min": 0.154869,
+          "predicted_probability_max": 0.232181,
+          "count": 533,
+          "mean_predicted_probability": 0.216196,
+          "observed_frequency": 0.170732
+        },
+        {
+          "bin": 2,
+          "predicted_probability_min": 0.232217,
+          "predicted_probability_max": 0.242033,
+          "count": 533,
+          "mean_predicted_probability": 0.237704,
+          "observed_frequency": 0.255159
+        },
+        {
+          "bin": 3,
+          "predicted_probability_min": 0.242069,
+          "predicted_probability_max": 0.248217,
+          "count": 533,
+          "mean_predicted_probability": 0.245354,
+          "observed_frequency": 0.242026
+        },
+        {
+          "bin": 4,
+          "predicted_probability_min": 0.248225,
+          "predicted_probability_max": 0.253331,
+          "count": 533,
+          "mean_predicted_probability": 0.250774,
+          "observed_frequency": 0.225141
+        },
+        {
+          "bin": 5,
+          "predicted_probability_min": 0.25334,
+          "predicted_probability_max": 0.258329,
+          "count": 533,
+          "mean_predicted_probability": 0.25585,
+          "observed_frequency": 0.202627
+        },
+        {
+          "bin": 6,
+          "predicted_probability_min": 0.258334,
+          "predicted_probability_max": 0.263166,
+          "count": 533,
+          "mean_predicted_probability": 0.260751,
+          "observed_frequency": 0.258912
+        },
+        {
+          "bin": 7,
+          "predicted_probability_min": 0.263167,
+          "predicted_probability_max": 0.268572,
+          "count": 533,
+          "mean_predicted_probability": 0.265847,
+          "observed_frequency": 0.266417
+        },
+        {
+          "bin": 8,
+          "predicted_probability_min": 0.268573,
+          "predicted_probability_max": 0.275658,
+          "count": 533,
+          "mean_predicted_probability": 0.27199,
+          "observed_frequency": 0.309568
+        },
+        {
+          "bin": 9,
+          "predicted_probability_min": 0.275659,
+          "predicted_probability_max": 0.286012,
+          "count": 533,
+          "mean_predicted_probability": 0.280447,
+          "observed_frequency": 0.281426
+        },
+        {
+          "bin": 10,
+          "predicted_probability_min": 0.286033,
+          "predicted_probability_max": 0.390923,
+          "count": 533,
+          "mean_predicted_probability": 0.298893,
+          "observed_frequency": 0.307692
+        }
+      ]
+    },
+    "A": {
+      "binning": "equal-frequency target size with identical-probability ties kept together",
+      "expected_calibration_error": 0.06226,
+      "bins": [
+        {
+          "bin": 1,
+          "predicted_probability_min": 0.095387,
+          "predicted_probability_max": 0.212006,
+          "count": 533,
+          "mean_predicted_probability": 0.182768,
+          "observed_frequency": 0.080675
+        },
+        {
+          "bin": 2,
+          "predicted_probability_min": 0.212043,
+          "predicted_probability_max": 0.244288,
+          "count": 533,
+          "mean_predicted_probability": 0.229605,
+          "observed_frequency": 0.165103
+        },
+        {
+          "bin": 3,
+          "predicted_probability_min": 0.244386,
+          "predicted_probability_max": 0.266896,
+          "count": 533,
+          "mean_predicted_probability": 0.255668,
+          "observed_frequency": 0.20075
+        },
+        {
+          "bin": 4,
+          "predicted_probability_min": 0.266927,
+          "predicted_probability_max": 0.287349,
+          "count": 533,
+          "mean_predicted_probability": 0.276821,
+          "observed_frequency": 0.206379
+        },
+        {
+          "bin": 5,
+          "predicted_probability_min": 0.287406,
+          "predicted_probability_max": 0.307755,
+          "count": 533,
+          "mean_predicted_probability": 0.297726,
+          "observed_frequency": 0.27955
+        },
+        {
+          "bin": 6,
+          "predicted_probability_min": 0.307853,
+          "predicted_probability_max": 0.330119,
+          "count": 533,
+          "mean_predicted_probability": 0.318514,
+          "observed_frequency": 0.337711
+        },
+        {
+          "bin": 7,
+          "predicted_probability_min": 0.330139,
+          "predicted_probability_max": 0.353413,
+          "count": 533,
+          "mean_predicted_probability": 0.341043,
+          "observed_frequency": 0.326454
+        },
+        {
+          "bin": 8,
+          "predicted_probability_min": 0.353434,
+          "predicted_probability_max": 0.381443,
+          "count": 533,
+          "mean_predicted_probability": 0.367732,
+          "observed_frequency": 0.43152
+        },
+        {
+          "bin": 9,
+          "predicted_probability_min": 0.381453,
+          "predicted_probability_max": 0.426944,
+          "count": 533,
+          "mean_predicted_probability": 0.402192,
+          "observed_frequency": 0.485929
+        },
+        {
+          "bin": 10,
+          "predicted_probability_min": 0.427116,
+          "predicted_probability_max": 0.581656,
+          "count": 533,
+          "mean_predicted_probability": 0.471088,
+          "observed_frequency": 0.602251
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Tie-aware equal-frequency reliability bins avoid empty fixed-width bins; bins remain descriptive and can be noisy at low counts.",
+    "The evaluation seasons have already been used for model comparison; results are not a fresh untouched holdout.",
+    "Match IDs are cross-checked for identical date, season, league, and actual result before comparison.",
+    "No odds or betting-return evaluation is possible from the current results-only dataset."
+  ]
+}

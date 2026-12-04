@@ -1,0 +1,99 @@
+name: Import historical football results
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/import_openfootball.py"
+      - "data/matches/verified_score_overrides.json"
+      - ".github/workflows/import-historical-data.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  # All workflows that write generated reports must serialize against each other.
+  group: m99-shared-report-writes
+  queue: max
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sync main before importing results
+        run: git pull --rebase origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Import completed results and build audit manifest
+        run: python scripts/import_openfootball.py
+      - name: Validate imported dataset
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("data/matches/openfootball_2018_2025.jsonl")
+          m = json.loads(Path("data/matches/import_manifest.json").read_text(encoding="utf-8"))
+          rows = [json.loads(line) for line in p.read_text(encoding="utf-8").splitlines() if line.strip()]
+          assert len(rows) == m["records_imported"] > 0
+          assert len({r["match_id"] for r in rows}) == len(rows)
+          assert all(r["home_goals"] >= 0 and r["away_goals"] >= 0 for r in rows)
+          assert all(r["result"] in {"H", "D", "A"} for r in rows)
+          assert all(r["date"] and r["home_team"] and r["away_team"] for r in rows)
+          assert not m["sources_skipped"], "Refusing a partial source import"
+          # Normalize source entries that incorrectly label resumed PL fixtures as July 2019.
+          pl_2019_20 = [r for r in rows if r["league"] == "england_premier_league" and r["season"] == "2019-20"]
+          assert len(pl_2019_20) == 380, f"Unexpected PL 2019-20 count: {len(pl_2019_20)}"
+          assert min(r["date"] for r in pl_2019_20) == "2019-08-09", "PL 2019-20 has an uncorrected early-season date"
+          assert max(r["date"] for r in pl_2019_20) == "2020-07-26", "PL 2019-20 resumed-season dates were not fully normalized"
+          assert m.get("source_date_corrections_count", 0) > 0, "Expected source date corrections were not recorded"
+          print(f"validated {len(rows)} unique completed matches; teams={m['unique_teams']}; leagues={len(m['leagues_present'])}; seasons={len(m['seasons_present'])}; date_corrections={m.get('source_date_corrections_count', 0)}")
+          PY
+      - name: Run integrated audits and leakage-safe backtests
+        run: |
+          python scripts/audit_historical_data.py
+          python scripts/audit_season_coverage.py
+          python scripts/audit_team_aliases.py
+          python scripts/audit_feature_availability.py
+          python scripts/backtest_score_only_baseline.py
+          python scripts/backtest_team_poisson.py
+          python scripts/compare_baselines_calibration.py
+      - name: Evaluate temporal holdout
+        run: python scripts/evaluate_independent_holdout.py
+      - name: Evaluate historical market odds baseline
+        run: python scripts/backtest_market_odds.py
+      - name: Compile temporal holdout evaluator
+        run: python -m py_compile scripts/evaluate_independent_holdout.py
+      - name: Run unit tests
+        env:
+          PYTHONPATH: review
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Commit imported historical data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Commit source artifacts and every report generated from this exact dataset snapshot.
+          # Pushes made with GITHUB_TOKEN do not trigger downstream push workflows,
+          # so reports must be committed here to keep the repository internally consistent.
+          git add data/matches/openfootball_2018_2025.jsonl data/matches/import_manifest.json data/teams.json data/league_params.json
+          git add data/matches/quality_audit.json data/matches/season_coverage_audit.json data/matches/team_alias_candidates.json
+          git add data/matches/feature_availability_audit.json data/matches/score_only_baseline_backtest.json
+          git add data/matches/team_poisson_backtest.json data/matches/baseline_comparison_calibration.json
+          git add data/matches/independent_holdout_2025_26.json
+          git add data/matches/market_odds_backtest.json
+          if git diff --cached --quiet; then
+            echo "No dataset changes to commit."
+          else
+            git commit -m "Import audited OpenFootball historical results"
+            git pull --rebase origin main
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || exit 1
+              if git push; then
+                exit 0
+              fi
+              sleep $((attempt * 2))
+            done
+            exit 1
+          fi

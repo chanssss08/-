@@ -1,0 +1,205 @@
+name: M99 release evidence gate
+
+on:
+  push:
+    paths:
+      - "prematch_contract.py"
+      - "analyze_prematch.py"
+      - "market_validation/**"
+      - "scripts/**"
+      - "tests/**"
+      - "historical_model.py"
+      - "research_*.py"
+      - "source_reconciliation.py"
+      - "m100_engine.py"
+      - "player_availability.py"
+      - "analyze_m100.py"
+      - "model.py"
+      - "engine.py"
+      - "data/matches/**"
+      - "data/teams.json"
+      - "data/league_params.json"
+      - ".github/workflows/m99_release_gate.yml"
+  pull_request:
+    paths:
+      - "historical_model.py"
+      - "research_*.py"
+      - "source_reconciliation.py"
+      - "m100_engine.py"
+      - "player_availability.py"
+      - "analyze_m100.py"
+      - "model.py"
+      - "engine.py"
+      - "prematch_contract.py"
+      - "analyze_prematch.py"
+      - "market_validation/**"
+      - "scripts/**"
+      - "tests/**"
+      - "data/matches/**"
+      - "data/teams.json"
+      - "data/league_params.json"
+      - ".github/workflows/m99_release_gate.yml"
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Import historical bookmaker odds"]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate-release-gate:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run complete regression suite
+        run: python -m unittest discover -s tests -v
+      - name: Build leakage-safe rolling xG features from imported archive
+        run: python scripts/build_rolling_xg_features.py --input data/matches/understat_xg_2018_2026.jsonl --output data/matches/understat_rolling_xg_features.jsonl --window 5 --min-history 3
+      - name: Audit rolling xG feature coverage by league
+        run: python scripts/audit_rolling_xg_coverage.py --input data/matches/understat_rolling_xg_features.jsonl --output data/matches/rolling_xg_coverage_audit.json
+      - name: Test rolling xG coverage audit
+        run: python -m unittest discover -s tests -p "test_rolling_xg_coverage.py" -v
+      - name: Test release gate logic
+        run: python -m unittest discover -s tests -p "test_release_gate.py" -v
+      - name: Test historical odds archive audit
+        run: python -m unittest discover -s tests -p "test_historical_odds_audit.py" -v
+      - name: Test odds normalization and market math
+        run: python -m unittest discover -s tests -p "test_market_odds_baseline.py" -v
+      - name: Audit historical odds archive
+        run: python scripts/audit_historical_odds.py
+      - name: Audit captured forward ESPN market timeline for observed changes
+        run: python scripts/m100_forward_market_movement_audit.py --ledger data/matches/m100_forward_market_observation_ledger.json --output data/matches/m100_forward_market_movement_audit.json
+      - name: Verify forward market evidence was available at the frozen forecast time
+        run: python scripts/m100_forward_market_asof_audit.py --ledger data/matches/m100_forward_market_observation_ledger.json --freeze-index data/matches/m100_forward_frozen_research_index.json --output data/matches/m100_forward_market_asof_audit.json
+      - name: Build historical bookmaker prematch evidence gap queue
+        run: python scripts/m100_historical_market_gap_report.py
+      - name: Test feature availability across separate archives
+        run: python -m unittest discover -s tests -p "test_feature_availability.py" -v
+      - name: Rebuild feature availability from results and odds archives
+        run: python scripts/audit_feature_availability.py
+      - name: Rebuild market-odds join and baseline from committed raw records
+        run: python scripts/backtest_market_odds.py
+      - name: Test over-under market backtest
+        run: python -m unittest discover -s tests -p "test_over_under_backtest.py" -v
+      - name: Rebuild over-under 2.5 market baseline
+        run: python scripts/backtest_over_under.py
+      - name: Test Asian handicap settlement backtest
+        run: python -m unittest discover -s tests -p "test_asian_handicap_backtest.py" -v
+      - name: Rebuild Asian handicap settlement diagnostic
+        run: python scripts/backtest_asian_handicap.py
+      - name: Run paired historical xG diagnostic backtest
+        run: python scripts/backtest_historical_xg.py
+      - name: Verify paired xG report is valid JSON
+        run: python -c "import json; json.load(open('data/matches/xg_paired_backtest.json', encoding='utf-8'))"
+      - name: Test predeclared xG weight sensitivity audit
+        run: python -m unittest discover -s tests -p "test_xg_weight_sensitivity.py" -v
+      - name: Run xG weight sensitivity audit
+        run: python scripts/analyze_xg_weight_sensitivity.py
+      - name: Verify xG weight sensitivity report is valid JSON
+        run: python -c "import json; json.load(open('data/matches/xg_weight_sensitivity.json', encoding='utf-8'))"
+      - name: Recompute scorecard audit in isolated CI artifact without overwriting published snapshot
+        run: python scripts/m100_forward_scorecard_health.py --registry data/matches/m100_forward_freeze_registry.json --summary data/matches/m100_real_postmatch_latest.json --output data/matches/m100_forward_scorecard_health_ci.json
+      - name: Validate append-only first-confirmed research scoreboard references
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from scripts.m100_first_confirmed_outcome_ledger import validate
+          root=Path('data/matches')
+          registry=json.loads((root/'m100_forward_freeze_registry.json').read_bytes())
+          archive=json.loads((root/'m100_forward_first_confirmed_scores.json').read_bytes())
+          result=validate(registry,archive)
+          (root/'m100_forward_first_confirmed_scores_validation_ci.json').write_text(
+              json.dumps(result, indent=2, ensure_ascii=False)+'\\n',encoding='utf-8')
+          print(json.dumps(result))
+          PY
+      - name: Verify saved original ESPN native scoreboard bytes without new network fetch
+        run: |
+          python scripts/m100_durable_espn_postmatch_bytes.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --ledger data/matches/m100_forward_first_confirmed_scores.json \
+            --existing data/matches/m100_durable_espn_source_index.json \
+            --archive-root data/matches/m100_espn_original_postmatch \
+            --output data/matches/m100_durable_espn_source_index.json \
+            --audit-output data/matches/m100_durable_espn_source_verify_ci.json \
+            --verify-only
+      - name: Verify durable original frozen forecast bundles without network
+        run: |
+          python scripts/m100_durable_frozen_forecast_archive.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --existing data/matches/m100_durable_frozen_forecasts_index.json \
+            --archive-root data/matches/m100_durable_frozen_forecasts \
+            --output data/matches/m100_durable_frozen_forecasts_index.json \
+            --audit-output data/matches/m100_durable_frozen_forecasts_verify_ci.json \
+            --verify-only
+      - name: Cold re-extract all persisted regulation-time ESPN results against earliest original frozen input
+        run: |
+          python scripts/m100_cold_revalidate_outcomes.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --ledger data/matches/m100_forward_first_confirmed_scores.json \
+            --source-index data/matches/m100_durable_espn_source_index.json \
+            --frozen-index data/matches/m100_durable_frozen_forecasts_index.json \
+            --source-root data/matches/m100_espn_original_postmatch \
+            --frozen-root data/matches/m100_durable_frozen_forecasts \
+            --output data/matches/m100_cold_revalidated_outcomes_ci.json
+      - name: Source-bind observed subset proper scores but withhold official calibration
+        run: |
+          python scripts/m100_forward_observed_subset_diagnostic.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --ledger data/matches/m100_forward_first_confirmed_scores.json \
+            --source-index data/matches/m100_durable_espn_source_index.json \
+            --frozen-index data/matches/m100_durable_frozen_forecasts_index.json \
+            --source-root data/matches/m100_espn_original_postmatch \
+            --frozen-root data/matches/m100_durable_frozen_forecasts \
+            --output data/matches/m100_forward_observed_subset_ci.json
+      - name: Reproduce archived first-frozen predictions with original source
+        run: |
+          python scripts/m100_frozen_forecast_replay.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --index data/matches/m100_durable_frozen_forecasts_index.json \
+            --archive-root data/matches/m100_durable_frozen_forecasts \
+            --output data/matches/m100_frozen_forecast_replay_ci.json
+      - name: Audit frozen prediction provenance
+        run: python scripts/audit_prediction_provenance.py
+      - name: Generate evidence report
+        run: python scripts/validate_release_gate.py
+      - name: Preserve report even when production gate is closed
+        uses: actions/upload-artifact@v4
+        with:
+          name: m99-release-gate-audit
+          path: |
+            data/matches/release_gate_audit.json
+            data/matches/prediction_provenance_audit.json
+            data/matches/market_odds_backtest.json
+            data/matches/over_under_market_backtest.json
+            data/matches/asian_handicap_market_backtest.json
+            data/matches/historical_odds_quality_audit.json
+            data/matches/m100_forward_market_movement_audit.json
+            data/matches/m100_forward_market_asof_audit.json
+            data/matches/m100_forward_scorecard_health.json
+            data/matches/m100_forward_scorecard_health_ci.json
+            data/matches/m100_forward_first_confirmed_scores.json
+            data/matches/m100_forward_first_confirmed_scores_validation_ci.json
+            data/matches/m100_durable_espn_source_index.json
+            data/matches/m100_durable_espn_source_verify_ci.json
+            data/matches/m100_durable_frozen_forecasts_index.json
+            data/matches/m100_durable_frozen_forecasts_verify_ci.json
+            data/matches/m100_cold_revalidated_outcomes_ci.json
+            data/matches/m100_forward_observed_subset_ci.json
+            data/matches/m100_frozen_forecast_replay_ci.json
+            data/matches/m100_historical_odds_evidence_gaps.json
+            data/matches/understat_rolling_xg_features.jsonl
+            data/matches/rolling_xg_coverage_audit.json
+            data/matches/xg_paired_backtest.json
+            data/matches/xg_weight_sensitivity.json
+          if-no-files-found: error
+

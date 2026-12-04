@@ -1,0 +1,537 @@
+{
+  "dataset": "understat_xg_2018_2026.jsonl",
+  "generated_at_utc": "2026-10-24T05:57:25.072143+00:00",
+  "source_project": "Understat",
+  "source_note": "Unofficial public website endpoint; availability and terms may change. No missing xG is imputed. Fetch time is NOT a historical pre-match availability attestation.",
+  "legacy_filename_retained_for_compatibility": true,
+  "latest_season_covered": "2026-27",
+  "raw_response_bytes_archived": true,
+  "raw_response_archive_manifest": "understat_source_archive_manifest.json",
+  "raw_response_archive_coverage": {
+    "archived_sources": 45,
+    "expected_sources": 45,
+    "all_sources_archived": true
+  },
+  "historical_records_reused_without_rewriting": true,
+  "previous_historical_skipped_count": 0,
+  "scope": {
+    "seasons_start_year": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "leagues": {
+      "EPL": "england_premier_league",
+      "La_Liga": "spain_la_liga",
+      "Bundesliga": "germany_bundesliga",
+      "Serie_A": "italy_serie_a",
+      "Ligue_1": "france_ligue_1"
+    }
+  },
+  "records_imported": 14635,
+  "unique_source_match_ids": 14635,
+  "leagues_present": [
+    "england_premier_league",
+    "france_ligue_1",
+    "germany_bundesliga",
+    "italy_serie_a",
+    "spain_la_liga"
+  ],
+  "seasons_present": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "records_by_league": {
+    "england_premier_league": 3111,
+    "spain_la_liga": 3129,
+    "germany_bundesliga": 2503,
+    "italy_serie_a": 3111,
+    "france_ligue_1": 2781
+  },
+  "records_by_season": {
+    "2018": 1826,
+    "2019": 1725,
+    "2020": 1826,
+    "2021": 1826,
+    "2022": 1826,
+    "2023": 1752,
+    "2024": 1752,
+    "2025": 1752,
+    "2026": 350
+  },
+  "sources": [
+    {
+      "league_code": "EPL",
+      "league": "england_premier_league",
+      "season_start_year": 2018,
+      "url": "https://understat.com/getLeagueData/EPL/2018",
+      "sha256": "e55c7215521b439e43ca5d21dfc0d3292ad67651fd222f30283ddba612cbe308",
+      "source_bytes": 517852,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "EPL",
+      "league": "england_premier_league",
+      "season_start_year": 2019,
+      "url": "https://understat.com/getLeagueData/EPL/2019",
+      "sha256": "72ae0580a7bd6828f11d52c1400e03e30895a0310c53e44dd37933ebdcc1e066",
+      "source_bytes": 522210,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "EPL",
+      "league": "england_premier_league",
+      "season_start_year": 2020,
+      "url": "https://understat.com/getLeagueData/EPL/2020",
+      "sha256": "6ca30fc522aedc29d65b9d9f70eb517f5908e5de6ce3af7ff56915f704d88ca9",
+      "source_bytes": 525377,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "EPL",
+      "league": "england_premier_league",
+      "season_start_year": 2021,
+      "url": "https://understat.com/getLeagueData/EPL/2021",
+      "sha256": "278297ea4e27dcd7d4bf336b0228ada236c11d9de11c258f8f547d49848ff0d6",
+      "source_bytes": 528968,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "EPL",
+      "league": "england_premier_league",
+      "season_start_year": 2022,
+      "url": "https://understat.com/getLeagueData/EPL/2022",
+      "sha256": "0aadeaec4515c1b93fba3433c748b85b97df09f4fab66a374cad035309ba687b",
+      "source_bytes": 534845,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "EPL",
+      "league": "england_premier_league",
+      "season_start_year": 2023,
+      "url": "https://understat.com/getLeagueData/EPL/2023",
+      "sha256": "a6438fbf4b4aa539aa8d326b541f3b5546683c5f22b714a6625ddae062ef57d8",
+      "source_bytes": 540332,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "EPL",
+      "league": "england_premier_league",
+      "season_start_year": 2024,
+      "url": "https://understat.com/getLeagueData/EPL/2024",
+      "sha256": "5c90d05b8d0bec0cfd848d6393a51e1194225cf772eab2b40408c222aa3987d4",
+      "source_bytes": 538474,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "EPL",
+      "league": "england_premier_league",
+      "season_start_year": 2025,
+      "url": "https://understat.com/getLeagueData/EPL/2025",
+      "sha256": "d401b18a3386d8168f03727b43b1ab5dc9092e0469e77a1561136baf25151f42",
+      "source_bytes": 529950,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "La_Liga",
+      "league": "spain_la_liga",
+      "season_start_year": 2018,
+      "url": "https://understat.com/getLeagueData/La_Liga/2018",
+      "sha256": "52265a1a842e33344015c0e649522a462486aa82a1cc940818802780bcbe9044",
+      "source_bytes": 528090,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "La_Liga",
+      "league": "spain_la_liga",
+      "season_start_year": 2019,
+      "url": "https://understat.com/getLeagueData/La_Liga/2019",
+      "sha256": "8aba7d264ed97569ceb4ce2d4a1f64d05ac61d3a4c02ea8a264e07986746c41c",
+      "source_bytes": 534890,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "La_Liga",
+      "league": "spain_la_liga",
+      "season_start_year": 2020,
+      "url": "https://understat.com/getLeagueData/La_Liga/2020",
+      "sha256": "e2122b4ff2c1fd68aed81fadeb04470a6c495b5138a03b13e1f3d3b0abf01baa",
+      "source_bytes": 540357,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "La_Liga",
+      "league": "spain_la_liga",
+      "season_start_year": 2021,
+      "url": "https://understat.com/getLeagueData/La_Liga/2021",
+      "sha256": "8654cb413cd75e8833a6b7c858729b774d0adf940111b2948b50d9f0ddc2f628",
+      "source_bytes": 551837,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "La_Liga",
+      "league": "spain_la_liga",
+      "season_start_year": 2022,
+      "url": "https://understat.com/getLeagueData/La_Liga/2022",
+      "sha256": "93ad8ee7b256949a86487143222acb2f94c82c2f07cc0b1be9afc6379c07e208",
+      "source_bytes": 544907,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "La_Liga",
+      "league": "spain_la_liga",
+      "season_start_year": 2023,
+      "url": "https://understat.com/getLeagueData/La_Liga/2023",
+      "sha256": "7fe374ef9f8309fc1ba9ca8cc23e09fd5bdf5cc553cc6e1e62f90e0a0b64f8af",
+      "source_bytes": 549156,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "La_Liga",
+      "league": "spain_la_liga",
+      "season_start_year": 2024,
+      "url": "https://understat.com/getLeagueData/La_Liga/2024",
+      "sha256": "38d89176eee51237e48ccd7169a0f8ebf90183d658b6474f3ea52d48c8441232",
+      "source_bytes": 547751,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "La_Liga",
+      "league": "spain_la_liga",
+      "season_start_year": 2025,
+      "url": "https://understat.com/getLeagueData/La_Liga/2025",
+      "sha256": "0b69d5d2750e92565cee12b02833e8ac78b2b03815f53e1d4ff0ea27331e7fac",
+      "source_bytes": 550543,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "Bundesliga",
+      "league": "germany_bundesliga",
+      "season_start_year": 2018,
+      "url": "https://understat.com/getLeagueData/Bundesliga/2018",
+      "sha256": "b88510dedab462d322f32bac678e914302c9827a0b11594ed001a527daa25f9d",
+      "source_bytes": 441995,
+      "records_imported": 306,
+      "status": "imported"
+    },
+    {
+      "league_code": "Bundesliga",
+      "league": "germany_bundesliga",
+      "season_start_year": 2019,
+      "url": "https://understat.com/getLeagueData/Bundesliga/2019",
+      "sha256": "16ab6c73ff4ad3e25018b712ebb4e8cda8100d7a161c95b5ab1572776375dae1",
+      "source_bytes": 448963,
+      "records_imported": 306,
+      "status": "imported"
+    },
+    {
+      "league_code": "Bundesliga",
+      "league": "germany_bundesliga",
+      "season_start_year": 2020,
+      "url": "https://understat.com/getLeagueData/Bundesliga/2020",
+      "sha256": "563c2387197f37df90ff2695f38445f16825cef9272c61840a37c96d51c4de69",
+      "source_bytes": 452597,
+      "records_imported": 306,
+      "status": "imported"
+    },
+    {
+      "league_code": "Bundesliga",
+      "league": "germany_bundesliga",
+      "season_start_year": 2021,
+      "url": "https://understat.com/getLeagueData/Bundesliga/2021",
+      "sha256": "69b04e84a7fda771d3aea525f8bc33f1239c3fc6a6ffca6a2367ab30deddaec3",
+      "source_bytes": 456564,
+      "records_imported": 306,
+      "status": "imported"
+    },
+    {
+      "league_code": "Bundesliga",
+      "league": "germany_bundesliga",
+      "season_start_year": 2022,
+      "url": "https://understat.com/getLeagueData/Bundesliga/2022",
+      "sha256": "b2b8bbf9bf58d19c2b4935cd19fae4d7e012be568525fdc17c4670dcdd52dd1f",
+      "source_bytes": 454450,
+      "records_imported": 306,
+      "status": "imported"
+    },
+    {
+      "league_code": "Bundesliga",
+      "league": "germany_bundesliga",
+      "season_start_year": 2023,
+      "url": "https://understat.com/getLeagueData/Bundesliga/2023",
+      "sha256": "25284b1ed5bc2c469a49af6d369a6a0f64859d0ebfe71c33a297d230b9f349f0",
+      "source_bytes": 451171,
+      "records_imported": 306,
+      "status": "imported"
+    },
+    {
+      "league_code": "Bundesliga",
+      "league": "germany_bundesliga",
+      "season_start_year": 2024,
+      "url": "https://understat.com/getLeagueData/Bundesliga/2024",
+      "sha256": "cf74ce4ced626e5f02a1472174a2cbcced499b19c465af519098d0a89c542717",
+      "source_bytes": 446978,
+      "records_imported": 306,
+      "status": "imported"
+    },
+    {
+      "league_code": "Bundesliga",
+      "league": "germany_bundesliga",
+      "season_start_year": 2025,
+      "url": "https://understat.com/getLeagueData/Bundesliga/2025",
+      "sha256": "c0a30b3e91fcfb780dee08947bd7dc925ddc1888f92b415b6ea75f22908c465b",
+      "source_bytes": 453761,
+      "records_imported": 306,
+      "status": "imported"
+    },
+    {
+      "league_code": "Serie_A",
+      "league": "italy_serie_a",
+      "season_start_year": 2018,
+      "url": "https://understat.com/getLeagueData/Serie_A/2018",
+      "sha256": "a93625ceda10fd7e115d1bdbfd39473cd3f1a5485142332402432d70df4a0e4e",
+      "source_bytes": 528755,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "Serie_A",
+      "league": "italy_serie_a",
+      "season_start_year": 2019,
+      "url": "https://understat.com/getLeagueData/Serie_A/2019",
+      "sha256": "d865ec6d76e24ace677bdbf2404478f1fa54f348ba27d4b17230436ee6a67625",
+      "source_bytes": 537960,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "Serie_A",
+      "league": "italy_serie_a",
+      "season_start_year": 2020,
+      "url": "https://understat.com/getLeagueData/Serie_A/2020",
+      "sha256": "00828384f05817f514ed1bef4835c636347aed3f0e08f1d9ee0606faf72bd83a",
+      "source_bytes": 543663,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "Serie_A",
+      "league": "italy_serie_a",
+      "season_start_year": 2021,
+      "url": "https://understat.com/getLeagueData/Serie_A/2021",
+      "sha256": "51f3fde84c0a87188c96f352b78185005c9bf8ba40bc8d31a72a31c38022aa9c",
+      "source_bytes": 548992,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "Serie_A",
+      "league": "italy_serie_a",
+      "season_start_year": 2022,
+      "url": "https://understat.com/getLeagueData/Serie_A/2022",
+      "sha256": "3f46c1788dcf22deef2673bfd7d9547211ee0fdfec62b0eb3d18e922b2cbdb49",
+      "source_bytes": 539762,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "Serie_A",
+      "league": "italy_serie_a",
+      "season_start_year": 2023,
+      "url": "https://understat.com/getLeagueData/Serie_A/2023",
+      "sha256": "5c424c7a334d9bf43c15fb5f83f0eceec5cfdae8a5891b7b35a61d0b0794731f",
+      "source_bytes": 543731,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "Serie_A",
+      "league": "italy_serie_a",
+      "season_start_year": 2024,
+      "url": "https://understat.com/getLeagueData/Serie_A/2024",
+      "sha256": "56ae389329b7e5ff6b3c7954923bbdfd4b64f0e1ccc5fc091d9453792d084884",
+      "source_bytes": 547277,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "Serie_A",
+      "league": "italy_serie_a",
+      "season_start_year": 2025,
+      "url": "https://understat.com/getLeagueData/Serie_A/2025",
+      "sha256": "741bc56ed7f3e9c3a5bb7808cb1a3b2af33bff395e7c22df00aedd91740fd32a",
+      "source_bytes": 543256,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "Ligue_1",
+      "league": "france_ligue_1",
+      "season_start_year": 2018,
+      "url": "https://understat.com/getLeagueData/Ligue_1/2018",
+      "sha256": "cae813e9475dac13e24c16201fc79af9484574a2bb6846333e7a1d6a9c2b79e1",
+      "source_bytes": 529340,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "Ligue_1",
+      "league": "france_ligue_1",
+      "season_start_year": 2019,
+      "url": "https://understat.com/getLeagueData/Ligue_1/2019",
+      "sha256": "a60aaa2d517c01fb1c454ea2943c5ce1d0239783d92d047cd453570a4f3e94bd",
+      "source_bytes": 456256,
+      "records_imported": 279,
+      "status": "imported"
+    },
+    {
+      "league_code": "Ligue_1",
+      "league": "france_ligue_1",
+      "season_start_year": 2020,
+      "url": "https://understat.com/getLeagueData/Ligue_1/2020",
+      "sha256": "73fcb50c98b15f29117bb0044b098a41af8c49d72f48e60dd714ef2736f05e3e",
+      "source_bytes": 538703,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "Ligue_1",
+      "league": "france_ligue_1",
+      "season_start_year": 2021,
+      "url": "https://understat.com/getLeagueData/Ligue_1/2021",
+      "sha256": "3bb3ded24ba5beab3f82376f7168d963a0451fce0784d146bedd90a9ee3c6621",
+      "source_bytes": 543527,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "Ligue_1",
+      "league": "france_ligue_1",
+      "season_start_year": 2022,
+      "url": "https://understat.com/getLeagueData/Ligue_1/2022",
+      "sha256": "0142c4fde4cef63a696f40452675940e8e900de2809681b9173dc33ef6ad08dc",
+      "source_bytes": 543113,
+      "records_imported": 380,
+      "status": "imported"
+    },
+    {
+      "league_code": "Ligue_1",
+      "league": "france_ligue_1",
+      "season_start_year": 2023,
+      "url": "https://understat.com/getLeagueData/Ligue_1/2023",
+      "sha256": "5194c113a0f858d066bd7538b49bbdba9053a63b3cb6e7b7bc6e672ed737747f",
+      "source_bytes": 456479,
+      "records_imported": 306,
+      "status": "imported"
+    },
+    {
+      "league_code": "Ligue_1",
+      "league": "france_ligue_1",
+      "season_start_year": 2024,
+      "url": "https://understat.com/getLeagueData/Ligue_1/2024",
+      "sha256": "a5349190f4b31fa23a9d94c39cdf6848fd2509ba520e6af97767f3168541c447",
+      "source_bytes": 461009,
+      "records_imported": 306,
+      "status": "imported"
+    },
+    {
+      "league_code": "Ligue_1",
+      "league": "france_ligue_1",
+      "season_start_year": 2025,
+      "url": "https://understat.com/getLeagueData/Ligue_1/2025",
+      "sha256": "b21b639526e89731a7374cf878f82ca0f692264ef1184588f761e1f0aa8ed747",
+      "source_bytes": 464794,
+      "records_imported": 306,
+      "status": "imported"
+    },
+    {
+      "league_code": "EPL",
+      "league": "england_premier_league",
+      "season_start_year": 2026,
+      "url": "https://understat.com/getLeagueData/EPL/2026",
+      "sha256": "2b6256c90eb44a217b1e8d66b098d073f278c5bf22fbe03a6cb78adf1d447805",
+      "source_bytes": 288699,
+      "records_imported": 71,
+      "status": "imported"
+    },
+    {
+      "league_code": "La_Liga",
+      "league": "spain_la_liga",
+      "season_start_year": 2026,
+      "url": "https://understat.com/getLeagueData/La_Liga/2026",
+      "sha256": "b9ad17e47d0dfff335b6fe91b61b755d64b1ec30540bb3adb4f2b82a15a8bacc",
+      "source_bytes": 313359,
+      "records_imported": 89,
+      "status": "imported"
+    },
+    {
+      "league_code": "Bundesliga",
+      "league": "germany_bundesliga",
+      "season_start_year": 2026,
+      "url": "https://understat.com/getLeagueData/Bundesliga/2026",
+      "sha256": "196cc42a861808324340cdb78b546b7ac61fdd6e44867e031f7c69d8b6ebb84f",
+      "source_bytes": 247422,
+      "records_imported": 55,
+      "status": "imported"
+    },
+    {
+      "league_code": "Serie_A",
+      "league": "italy_serie_a",
+      "season_start_year": 2026,
+      "url": "https://understat.com/getLeagueData/Serie_A/2026",
+      "sha256": "c2c733e876a52557f030e119f1cde83bf4320be2b283863f65ba4c8bb877ad5b",
+      "source_bytes": 296390,
+      "records_imported": 71,
+      "status": "imported"
+    },
+    {
+      "league_code": "Ligue_1",
+      "league": "france_ligue_1",
+      "season_start_year": 2026,
+      "url": "https://understat.com/getLeagueData/Ligue_1/2026",
+      "sha256": "2b8e7421e189dd3cb96b85031a38eca4f5d3b932492ef25e478b6763f6907214",
+      "source_bytes": 255574,
+      "records_imported": 64,
+      "status": "imported"
+    }
+  ],
+  "skipped_count": 0,
+  "skipped_reasons": {},
+  "skipped_sample": [],
+  "status": "IMPORTED",
+  "join_audit": {
+    "file": "understat_xg_join_audit.json",
+    "exact_fixture_key_matches": 14266,
+    "matched_result_coverage": 0.99867,
+    "status": "JOIN_COVERAGE_MEASURED"
+  }
+}

@@ -1,0 +1,50 @@
+name: M99 Frozen Prediction Regression Audit
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/compare_frozen_m99_predictions.py"
+      - "tests/test_frozen_prediction_comparison.py"
+      - "scripts/freeze_m99_predictions.py"
+      - "tests/test_freeze_m99_predictions.py"
+      - "model.py"
+      - "engine.py"
+      - "scripts/audit_prediction_provenance.py"
+      - "tests/test_prediction_provenance_audit.py"
+      - "scripts/validate_release_gate.py"
+      - "scripts/evaluate_independent_holdout.py"
+      - "tests/test_independent_holdout.py"
+      - ".github/workflows/m99-frozen-prediction-regression.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-regression-comparator:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test same-fixture regression comparator
+        run: python -m unittest discover -s tests -p "test_frozen_prediction_comparison.py" -v
+      - name: Verify CLI help
+        run: python scripts/compare_frozen_m99_predictions.py --help
+      - name: Test rolling-origin baseline math
+        run: python -m unittest discover -s tests -p "test_independent_holdout.py" -v
+      - name: Rebuild rolling-origin holdout with per-match probabilities
+        run: python scripts/evaluate_independent_holdout.py
+      - name: Test frozen prediction evidence builder
+        run: python -m unittest discover -s tests -p "test_freeze_m99_predictions.py" -v
+      - name: Verify evidence builder CLI help
+        run: python scripts/freeze_m99_predictions.py --help
+      - name: Test frozen prediction provenance audit
+        run: python -m unittest discover -s tests -p "test_prediction_provenance_audit.py" -v
+      - name: Run provenance audit and preserve blockers
+        run: python scripts/audit_prediction_provenance.py
+      - name: Rebuild explicit release gate report
+        run: python scripts/validate_release_gate.py

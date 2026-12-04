@@ -1,0 +1,77 @@
+name: Import historical bookmaker odds
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/import_historical_odds.py"
+      - "tests/test_historical_odds.py"
+      - "scripts/backtest_asian_handicap.py"
+      - "tests/test_asian_handicap_backtest.py"
+      - "scripts/backtest_market_odds.py"
+      - "tests/test_market_odds_baseline.py"
+      - "scripts/backtest_over_under.py"
+      - "tests/test_over_under_backtest.py"
+      - ".github/workflows/import-historical-odds.yml"
+
+concurrency:
+  group: m99-shared-report-writes
+  queue: max
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  import-odds:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Sync main before importing data
+        run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run all unit tests
+        env:
+          PYTHONPATH: review
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Import historical bookmaker odds
+        run: python scripts/import_historical_odds.py
+      - name: Score joined 1X2 market probabilities
+        run: python scripts/backtest_market_odds.py
+      - name: Score joined over-under market probabilities
+        run: python scripts/backtest_over_under.py
+      - name: Score Asian handicap settlement diagnostic
+        run: python scripts/backtest_asian_handicap.py
+      - name: Audit imported odds structure
+        run: python scripts/audit_historical_odds.py
+      - name: Rebuild feature availability against imported archives
+        run: python scripts/audit_feature_availability.py
+      - name: Commit odds dataset and reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/matches/historical_odds_2018_2026.jsonl data/matches/historical_odds_manifest.json data/matches/market_odds_backtest.json data/matches/over_under_market_backtest.json data/matches/asian_handicap_market_backtest.json data/matches/historical_odds_quality_audit.json data/matches/feature_availability_audit.json
+          # This report was previously ignored and remained a zero-byte tracked artifact.
+          git add -f data/matches/market_odds_backtest.json
+          if git diff --cached --quiet; then
+            echo "Historical odds dataset is unchanged."
+          else
+            git commit -m "Import historical bookmaker odds"
+            git pull --rebase origin main
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || exit 1
+              if git push; then
+                exit 0
+              fi
+              sleep $((attempt * 2))
+            done
+            exit 1
+          fi
+

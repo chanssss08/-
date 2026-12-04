@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "status": "THIRD_PARTY_TIMESTAMPED_ODDS_AGGREGATOR_SNAPSHOT_UNAUTHENTICATED",
+  "collected_at_declared": "2026-10-27T17:45:40+08:00",
+  "source_authentication": false,
+  "bookmaker_origination_authenticated": false,
+  "source_risks": [
+    "Snapshot source timestamps and bookmakers quoted by aggregators, no native bookmaker captured bytes or independent provider UTC clocks.",
+    "Query time is not necessarily the quote capture time.",
+    "Markets may be suspended near kickoff, prices can change.",
+    "Screenshot market values not used."
+  ],
+  "matches": [
+    {
+      "code": "001",
+      "match": "Kyoto Sanga vs Newcastle Jets",
+      "kickoff_local": "2026-10-27T18:00:00+08:00",
+      "source_last_quote_at": "2026-10-27T12:31:00+07:00",
+      "source_timezone": "Asia/Jakarta",
+      "source_url": "https://betsgo-global.com/id/matches/kyoto-vs-newcastle-jets-20261027-c7c3cx/",
+      "quotes": [
+        {
+          "bookmaker": "Pinnacle",
+          "market": "1x2",
+          "first": [
+            1.45,
+            5.15,
+            4.89
+          ],
+          "last": [
+            1.47,
+            5.45,
+            5.23
+          ]
+        },
+        {
+          "bookmaker": "bet365",
+          "market": "1x2",
+          "last": [
+            1.42,
+            4.5,
+            5
+          ]
+        },
+        {
+          "bookmaker": "Pinnacle",
+          "market": "asian",
+          "side": "home",
+          "first_line": -1,
+          "last_line": -1.5,
+          "last_home_decimal": 2.15,
+          "last_away_decimal": 1.71,
+          "detail": "line moved from -1 to -1.5 per source 26-Oct, main -1.5 at 27-Oct 12:31 WIB"
+        },
+        {
+          "bookmaker": "Pinnacle",
+          "market": "totals",
+          "first_main_line": 3,
+          "last_main_line": 3,
+          "intermediate_line": 3.5,
+          "last_over_decimal": 1.71,
+          "last_under_decimal": 2.15,
+          "detail": "changed 3.5 -> 3 at 12:31 WIB; not a straightforward upward-only total trajectory"
+        }
+      ]
+    },
+    {
+      "code": "002",
+      "match": "Daejeon Hana Citizen vs Vissel Kobe",
+      "kickoff_local": "2026-10-27T18:00:00+08:00",
+      "source_last_quote_at": "2026-10-27T04:56:00Z",
+      "source_url": "https://betsgo-global.com/en/matches/daejeon-vs-vissel-kobe-20261027-89rejy/",
+      "quotes": [
+        {
+          "bookmaker": "Pinnacle",
+          "market": "1x2",
+          "first": [
+            2.67,
+            3.4,
+            2.46
+          ],
+          "last": [
+            2.41,
+            3.65,
+            2.77
+          ],
+          "detail": "Home price had fallen as low as 2.25 on 26 Oct, rebounded to 2.41 Oct 27, not monotonic support"
+        },
+        {
+          "bookmaker": "bet365",
+          "market": "1x2",
+          "last": [
+            2.45,
+            3.3,
+            2.55
+          ]
+        },
+        {
+          "bookmaker": "bet365",
+          "market": "asian",
+          "line": 0,
+          "first_home_decimal": 1.85,
+          "first_away_decimal": 1.95,
+          "last_home_decimal": 1.72,
+          "last_away_decimal": 2.08,
+          "last_recorded_at": "2026-10-27T02:40:00Z"
+        },
+        {
+          "bookmaker": "Pinnacle",
+          "market": "asian",
+          "line": 0,
+          "status": "suspended_on_last_aggregator_comparison"
+        },
+        {
+          "bookmaker": "Pinnacle",
+          "market": "totals",
+          "line": 2.5,
+          "first_over_decimal": 1.92,
+          "first_under_decimal": 1.84,
+          "last_over_decimal": 1.93,
+          "last_under_decimal": 1.91
+        }
+      ]
+    },
+    {
+      "code": "003",
+      "match": "Beijing Guoan vs Jeonbuk Hyundai Motors",
+      "kickoff_local": "2026-10-27T20:15:00+08:00",
+      "source_url": "https://bbidt.name/match/fm_wrhuime3SzEP/odds",
+      "source_last_quote_at": null,
+      "quotes": [
+        {
+          "bookmaker": "bet365",
+          "market": "1x2",
+          "first": [
+            2.2,
+            3.4,
+            2.75
+          ],
+          "last": [
+            2.2,
+            3.4,
+            2.75
+          ]
+        },
+        {
+          "bookmaker": "1xBet",
+          "market": "1x2",
+          "first": [
+            2.2,
+            3.65,
+            3.14
+          ],
+          "last": [
+            2.38,
+            3.66,
+            2.83
+          ]
+        },
+        {
+          "bookmaker": "Crown",
+          "market": "1x2",
+          "first": [
+            2.11,
+            3.5,
+            2.77
+          ],
+          "last": [
+            2.2,
+            3.45,
+            2.65
+          ]
+        },
+        {
+          "bookmaker": "bet365",
+          "market": "asian",
+          "first_home_line": -0.25,
+          "last_home_line": -0.25,
+          "first_home_decimal": 2,
+          "first_away_decimal": 1.8,
+          "last_home_decimal": 2,
+          "last_away_decimal": 1.8
+        },
+        {
+          "bookmaker": "1xBet",
+          "market": "asian",
+          "first_home_line": -0.25,
+          "last_home_line": 0,
+          "first_home_decimal": 1.92,
+          "first_away_decimal": 1.9,
+          "last_home_decimal": 1.76,
+          "last_away_decimal": 2.08
+        },
+        {
+          "bookmaker": "bet365",
+          "market": "totals",
+          "line": 2.75,
+          "first_over_decimal": 1.9,
+          "first_under_decimal": 1.9,
+          "last_over_decimal": 1.88,
+          "last_under_decimal": 1.93
+        }
+      ],
+      "supplementary_bookmaker_page": {
+        "url": "https://stake.com/sports/soccer/international-clubs/afc-champions-league/46823332-beijing-guoan-jeonbuk-fc",
+        "price_for_1x2": [
+          2.35,
+          3.5,
+          2.65
+        ],
+        "quote_timestamp_unavailable": true
+      }
+    }
+  ],
+  "outcome": "DATA_CAPTURE_ONLY_NOT_ODDS_MODEL_PROBABILITY_OR_BETTING_RECOMMENDATION",
+  "production_ready": false,
+  "no_live_provenance_certified": true
+}

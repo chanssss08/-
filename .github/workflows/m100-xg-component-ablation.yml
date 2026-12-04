@@ -1,0 +1,80 @@
+name: M100 measured xG correlated-component ablation
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/audit_m100_xg_component_ablation.py'
+      - 'tests/test_m100_xg_component_ablation.py'
+      - '.github/workflows/m100-xg-component-ablation.yml'
+  push:
+    paths:
+      - 'scripts/audit_m100_xg_component_ablation.py'
+      - 'tests/test_m100_xg_component_ablation.py'
+      - 'data/matches/understat_xg_2018_2026.jsonl'
+      - '.github/workflows/m100-xg-component-ablation.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: m99-shared-report-writes
+  cancel-in-progress: false
+
+jobs:
+  evaluate-prior-calendar-ablations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate xG ablation implementation and leakage safeguards
+        run: |
+          python -m py_compile scripts/audit_m100_xg_component_ablation.py
+          python -m unittest discover -s tests -p 'test_m100_xg_component_ablation.py' -v
+      - name: Run paired historical xG component comparisons on all archived fixtures
+        run: |
+          python scripts/audit_m100_xg_component_ablation.py \
+            --input data/matches/understat_xg_2018_2026.jsonl \
+            --output data/matches/.m100_component_ablation_tmp.json
+      - name: Verify no component analysis is represented as production evidence
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path('data/matches/.m100_component_ablation_tmp.json')
+          result = json.loads(p.read_text(encoding='utf-8'))
+          assert result['status'] == 'CALENDAR_ABLATION_DIAGNOSTIC_NOT_AUTHENTICATED'
+          assert result['historical_availability_verified'] is False
+          assert result['untouched_holdout_verified'] is False
+          assert result['production_ready'] is False
+          assert result['same_fixture_pairing']
+          assert result['same_day_history_excluded']
+          assert result['target_score_not_a_feature']
+          assert result['model_market_blend_weight'] == 0
+          assert result['model_lineup_weight'] == 0
+          assert len(set(v['matches'] for v in result['overall'].values())) == 1
+          assert result['evaluated_matches'] > 0
+          p.replace('data/matches/m100_component_ablation_diagnostic.json')
+          print(json.dumps({
+              'evaluated_matches': result['evaluated_matches'],
+              'data_rows': result['total_archive_rows'],
+              'model_components': result['overall'],
+              'method': result['status'],
+          }))
+          PY
+      - name: Commit reproducible diagnostic report only on main
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/matches/m100_component_ablation_diagnostic.json
+          if git diff --cached --quiet; then
+            echo 'No component ablation report changes'
+          else
+            git commit -m 'Report M100 historical xG components on paired calendar-only fixtures'
+            git pull --rebase origin main
+            git push origin main
+          fi

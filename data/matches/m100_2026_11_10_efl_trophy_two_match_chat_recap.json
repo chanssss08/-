@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "status": "MANUAL_CHAT_FORECAST_POSTMATCH_REVIEW_NON_MODEL_RELEASE",
+  "recorded_at_date_utc": "2026-11-11",
+  "match_count": 2,
+  "selection_basis": "Two fixtures explicitly analyzed in preceding conversation; no later match replacement or omitted fixture",
+  "source_scope": "Postmatch 90-minute results retrieved from multiple public pages. Numeric statistics are third-party provider estimates; xG figures vary. Pre-match directions manually transcribed from earlier chat, not cryptographic frozen model predictions.",
+  "authoritative_forecast_freeze_authenticated": false,
+  "original_m100_engine_predictions_available": false,
+  "original_bookmaker_opening_closing_quotes_authenticated": false,
+  "model_performance_or_production_authorized": false,
+  "no_lineup_feature_used": true,
+  "fixtures": [
+    {
+      "match_id": "2026-11-10-eflt-north-f-burton-notts",
+      "competition": "EFL Trophy Northern Group F",
+      "kickoff_utc": "2026-11-10T19:00:00Z",
+      "home": "Burton Albion",
+      "away": "Notts County",
+      "final_score": {
+        "home": 0,
+        "away": 3
+      },
+      "halftime_score": {
+        "home": 0,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": 20,
+          "scorer": "Dean Campbell",
+          "team": "away"
+        },
+        {
+          "minute": 71,
+          "scorer": "Luka Smyth",
+          "team": "away"
+        },
+        {
+          "minute": 75,
+          "scorer": "Max Sanders",
+          "team": "away"
+        }
+      ],
+      "shots": {
+        "home": 3,
+        "away": 17
+      },
+      "shots_on_target": {
+        "home": 1,
+        "away": 5
+      },
+      "postmatch_xg_by_provider": [
+        {
+          "source": "flashsportapp",
+          "home": 0.08,
+          "away": 2.79
+        },
+        {
+          "source": "scorebeeper",
+          "home": 0.07,
+          "away": 2.36
+        }
+      ],
+      "pre_match_recorded_recommendations": {
+        "one_x_two": "home_win_lean_draw_cover",
+        "asian_handicap": {
+          "team": "home",
+          "line": 0
+        },
+        "over_2_5": "over",
+        "asian_total_3": "no_force_direction",
+        "btts": "yes",
+        "primary_score": "1-1",
+        "secondary_score": "2-1"
+      },
+      "retrospective_settlement": {
+        "one_x_two": "LOSS",
+        "asian_handicap": "LOSS",
+        "over_2_5": "WIN",
+        "asian_total_3_at_full_three": "PUSH_IF_OVER_OR_UNDER_3_WAS_SELECTED",
+        "btts": "LOSS",
+        "primary_score_exact": false,
+        "any_candidate_score_exact": false
+      },
+      "diagnostic": "Home motivation and supposed away 120-minute fatigue were overemphasized; the match was one-sided: shots 3-17 and measured postmatch xG vastly favored visitors. No evidence sufficient to infer a numerical fatigue coefficient correction.",
+      "sources": [
+        "https://www.futbol24.com/match/2026/11/10/national/England/Football-League-Trophy/2026-2027/Northern-Group-F/Burton-Albion/vs/Notts-County",
+        "https://www.kovascore.com/football/match/efl-trophy/burton-albion-notts-county-4805902",
+        "https://flashsportapp.com/en/football/match/burton-albion-notts-county-2026-11-10-1588846/",
+        "https://scorebeeper.com/fixtures/burton-albion-vs-notts-county/19809118"
+      ]
+    },
+    {
+      "match_id": "2026-11-10-eflt-south-h-bromley-mk",
+      "competition": "EFL Trophy Southern Group H",
+      "kickoff_utc": "2026-11-10T19:30:00Z",
+      "home": "Bromley",
+      "away": "Milton Keynes Dons",
+      "final_score": {
+        "home": 1,
+        "away": 2
+      },
+      "halftime_score": {
+        "home": 1,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": 22,
+          "scorer": "Nicke Kabamba",
+          "team": "home"
+        },
+        {
+          "minute": 27,
+          "scorer": "Callum Paterson",
+          "team": "away"
+        },
+        {
+          "minute": 51,
+          "scorer": "Jack Burke",
+          "team": "away"
+        }
+      ],
+      "shots": {
+        "home": 18,
+        "away": 12
+      },
+      "shots_on_target": {
+        "home": 4,
+        "away": 4
+      },
+      "postmatch_xg_by_provider": [
+        {
+          "source": "flashsportapp",
+          "home": 1.42,
+          "away": 1.61
+        },
+        {
+          "source": "scorebeeper",
+          "home": 1.38,
+          "away": 1.76
+        }
+      ],
+      "pre_match_recorded_recommendations": {
+        "one_x_two": "away_win",
+        "asian_handicap": {
+          "team": "away",
+          "line": -0.5
+        },
+        "over_2_5": "over",
+        "asian_total_3": "no_force_direction",
+        "btts": "yes_lean",
+        "primary_score": "0-2",
+        "secondary_score": "1-2"
+      },
+      "retrospective_settlement": {
+        "one_x_two": "WIN",
+        "asian_handicap": "WIN",
+        "over_2_5": "WIN",
+        "asian_total_3_at_full_three": "PUSH_IF_OVER_OR_UNDER_3_WAS_SELECTED",
+        "btts": "WIN",
+        "primary_score_exact": false,
+        "any_candidate_score_exact": true
+      },
+      "diagnostic": "Away side made 11 changes yet won; avoid treating changes alone as guaranteed underperformance. Home had 18 shots and 57% possession; postmatch xG was close and does not justify framing the outcome as a dominant victory.",
+      "sources": [
+        "https://www.futbol24.com/match/2026/11/10/national/England/Football-League-Trophy/2026-2027/Southern-Group-H/Bromley/vs/MK-Dons",
+        "https://www.miltonkeynes.co.uk/sport/football/mk-dons/dons-see-off-bromley-to-progress-into-knock-out-stages-of-the-trophy-9343327",
+        "https://flashsportapp.com/en/football/match/bromley-milton-keynes-dons-2026-11-10-1588906/",
+        "https://scorebeeper.com/fixtures/bromley-vs-milton-keynes-dons/19809107"
+      ]
+    }
+  ],
+  "summary": {
+    "one_x_two_correct": 1,
+    "one_x_two_total": 2,
+    "asian_handicap_correct_at_recorded_lines": 1,
+    "asian_handicap_total": 2,
+    "over_2_5_correct": 2,
+    "over_2_5_total": 2,
+    "btts_correct": 1,
+    "btts_total": 2,
+    "asian_total_3_push_count_conditional": 2,
+    "score_primary_exact": 0,
+    "score_any_two_candidates_exact": 1
+  },
+  "model_patch_policy": "NO_PARAMETER_CHANGE_FROM_TWO_MATCHES; do not use retrospective xG or postmatch lineup data as prematch input; audit fatigue and motivation group weights separately on a much larger verified cohort.",
+  "production_ready": false,
+  "selection_recommendation": "NO_CALL"
+}

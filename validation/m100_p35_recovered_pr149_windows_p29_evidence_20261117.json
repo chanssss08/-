@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "status": "P35_PRIOR_PR149_REAL_WINDOWS_P29_REPLAY_EVIDENCE_RECOVERED_MAIN_NOT_RERUN",
+  "reviewed_at": "2026-11-17",
+  "source_branch": "research/m100-p30-integrated-offline-acceptance-20261116",
+  "source_pr": "https://github.com/chanssss08/M99-6-Football--Analysis/pull/149",
+  "source_doc": "docs/M100_P291_LOCAL_FOLLOWUP_20261116.md",
+  "source_doc_blob_sha": "651a76ddb9902b308b4d8f8dd07ea0d4391a2b96",
+  "source_evidence": "validation/pr149_followup_20261116_evidence.json",
+  "source_evidence_git_blob_sha": "2d60aa8f1a4b2a0d2a177dc1a4df70106c806228",
+  "source_windows_python": "3.12.14",
+  "recorded_real_original_p29_run": {
+    "real_original_45_gzip_bodies": true,
+    "original_14635_jsonl_rows": true,
+    "matched_fixture_cases": 3657,
+    "verified_child_stdout_status": "P29_ORIGINAL_SOURCE_VERIFIED_FIVE_MARKETS_JOINT_RESEARCH_ONLY",
+    "real_p29_child_process_returncode": 0,
+    "actual_integrated_process_returncode": 0,
+    "discovered_tests": 1631,
+    "original_source_branch_all_1631_tests_passed": true,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "verified_independently_this_turn_from_provided_gzip_evidence": [
+      "integrated-retry1.returncode.txt:0",
+      "retry-integrated-child-0.stdout.txt:1631",
+      "retry-integrated-child-3.stdout.txt:exact successful P29 status",
+      "retry-integrated-children.json:all four subprocesses returncode 0"
+    ]
+  },
+  "distinct_caveats": [
+    "These results pertain to a PR149 Windows source snapshot, not a fresh full execution of the current main branch or P3.4.",
+    "PR149's full research validation left 50 current registered fixtures but only 34 original frozen forecasts; this 16-fixture gap is deliberately still blocked.",
+    "Original source bytes and P29 five-market research consistency do not authenticate pre-kickoff historical source availability or prospective betting performance.",
+    "Original P3.1 goal-shape 3657-case Python source replay was not executed by this recovered P29 acceptance.",
+    "Nine reviewed regression test corrections and P2.2/P2.3 source fixes are ported to main in P3.5, not the entire diverged research branch."
+  ],
+  "official_prediction_weights_changed": false,
+  "production_ready": false,
+  "selection_recommendation": "NO_CALL",
+  "current_main_forward_cohort_independently_checked": {
+    "registry_file_blob_sha": "3eb2d99017d67c310ead6f54cfca578f01163046",
+    "original_forecast_index_blob_sha": "3cbe3fb6d263e0ea251f5e63d59e96c655358b40",
+    "distinct_registered_fixtures": 50,
+    "distinct_archived_original_forecasts": 34,
+    "registered_missing_original_frozen_forecast": 16,
+    "full_current_forward_cohort_accuracy_certifiable": false,
+    "source": "main branch original JSON indices; count deduplicated across all registry runs"
+  }
+}

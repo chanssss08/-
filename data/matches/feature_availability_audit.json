@@ -1,0 +1,312 @@
+{
+  "generated_at_utc": "2026-10-25T07:38:14.670565+00:00",
+  "dataset": "openfootball_2018_2025.jsonl",
+  "odds_dataset": "historical_odds_2018_2026.jsonl",
+  "xg_dataset": "understat_xg_2018_2026.jsonl",
+  "records_checked": 14285,
+  "distinct_row_schemas": 2,
+  "most_common_schema_fields": [
+    "away_goals",
+    "away_team",
+    "date",
+    "home_goals",
+    "home_team",
+    "league",
+    "match_id",
+    "result",
+    "season",
+    "source",
+    "source_url"
+  ],
+  "result_field_coverage": {
+    "match_id": {
+      "present": 14285,
+      "non_null": 14285,
+      "coverage": 1.0
+    },
+    "date": {
+      "present": 14285,
+      "non_null": 14285,
+      "coverage": 1.0
+    },
+    "season": {
+      "present": 14285,
+      "non_null": 14285,
+      "coverage": 1.0
+    },
+    "league": {
+      "present": 14285,
+      "non_null": 14285,
+      "coverage": 1.0
+    },
+    "home_team": {
+      "present": 14285,
+      "non_null": 14285,
+      "coverage": 1.0
+    },
+    "away_team": {
+      "present": 14285,
+      "non_null": 14285,
+      "coverage": 1.0
+    },
+    "home_goals": {
+      "present": 14285,
+      "non_null": 14285,
+      "coverage": 1.0
+    },
+    "away_goals": {
+      "present": 14285,
+      "non_null": 14285,
+      "coverage": 1.0
+    },
+    "result": {
+      "present": 14285,
+      "non_null": 14285,
+      "coverage": 1.0
+    }
+  },
+  "feature_availability_schema_version": 2,
+  "archived_feature_groups": {
+    "xg": {
+      "fields": [
+        "home_xg",
+        "away_xg"
+      ],
+      "source_dataset": "understat_xg_2018_2026.jsonl",
+      "records_checked": 14635,
+      "non_null_by_field": {
+        "home_xg": 14635,
+        "away_xg": 14635
+      },
+      "complete_rows": 14635,
+      "coverage": 1.0,
+      "status": "AVAILABLE",
+      "source": "Understat",
+      "archive_row_completeness": 1.0,
+      "archive_to_result_row_ratio_not_coverage": 1.024501,
+      "coverage_denominator": "xg_archive_rows",
+      "parse_error_count": 0,
+      "unique_source_match_ids": 14635,
+      "exact_fixture_key_matches": 14266,
+      "matched_result_coverage": 0.99867,
+      "matched_result_coverage_denominator": "historical_result_rows",
+      "matched_result_coverage_is_prematch": false,
+      "coverage_by_league": {
+        "england_premier_league": {
+          "results": 3040,
+          "xg_records": 3111,
+          "exact_matches": 3040,
+          "coverage": 1.0
+        },
+        "france_ligue_1": {
+          "results": 2717,
+          "xg_records": 2781,
+          "exact_matches": 2705,
+          "coverage": 0.995583
+        },
+        "germany_bundesliga": {
+          "results": 2448,
+          "xg_records": 2503,
+          "exact_matches": 2447,
+          "coverage": 0.999592
+        },
+        "italy_serie_a": {
+          "results": 3040,
+          "xg_records": 3111,
+          "exact_matches": 3037,
+          "coverage": 0.999013
+        },
+        "spain_la_liga": {
+          "results": 3040,
+          "xg_records": 3129,
+          "exact_matches": 3037,
+          "coverage": 0.999013
+        }
+      }
+    },
+    "lineups": {
+      "fields": [
+        "home_lineup",
+        "away_lineup"
+      ],
+      "source_dataset": "openfootball_2018_2025.jsonl",
+      "records_checked": 14285,
+      "non_null_by_field": {
+        "home_lineup": 0,
+        "away_lineup": 0
+      },
+      "complete_rows": 0,
+      "coverage": 0.0,
+      "status": "NOT_AVAILABLE"
+    },
+    "injuries": {
+      "fields": [
+        "home_injuries",
+        "away_injuries"
+      ],
+      "source_dataset": "openfootball_2018_2025.jsonl",
+      "records_checked": 14285,
+      "non_null_by_field": {
+        "home_injuries": 0,
+        "away_injuries": 0
+      },
+      "complete_rows": 0,
+      "coverage": 0.0,
+      "status": "NOT_AVAILABLE"
+    },
+    "1x2_odds": {
+      "fields": [
+        "home_odds",
+        "draw_odds",
+        "away_odds"
+      ],
+      "source_dataset": "historical_odds_2018_2026.jsonl",
+      "records_checked": 14284,
+      "non_null_by_field": {
+        "home_odds": 14284,
+        "draw_odds": 14284,
+        "away_odds": 14284
+      },
+      "complete_rows": 14284,
+      "coverage": 1.0,
+      "status": "AVAILABLE",
+      "parse_error_count": 0
+    },
+    "asian_handicap_odds": {
+      "fields": [
+        "handicap_line",
+        "home_handicap_odds",
+        "away_handicap_odds"
+      ],
+      "source_dataset": "historical_odds_2018_2026.jsonl",
+      "records_checked": 14284,
+      "non_null_by_field": {
+        "handicap_line": 12452,
+        "home_handicap_odds": 12452,
+        "away_handicap_odds": 12452
+      },
+      "complete_rows": 12452,
+      "coverage": 0.871745,
+      "status": "AVAILABLE",
+      "parse_error_count": 0
+    },
+    "over_under_odds": {
+      "fields": [
+        "over_under_line",
+        "over_odds",
+        "under_odds"
+      ],
+      "source_dataset": "historical_odds_2018_2026.jsonl",
+      "records_checked": 14284,
+      "non_null_by_field": {
+        "over_under_line": 12457,
+        "over_odds": 12457,
+        "under_odds": 12457
+      },
+      "complete_rows": 12457,
+      "coverage": 0.872095,
+      "status": "AVAILABLE",
+      "parse_error_count": 0
+    }
+  },
+  "pre_match_feature_groups": {
+    "xg": {
+      "fields": [
+        "home_xg",
+        "away_xg"
+      ],
+      "source_dataset": "understat_xg_2018_2026.jsonl",
+      "records_checked": 14635,
+      "complete_rows": 0,
+      "coverage": 0.0,
+      "status": "POST_MATCH_MEASUREMENT_ONLY",
+      "archived_complete_rows": 14635,
+      "archived_coverage": 1.0,
+      "pre_kickoff_availability_verified": false,
+      "reason": "Understat target-match xG measures the completed match; derive strictly prior-match features separately."
+    },
+    "lineups": {
+      "fields": [
+        "home_lineup",
+        "away_lineup"
+      ],
+      "source_dataset": "openfootball_2018_2025.jsonl",
+      "records_checked": 14285,
+      "complete_rows": 0,
+      "coverage": 0.0,
+      "status": "NOT_AVAILABLE",
+      "archived_complete_rows": 0,
+      "archived_coverage": 0.0,
+      "pre_kickoff_availability_verified": false,
+      "reason": "Archive value coverage does not prove field-level availability before kickoff."
+    },
+    "injuries": {
+      "fields": [
+        "home_injuries",
+        "away_injuries"
+      ],
+      "source_dataset": "openfootball_2018_2025.jsonl",
+      "records_checked": 14285,
+      "complete_rows": 0,
+      "coverage": 0.0,
+      "status": "NOT_AVAILABLE",
+      "archived_complete_rows": 0,
+      "archived_coverage": 0.0,
+      "pre_kickoff_availability_verified": false,
+      "reason": "Archive value coverage does not prove field-level availability before kickoff."
+    },
+    "1x2_odds": {
+      "fields": [
+        "home_odds",
+        "draw_odds",
+        "away_odds"
+      ],
+      "source_dataset": "historical_odds_2018_2026.jsonl",
+      "records_checked": 14284,
+      "complete_rows": 0,
+      "coverage": 0.0,
+      "status": "NOT_VERIFIED_FOR_PREMATCH",
+      "archived_complete_rows": 14284,
+      "archived_coverage": 1.0,
+      "pre_kickoff_availability_verified": false,
+      "reason": "Archive value coverage does not prove field-level availability before kickoff."
+    },
+    "asian_handicap_odds": {
+      "fields": [
+        "handicap_line",
+        "home_handicap_odds",
+        "away_handicap_odds"
+      ],
+      "source_dataset": "historical_odds_2018_2026.jsonl",
+      "records_checked": 14284,
+      "complete_rows": 0,
+      "coverage": 0.0,
+      "status": "NOT_VERIFIED_FOR_PREMATCH",
+      "archived_complete_rows": 12452,
+      "archived_coverage": 0.871745,
+      "pre_kickoff_availability_verified": false,
+      "reason": "Archive value coverage does not prove field-level availability before kickoff."
+    },
+    "over_under_odds": {
+      "fields": [
+        "over_under_line",
+        "over_odds",
+        "under_odds"
+      ],
+      "source_dataset": "historical_odds_2018_2026.jsonl",
+      "records_checked": 14284,
+      "complete_rows": 0,
+      "coverage": 0.0,
+      "status": "NOT_VERIFIED_FOR_PREMATCH",
+      "archived_complete_rows": 12457,
+      "archived_coverage": 0.872095,
+      "pre_kickoff_availability_verified": false,
+      "reason": "Archive value coverage does not prove field-level availability before kickoff."
+    }
+  },
+  "historical_pre_kickoff_availability_verified": false,
+  "parse_error_count": 0,
+  "parse_errors_sample": [],
+  "status": "RESULTS_ONLY_LIMITED_FOR_PREDICTION",
+  "interpretation": "The results archive contains completed scores and fixture metadata. 1X2 and over/under coverage, when an odds archive exists, is measured separately against that archive. Archive coverage is reported in archived_feature_groups and must not be interpreted as pre-match availability. Understat target-match xG is a post-match measurement, not that fixture's pre-match input. xG archive-row completeness and exact-fixture match coverage have different denominators; archive-to-results density is not coverage. Strictly prior-match rolling xG remains a separate diagnostic and requires historical availability evidence. Any result-only baseline must be time-split and labelled as limited."
+}

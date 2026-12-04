@@ -1,0 +1,449 @@
+name: M100 verify real postmatch ESPN results (RESEARCH ONLY)
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 4 * * *'
+  push:
+    paths:
+      - 'scripts/m100_forward_postmatch_review.py'
+      - 'scripts/m100_windows_postmatch_runner.py'
+      - 'tests/test_m100_windows_postmatch_runner.py'
+      - 'scripts/m100_unique_forward_cohort.py'
+      - 'scripts/m100_forward_scorecard_health.py'
+      - 'scripts/m100_forward_calibration_gate.py'
+      - 'scripts/m100_first_confirmed_outcome_ledger.py'
+      - 'scripts/m100_durable_espn_postmatch_bytes.py'
+      - 'scripts/m100_cold_revalidate_outcomes.py'
+      - 'scripts/m100_forward_observed_subset_diagnostic.py'
+      - 'scripts/m100_durable_frozen_forecast_archive.py'
+      - 'scripts/m100_restore_durable_frozen_run.py'
+      - 'scripts/m100_frozen_forecast_replay.py'
+      - 'scripts/m100_forward_review_selection.py'
+      - 'scripts/m100_forward_pending_lifecycle.py'
+      - 'scripts/m100_forward_lifecycle_freshness.py'
+      - 'tests/test_m100_unique_forward_cohort.py'
+      - 'tests/test_m100_frozen_probability_rounding.py'
+      - 'tests/test_m100_new_probability_mass_gate.py'
+      - 'tests/test_m100_forward_scorecard_health.py'
+      - 'tests/test_m100_forward_calibration_gate.py'
+      - 'tests/test_m100_first_confirmed_outcome_ledger.py'
+      - 'tests/test_m100_durable_espn_postmatch_bytes.py'
+      - 'tests/test_m100_cold_revalidate_outcomes.py'
+      - 'tests/test_m100_forward_observed_subset_diagnostic.py'
+      - 'tests/test_m100_durable_frozen_forecast_archive.py'
+      - 'tests/test_m100_restore_durable_frozen_run.py'
+      - 'tests/test_m100_frozen_forecast_replay.py'
+      - 'tests/test_m100_forward_review_selection.py'
+      - 'tests/test_m100_forward_pending_lifecycle.py'
+      - 'tests/test_m100_forward_lifecycle_freshness.py'
+      - 'tests/test_m100_forward_lifecycle_evidence_queue.py'
+      - 'scripts/m100_forward_freeze_registry.py'
+      - 'scripts/extract_espn_outcome.py'
+      - 'tests/test_m100_forward_postmatch_review.py'
+      - 'tests/test_m100_forward_freeze_registry.py'
+      - '.github/workflows/m100-forward-postmatch.yml'
+  pull_request:
+    paths:
+      - 'scripts/m100_forward_postmatch_review.py'
+      - 'scripts/m100_windows_postmatch_runner.py'
+      - 'tests/test_m100_windows_postmatch_runner.py'
+      - 'scripts/m100_unique_forward_cohort.py'
+      - 'scripts/m100_forward_scorecard_health.py'
+      - 'scripts/m100_forward_calibration_gate.py'
+      - 'scripts/m100_first_confirmed_outcome_ledger.py'
+      - 'scripts/m100_durable_espn_postmatch_bytes.py'
+      - 'scripts/m100_cold_revalidate_outcomes.py'
+      - 'scripts/m100_forward_observed_subset_diagnostic.py'
+      - 'scripts/m100_durable_frozen_forecast_archive.py'
+      - 'scripts/m100_restore_durable_frozen_run.py'
+      - 'scripts/m100_frozen_forecast_replay.py'
+      - 'scripts/m100_forward_review_selection.py'
+      - 'scripts/m100_forward_pending_lifecycle.py'
+      - 'scripts/m100_forward_lifecycle_freshness.py'
+      - 'tests/test_m100_unique_forward_cohort.py'
+      - 'tests/test_m100_frozen_probability_rounding.py'
+      - 'tests/test_m100_new_probability_mass_gate.py'
+      - 'tests/test_m100_forward_scorecard_health.py'
+      - 'tests/test_m100_forward_calibration_gate.py'
+      - 'tests/test_m100_first_confirmed_outcome_ledger.py'
+      - 'tests/test_m100_durable_espn_postmatch_bytes.py'
+      - 'tests/test_m100_cold_revalidate_outcomes.py'
+      - 'tests/test_m100_forward_observed_subset_diagnostic.py'
+      - 'tests/test_m100_durable_frozen_forecast_archive.py'
+      - 'tests/test_m100_restore_durable_frozen_run.py'
+      - 'tests/test_m100_frozen_forecast_replay.py'
+      - 'tests/test_m100_forward_review_selection.py'
+      - 'tests/test_m100_forward_pending_lifecycle.py'
+      - 'tests/test_m100_forward_lifecycle_freshness.py'
+      - 'tests/test_m100_forward_lifecycle_evidence_queue.py'
+      - 'scripts/m100_forward_freeze_registry.py'
+      - 'scripts/extract_espn_outcome.py'
+      - 'tests/test_m100_forward_postmatch_review.py'
+      - 'tests/test_m100_forward_freeze_registry.py'
+      - '.github/workflows/m100-forward-postmatch.yml'
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: m100-postmatch-review
+  cancel-in-progress: false
+
+jobs:
+  offline-source-and-scoring-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile complete-score-only and registry tools
+        run: |
+          python -m py_compile scripts/m100_forward_freeze_registry.py scripts/m100_forward_postmatch_review.py scripts/extract_espn_outcome.py scripts/m100_durable_frozen_forecast_archive.py
+          python -m py_compile scripts/m100_frozen_forecast_replay.py
+          python -m py_compile scripts/m100_cold_revalidate_outcomes.py
+          python -m py_compile scripts/m100_forward_observed_subset_diagnostic.py
+          python -m py_compile scripts/m100_restore_durable_frozen_run.py
+      - name: Test source integrity and postmatch conditions without network
+        run: |
+          python -m unittest discover -s tests -p 'test_m100_forward_freeze_registry.py' -v
+          python -m unittest discover -s tests -p 'test_m100_forward_postmatch_review.py' -v
+          python -m unittest discover -s tests -p 'test_m100_windows_postmatch_runner.py' -v
+          python -m unittest discover -s tests -p 'test_m100_unique_forward_cohort.py' -v
+          python -m unittest discover -s tests -p 'test_m100_frozen_probability_rounding.py' -v
+          python -m unittest discover -s tests -p 'test_m100_new_probability_mass_gate.py' -v
+          python -m unittest discover -s tests -p 'test_m100_forward_scorecard_health.py' -v
+          python -m unittest discover -s tests -p 'test_m100_forward_calibration_gate.py' -v
+          python -m unittest discover -s tests -p 'test_m100_first_confirmed_outcome_ledger.py' -v
+          python -m unittest discover -s tests -p 'test_m100_durable_espn_postmatch_bytes.py' -v
+          python -m unittest discover -s tests -p 'test_m100_cold_revalidate_outcomes.py' -v
+          python -m unittest discover -s tests -p 'test_m100_forward_observed_subset_diagnostic.py' -v
+          python -m unittest discover -s tests -p 'test_m100_durable_frozen_forecast_archive.py' -v
+          python -m unittest discover -s tests -p 'test_m100_restore_durable_frozen_run.py' -v
+          python -m unittest discover -s tests -p 'test_m100_frozen_forecast_replay.py' -v
+          python -m unittest discover -s tests -p 'test_m100_forward_review_selection.py' -v
+          python -m unittest discover -s tests -p 'test_m100_forward_pending_lifecycle.py' -v
+          python -m unittest discover -s tests -p 'test_m100_forward_lifecycle_freshness.py' -v
+          python -m unittest discover -s tests -p 'test_m100_forward_lifecycle_evidence_queue.py' -v
+          python -m unittest discover -s tests -p 'test_espn_outcome.py' -v
+          python -m unittest discover -s tests -p 'test_m100_outcome_cohort_gate.py' -v
+
+  collect-real-postmatch-research:
+    needs: offline-source-and-scoring-regression
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Select earliest primary freeze runs including pending matches older than seven days
+        id: select
+        run: |
+          mkdir -p postmatch
+          python scripts/m100_forward_review_selection.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --run-ids-output forward_run_ids.txt \
+            --audit-output postmatch/review_selection.json
+      - name: Retrieve original prior-run freeze artifacts and audit real ESPN 90-minute results
+        if: steps.select.outcome == 'success'
+        continue-on-error: true
+        run: |
+          mkdir -p downloaded postmatch
+          while IFS= read -r run_id || [ -n "$run_id" ]; do
+            case "$run_id" in ''|*[!0-9]*) echo "Invalid run id"; exit 1;; esac
+            mkdir -p "downloaded/$run_id"
+            if ! gh run download "$run_id" --repo "$GITHUB_REPOSITORY" \
+              --name "m100-forward-xg-research-$run_id" --dir "downloaded/$run_id"; then
+              # GitHub Actions discards original run artifacts after its
+              # retention period. Recover ONLY byte-identical originally
+              # registered earliest frozen fixtures from committed evidence.
+              rm -rf "downloaded/$run_id"
+              if ! python scripts/m100_restore_durable_frozen_run.py \
+                --registry data/matches/m100_forward_freeze_registry.json \
+                --archive-index data/matches/m100_durable_frozen_forecasts_index.json \
+                --archive-root data/matches/m100_durable_frozen_forecasts \
+                --run-id "$run_id" \
+                --output-root downloaded \
+                --audit-output "postmatch/original_freeze_restored_$run_id.json"; then
+                echo "$run_id: original frozen artifact unavailable and durable restore failed" >> postmatch/missing_runs.txt
+                continue
+              fi
+              echo "$run_id: restored original archived earliest freeze" >> postmatch/durable_restores.txt
+            fi
+            if ! python - "$run_id" <<'PY'
+          import hashlib,json,sys
+          from pathlib import Path
+          rid=sys.argv[1]
+          registry=json.loads(Path('data/matches/m100_forward_freeze_registry.json').read_bytes())
+          item=next((x for x in registry['runs'] if x['run_id']==rid),None)
+          if item is None: raise SystemExit('missing registry entry')
+          raw=Path('downloaded',rid,'frozen_research_index.json').read_bytes()
+          digest=hashlib.sha256(raw).hexdigest()
+          if item.get('index_sha256') is not None and digest != item['index_sha256']:
+              raise SystemExit('frozen artifact not identical to registry index')
+          report=json.loads(raw)
+          if str(report.get('github_run_id'))!=rid or report.get('production_ready') is not False:
+              raise SystemExit('downloaded frozen artifact identity changed')
+          PY
+            then
+              echo "$run_id: source archive provenance mismatch" >> postmatch/missing_runs.txt
+              continue
+            fi
+            if ! python scripts/m100_forward_postmatch_review.py \
+              --freeze-root "downloaded/$run_id" --output-dir "postmatch/$run_id"; then
+              echo "$run_id: postmatch source audit failed" >> postmatch/missing_runs.txt
+            fi
+          done < forward_run_ids.txt
+      - name: Deduplicate earliest frozen ESPN fixture across runs before any research metrics
+        if: steps.select.outcome == 'success'
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from scripts.m100_unique_forward_cohort import evaluate_unique_forward_cohort
+          registry_path=Path('data/matches/m100_forward_freeze_registry.json')
+          registry=(json.loads(registry_path.read_bytes()) if registry_path.exists() else
+              {'schema_version':1,'status':'UNAUTHENTICATED_FORWARD_RESEARCH_RUN_REGISTRY',
+               'runs':[],'production_ready':False})
+          selected=(Path('forward_run_ids.txt').read_text().splitlines()
+                    if Path('forward_run_ids.txt').exists() else [])
+          docs, brief=[],[]
+          for path in sorted(Path('postmatch').glob('*/research_postmatch_review.json')):
+              doc=json.loads(path.read_bytes())
+              assert doc['status']=='REAL_ESPN_POSTMATCH_RESEARCH_NOT_PRODUCTION'
+              assert doc['production_ready'] is False
+              assert doc['official_m100_release_gate_changed'] is False
+              assert doc['official_m100_scored']==0
+              docs.append(doc)
+              brief.append({
+                  'forward_run_id':doc['forward_run_id'],
+                  'total_frozen':doc['total_frozen'],
+                  'research_scored':doc['research_scored'],
+                  'unresolved_frozen':doc['unresolved_frozen'],
+                  'all_frozen_matches_scored':doc['all_frozen_matches_scored'],
+                  'frozen_index_sha256':doc['frozen_index_sha256'],
+                  'note':'Run-level scores NOT independent across duplicate freeze runs',
+              })
+          reports_by_id={}
+          for doc in docs:
+              run_id=str(doc['forward_run_id'])
+              if run_id in reports_by_id:
+                  raise ValueError('duplicate_postmatch_review_for_same_run')
+              reports_by_id[run_id]=doc
+          dedup=evaluate_unique_forward_cohort(
+              registry,reports_by_id,selected_run_ids=selected)
+          missing=Path('postmatch/missing_runs.txt')
+          index={
+              'status':'REAL_90MIN_RESEARCH_OUTCOMES_NOT_PRODUCTION',
+              'reports':brief,
+              'selected_run_ids':selected,
+              'review_selection_report':'review_selection.json',
+              'missing_artifact_or_review_runs':missing.read_text().splitlines() if missing.exists() else [],
+              'distinct_fixture_research_diagnostic':dedup,
+              'original_postmatch_raw_bytes_referenced_by_successful_captures':
+                  any(x['research_scored']>0 for x in brief),
+              'source_identity_authenticated':False,
+              'source_clocks_authenticated':False,
+              'untouched_out_of_sample_verified':False,
+              'production_ready':False,
+              'official_m100_release_gate_modified':False,
+              'warning':'Only earliest registered freeze per distinct ESPN match can contribute. No case substitution, no duplicate inflation and no partial cohort accuracy. All reported metrics are unauthenticated research, never official M100 validation.',
+          }
+          Path('postmatch').mkdir(parents=True,exist_ok=True)
+          Path('postmatch/latest_research_summary.json').write_text(json.dumps(index,indent=2,ensure_ascii=False)+'\n')
+          print({'run_reports':len(brief),
+                 'distinct_fixtures':dedup['distinct_frozen_fixtures'],
+                 'duplicate_occurrences_excluded':dedup['redundant_run_fixture_occurrences_excluded'],
+                 'distinct_internally_scored':dedup['internally_consistent_native_source_research_scores'],
+                 'distinct_full_cohort_metrics_published':dedup['descriptive_accuracy_only_if_all_distinct_complete'] is not None,
+                 'official_m100_scored':0})
+          PY
+      - name: Classify earliest frozen match lifecycles using original kickoff evidence
+        id: lifecycle
+        if: steps.select.outcome == 'success'
+        run: |
+          python scripts/m100_forward_pending_lifecycle.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --selection postmatch/review_selection.json \
+            --frozen-root downloaded \
+            --review-root postmatch \
+            --output postmatch/pending_lifecycle.json
+      - name: Audit freshness of the published earliest-freeze lifecycle snapshot
+        id: freshness
+        if: steps.lifecycle.outcome == 'success'
+        run: |
+          python scripts/m100_forward_lifecycle_freshness.py \
+            --snapshot postmatch/pending_lifecycle.json \
+            --output postmatch/lifecycle_freshness.json
+      - name: Validate no missing earliest-run outcomes or incomplete cohort accuracy claims
+        id: scorecard
+        if: steps.select.outcome == 'success'
+        run: |
+          python scripts/m100_forward_scorecard_health.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --summary postmatch/latest_research_summary.json \
+            --output postmatch/forward_scorecard_health.json
+      - name: Recompute immutable earliest-forecast outcome error and calibration gate
+        id: calibration
+        if: steps.scorecard.outcome == 'success' && steps.lifecycle.outcome == 'success'
+        run: |
+          python scripts/m100_forward_calibration_gate.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --summary postmatch/latest_research_summary.json \
+            --review-root postmatch \
+            --output postmatch/forward_calibration_readiness.json
+      - name: Preserve first internally scored original-fixture references without treating cache as fresh verification
+        id: first_confirmed
+        if: steps.calibration.outcome == 'success'
+        run: |
+          python scripts/m100_first_confirmed_outcome_ledger.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --existing data/matches/m100_forward_first_confirmed_scores.json \
+            --review-root postmatch \
+            --current-workflow-run "$GITHUB_RUN_ID" \
+            --output postmatch/first_confirmed_scores.json \
+            --audit-output postmatch/first_confirmed_score_archive_update.json
+      - name: Recover original first-scored ESPN capture bytes from historic workflow artifacts
+        id: original_bytes
+        if: steps.first_confirmed.outcome == 'success'
+        run: |
+          mkdir -p prior_postmatch
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          saved=json.loads(Path('postmatch/first_confirmed_scores.json').read_bytes())
+          existing=json.loads(Path('data/matches/m100_durable_espn_source_index.json').read_bytes())
+          already={r['match_id'] for r in existing['cases']}
+          runids=sorted({r['first_postmatch_workflow_run'] for r in saved['cases']
+                         if r['match_id'] not in already and
+                         r['first_postmatch_workflow_run']!=os.environ['GITHUB_RUN_ID']},
+                         key=int)
+          selected=runids[:30]
+          Path('postmatch/prior_run_ids_to_recover.txt').write_text(
+              chr(10).join(selected) + (chr(10) if selected else ''))
+          if len(runids)>30:
+              print({'original_source_artifact_lookup_capacity_exceeded':len(runids)-30})
+          PY
+          while IFS= read -r run_id; do
+            case "$run_id" in ''|*[!0-9]*) echo 'Invalid previous run id'; exit 1;; esac
+            mkdir -p "prior_postmatch/$run_id"
+            if ! gh run download "$run_id" --repo "$GITHUB_REPOSITORY" \
+                --name "m100-real-postmatch-$run_id" --dir "prior_postmatch/$run_id"; then
+              echo "$run_id: original first-scored capture artifact absent or expired" >> postmatch/original_bytes_missing_runs.txt
+            fi
+          done < postmatch/prior_run_ids_to_recover.txt
+      - name: Preserve exact earliest-scored raw ESPN response and capture receipt in git
+        id: durable_raw
+        if: steps.first_confirmed.outcome == 'success' && steps.original_bytes.outcome == 'success'
+        run: |
+          python scripts/m100_durable_espn_postmatch_bytes.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --ledger postmatch/first_confirmed_scores.json \
+            --existing data/matches/m100_durable_espn_source_index.json \
+            --archive-root data/matches/m100_espn_original_postmatch \
+            --frozen-root downloaded \
+            --current-root postmatch \
+            --prior-root prior_postmatch \
+            --output postmatch/durable_espn_source_index.json \
+            --audit-output postmatch/durable_espn_source_validation.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          audit=json.loads(Path('postmatch/durable_espn_source_validation.json').read_bytes())
+          if audit.get('complete_for_all_first_references') is not True:
+              raise SystemExit(
+                  'durable ESPN source archive incomplete: '
+                  + str(audit.get('first_score_cases_without_durable_original_bytes')))
+          PY
+      - name: Preserve original earliest-frozen forecasts beyond Actions retention
+        id: durable_forecasts
+        if: steps.durable_raw.outcome == 'success'
+        run: |
+          python scripts/m100_durable_frozen_forecast_archive.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --existing data/matches/m100_durable_frozen_forecasts_index.json \
+            --frozen-root downloaded \
+            --archive-root data/matches/m100_durable_frozen_forecasts \
+            --output postmatch/durable_frozen_forecasts_index.json \
+            --audit-output postmatch/durable_frozen_forecasts_validation.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          audit=json.loads(Path('postmatch/durable_frozen_forecasts_validation.json').read_bytes())
+          if audit.get('complete_for_all_first_frozen_forecasts') is not True:
+              raise SystemExit('durable frozen forecast archive incomplete: '
+                               + str(audit.get('durably_archived_earliest_frozen_forecasts')))
+          PY
+      - name: Cold-verify saved first result directly against frozen ESPN fixture and original response
+        id: cold_verify
+        if: steps.durable_forecasts.outcome == 'success'
+        run: |
+          python scripts/m100_cold_revalidate_outcomes.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --ledger postmatch/first_confirmed_scores.json \
+            --source-index postmatch/durable_espn_source_index.json \
+            --frozen-index postmatch/durable_frozen_forecasts_index.json \
+            --source-root data/matches/m100_espn_original_postmatch \
+            --frozen-root data/matches/m100_durable_frozen_forecasts \
+            --output postmatch/cold_revalidated_original_outcomes.json
+      - name: Generate selection-biased partial research proper scores (never official accuracy)
+        id: partial_diagnostic
+        if: steps.cold_verify.outcome == 'success'
+        run: |
+          python scripts/m100_forward_observed_subset_diagnostic.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --ledger postmatch/first_confirmed_scores.json \
+            --source-index postmatch/durable_espn_source_index.json \
+            --frozen-index postmatch/durable_frozen_forecasts_index.json \
+            --source-root data/matches/m100_espn_original_postmatch \
+            --frozen-root data/matches/m100_durable_frozen_forecasts \
+            --output postmatch/observed_subset_research_diagnostic.json
+      - name: Retain native source scoreboard bytes and complete research reports for 90 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: m100-real-postmatch-${{ github.run_id }}
+          path: postmatch/
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Publish nonproduction scoreboard audit status without touching official M100 gate
+        if: github.ref == 'refs/heads/main' && steps.scorecard.outcome == 'success' && steps.lifecycle.outcome == 'success' && steps.freshness.outcome == 'success' && steps.calibration.outcome == 'success' && steps.first_confirmed.outcome == 'success' && steps.durable_raw.outcome == 'success' && steps.durable_forecasts.outcome == 'success' && steps.cold_verify.outcome == 'success' && steps.partial_diagnostic.outcome == 'success'
+        run: |
+          cp postmatch/latest_research_summary.json data/matches/m100_real_postmatch_latest.json
+          cp postmatch/forward_scorecard_health.json data/matches/m100_forward_scorecard_health.json
+          cp postmatch/pending_lifecycle.json data/matches/m100_forward_pending_lifecycle.json
+          cp postmatch/lifecycle_freshness.json data/matches/m100_forward_lifecycle_freshness.json
+          cp postmatch/forward_calibration_readiness.json data/matches/m100_forward_calibration_readiness.json
+          cp postmatch/first_confirmed_scores.json data/matches/m100_forward_first_confirmed_scores.json
+          cp postmatch/observed_subset_research_diagnostic.json data/matches/m100_forward_observed_subset_research.json
+          cp postmatch/durable_espn_source_index.json data/matches/m100_durable_espn_source_index.json
+          cp postmatch/durable_frozen_forecasts_index.json data/matches/m100_durable_frozen_forecasts_index.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/matches/m100_real_postmatch_latest.json data/matches/m100_forward_scorecard_health.json data/matches/m100_forward_pending_lifecycle.json data/matches/m100_forward_lifecycle_freshness.json data/matches/m100_forward_calibration_readiness.json data/matches/m100_forward_first_confirmed_scores.json data/matches/m100_durable_espn_source_index.json data/matches/m100_durable_frozen_forecasts_index.json data/matches/m100_forward_observed_subset_research.json
+          if test -d data/matches/m100_espn_original_postmatch; then
+            git add data/matches/m100_espn_original_postmatch
+          fi
+          if test -d data/matches/m100_durable_frozen_forecasts; then
+            git add data/matches/m100_durable_frozen_forecasts
+          fi
+          if git diff --cached --quiet; then
+            echo 'No postmatch research status changes'
+          else
+            git commit -m 'Track authentic-source ESPN 90-minute outcomes without releasing M100 accuracy'
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || exit 1
+              if git push origin main; then
+                exit 0
+              fi
+              sleep $((attempt * 2))
+            done
+            exit 1
+          fi

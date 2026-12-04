@@ -1,0 +1,42 @@
+name: Historical season coverage audit
+
+on:
+  workflow_dispatch:
+concurrency:
+  # All workflows that write generated reports must serialize against each other.
+  group: m99-shared-report-writes
+  queue: max
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit league-season coverage
+        run: python scripts/audit_season_coverage.py
+      - name: Commit coverage report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/matches/season_coverage_audit.json
+          if git diff --cached --quiet; then
+            echo "Coverage report unchanged."
+          else
+            git commit -m "Add historical season coverage audit"
+            git pull --rebase origin main
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || exit 1
+              if git push; then
+                exit 0
+              fi
+              sleep $((attempt * 2))
+            done
+            exit 1
+          fi

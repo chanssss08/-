@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "status": "P38_EXISTING_V8_ARCHIVE_3657_RECONCILED_RESEARCH_ONLY",
+  "evaluated_on": "2026-11-18",
+  "source": {
+    "path": "data/matches/m100_p33_v8_3657_tail_bias_reconciliation_20261117.json",
+    "git_blob_sha": "8144e27a38569a94e7e72401038a19098b78df85",
+    "claimed_v8_status": "P33_EXISTING_P23_V8_3657_CASE_TAIL_BIAS_RECONCILED_NOT_PYTHON_REPLAY"
+  },
+  "verified_scope": {
+    "historical_jsonl_rows": 14635,
+    "original_fixtures": 3854,
+    "matched_fixtures": 3657,
+    "excluded": 197,
+    "periods": {
+      "2024_25": 1673,
+      "2025_26": 1693,
+      "2026_27_partial": 291
+    },
+    "by_league": {
+      "england_premier_league": 798,
+      "spain_la_liga": 793,
+      "germany_bundesliga": 625,
+      "italy_serie_a": 792,
+      "france_ligue_1": 649
+    },
+    "declared_fixed_candidates": [
+      "baseline",
+      "goals_only",
+      "goals_xg_blend_50"
+    ]
+  },
+  "current_main_new_original_python_3657_replay_executed": false,
+  "this_turn_original_gzip_45_replayed": false,
+  "historical_original_source_prematch_availability_authenticated": false,
+  "untouched_future_validation_completed": false,
+  "scorecard_crosschecks": {
+    "period_and_league_weighted_reconciliation": true,
+    "matching_actual_event_labels": true,
+    "events_checked": 6,
+    "model_cohorts": 27,
+    "event_cells": 162,
+    "contradictions_detected": 0,
+    "method": "Connected GitHub P3.3 prior V8 archive read and independent JS arithmetic; not a new Python historical replay."
+  },
+  "historical_scorecards": {
+    "baseline": {
+      "one_x_two_accuracy": 0.51271534,
+      "one_x_two_brier": 0.60091095,
+      "one_x_two_logloss": 1.00678904,
+      "over_2_5_brier": 0.24635129,
+      "over_2_5_bias_pp": 4.4292,
+      "btts_yes_brier": 0.24904581,
+      "total_5plus_brier": 0.13051392
+    },
+    "goals_only": {
+      "one_x_two_accuracy": 0.50642603,
+      "one_x_two_brier": 0.60971124,
+      "one_x_two_logloss": 1.01924455,
+      "over_2_5_brier": 0.24908165,
+      "over_2_5_bias_pp": -1.246,
+      "btts_yes_brier": 0.24988981,
+      "total_5plus_brier": 0.13155331
+    },
+    "goals_xg_blend_50": {
+      "one_x_two_accuracy": 0.51435603,
+      "one_x_two_brier": 0.60211639,
+      "one_x_two_logloss": 1.00857303,
+      "over_2_5_brier": 0.24525778,
+      "over_2_5_bias_pp": 1.7403,
+      "btts_yes_brier": 0.24796637,
+      "total_5plus_brier": 0.12985382
+    }
+  },
+  "paired_aggregate_difference_blend_minus_baseline": {
+    "one_x_two_brier": 0.00120544,
+    "one_x_two_logloss": 0.00178399,
+    "over_2_5_brier": -0.00109351,
+    "btts_yes_brier": -0.00107944,
+    "total_5plus_brier": -0.0006601
+  },
+  "baseline_over_2_5_bias_by_period_pp": {
+    "2024_25": 5.4411,
+    "2025_26": 4.4349,
+    "2026_27_partial": -1.4213
+  },
+  "model_selection": "NO_PROMOTION_FROM_INSPECTED_HISTORICAL_ARCHIVE",
+  "production_ready": false,
+  "selection_recommendation": "NO_CALL",
+  "missing_acceptance": [
+    "Current main P3.1 complete original gzip-derived 3657-case Python replay",
+    "Proof historical xG was available before each kickoff",
+    "Independent predeclared forward untouched scoring and release-gate evidence"
+  ],
+  "forward_frozen_forecast_coverage": {
+    "registry_source_sha": "3eb2d99017d67c310ead6f54cfca578f01163046",
+    "durable_frozen_index_source_sha": "3cbe3fb6d263e0ea251f5e63d59e96c655358b40",
+    "registered_unique_matches": 50,
+    "durable_frozen_unique_matches": 34,
+    "missing_original_frozen_forecasts": 16,
+    "missing_match_ids": [
+      "espn:eng.1:401878762",
+      "espn:eng.1:401879246",
+      "espn:esp.1:401882821",
+      "espn:esp.1:401882823",
+      "espn:esp.1:401882826",
+      "espn:fra.1:401876414",
+      "espn:fra.1:401876415",
+      "espn:fra.1:401876417",
+      "espn:fra.1:401876418",
+      "espn:fra.1:401876419",
+      "espn:ger.1:401884750",
+      "espn:ita.1:401874949",
+      "espn:ita.1:401874963",
+      "espn:ita.1:401874968",
+      "espn:ita.1:401874971",
+      "espn:ita.1:401874983"
+    ],
+    "strict_scoring_policy": "Exclude missing pre-match frozen predictions; never infer them from postmatch results.",
+    "external_publisher_and_freeze_timestamp_authenticated": false
+  }
+}

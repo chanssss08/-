@@ -1,0 +1,90 @@
+{
+  "status": "P29_SYNTHETIC_V8_INDEPENDENT_ARITHMETIC_MATRIX_SMOKE_PASSED",
+  "date": "2026-11-16",
+  "scope": "One deliberately synthetic 31x31 Poisson original, one H/D outcome-group exponential tilt; NOT Python module execution, NOT Understat/source replay, NOT real observed match, NOT betting model calibration.",
+  "synthetic_home_goal_mean": 1.65,
+  "synthetic_away_goal_mean": 1.18,
+  "fixed_illustration_logit_offsets": {
+    "H": -0.1,
+    "D": 0.3,
+    "A": 0
+  },
+  "original_marginals": {
+    "mass": 0.9999999999999997,
+    "one_x_two": {
+      "H": 0.4833736610913183,
+      "D": 0.24352967227141425,
+      "A": 0.2730966666372668
+    },
+    "goal_events": {
+      "over_2_5": 0.5376667485693941,
+      "over_3_5": 0.31474385459911525,
+      "total_6plus": 0.0677575488392154,
+      "btts_yes": 0.5596842064475622
+    }
+  },
+  "tilted_joint_marginals": {
+    "mass": 0.9999999999999999,
+    "one_x_two": {
+      "H": 0.42087545171937035,
+      "D": 0.31632993381050056,
+      "A": 0.2627946144701293
+    },
+    "goal_events": {
+      "over_2_5": 0.5128310748931142,
+      "over_3_5": 0.3110436686583216,
+      "total_6plus": 0.06632603479936074,
+      "btts_yes": 0.579161343731735
+    }
+  },
+  "analytical_expected_1x2_from_original": {
+    "H": 0.42087545171937013,
+    "D": 0.3163299338105005,
+    "A": 0.2627946144701295
+  },
+  "maximum_1x2_analytical_deviation": 2.220446049250313e-16,
+  "asian_home_line_settlement_distributions": {
+    "home_minus_1": {
+      "win": 0.22197931526436337,
+      "half_win": 0,
+      "push": 0.1988961364550068,
+      "half_loss": 0,
+      "loss": 0.5791245482806295
+    },
+    "home_minus_0_25": {
+      "win": 0.42087545171937035,
+      "half_win": 0,
+      "push": 0,
+      "half_loss": 0.31632993381050056,
+      "loss": 0.2627946144701293
+    },
+    "home_plus_0_25": {
+      "win": 0.42087545171937035,
+      "half_win": 0.31632993381050056,
+      "push": 0,
+      "half_loss": 0,
+      "loss": 0.2627946144701293
+    },
+    "home_plus_1": {
+      "win": 0.7372053855298706,
+      "half_win": 0,
+      "push": 0.15720047658100697,
+      "half_loss": 0,
+      "loss": 0.10559413788912254
+    }
+  },
+  "checks": {
+    "original_mass_one": true,
+    "joint_mass_one": true,
+    "joint_1x2_matches_analytical_exponential_tilt": true,
+    "each_asian_home_line_five_class_distribution_sums_to_one": true,
+    "two_point_five_goal_event_recomputed_from_tilted_joint_score_grid": true,
+    "btts_recomputed_from_tilted_joint_score_grid": true
+  },
+  "p29_python_tests_executed": false,
+  "actual_3657_case_python_full_replay_executed": false,
+  "original_publisher_prematch_time_verified": false,
+  "official_model_weights_changed": false,
+  "production_ready": false,
+  "selection_recommendation": "NO_CALL"
+}

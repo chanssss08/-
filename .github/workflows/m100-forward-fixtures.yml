@@ -1,0 +1,174 @@
+name: M100 capture real prospective ESPN fixtures
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 */8 * * *'
+  push:
+    paths:
+      - 'scripts/m100_forward_fixture_capture.py'
+      - 'scripts/capture_source_snapshot.py'
+      - 'scripts/extract_espn_snapshot.py'
+      - 'tests/test_m100_forward_fixture_capture.py'
+      - 'scripts/m100_windows_forward_runner.py'
+      - 'tests/test_m100_windows_forward_runner.py'
+      - 'tests/test_m100_forward_dispatch_contract.py'
+      - 'fixture_source_bytes.py'
+      - 'scripts/audit_forward_fixture_source_bytes.py'
+      - 'tests/test_fixture_source_bytes.py'
+      - 'tests/test_audit_forward_fixture_source_bytes.py'
+      - 'scripts/m100_forward_market_ledger.py'
+      - 'scripts/m100_forward_market_movement_audit.py'
+      - 'tests/test_m100_forward_market_ledger.py'
+      - 'tests/test_m100_forward_market_movement_audit.py'
+      - 'scripts/m100_forward_injury_capture.py'
+      - 'tests/test_m100_forward_injury_capture.py'
+      - '.github/workflows/m100-forward-fixtures.yml'
+  pull_request:
+    paths:
+      - 'scripts/m100_forward_fixture_capture.py'
+      - 'scripts/capture_source_snapshot.py'
+      - 'scripts/extract_espn_snapshot.py'
+      - 'tests/test_m100_forward_fixture_capture.py'
+      - 'scripts/m100_windows_forward_runner.py'
+      - 'tests/test_m100_windows_forward_runner.py'
+      - 'tests/test_m100_forward_dispatch_contract.py'
+      - 'fixture_source_bytes.py'
+      - 'scripts/audit_forward_fixture_source_bytes.py'
+      - 'tests/test_fixture_source_bytes.py'
+      - 'tests/test_audit_forward_fixture_source_bytes.py'
+      - 'scripts/m100_forward_market_ledger.py'
+      - 'scripts/m100_forward_market_movement_audit.py'
+      - 'tests/test_m100_forward_market_ledger.py'
+      - 'tests/test_m100_forward_market_movement_audit.py'
+      - 'scripts/m100_forward_injury_capture.py'
+      - 'tests/test_m100_forward_injury_capture.py'
+      - '.github/workflows/m100-forward-fixtures.yml'
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  test-source-and-fixture-capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile real-source forward capture
+        run: |
+          python -m py_compile scripts/m100_forward_fixture_capture.py
+      - name: Test fixture identity, raw receipt chain and source outages offline
+        run: |
+          python -m unittest discover -s tests -p 'test_m100_forward_fixture_capture.py' -v
+          python -m unittest discover -s tests -p 'test_m100_windows_forward_runner.py' -v
+          python -m unittest discover -s tests -p 'test_espn_extraction.py' -v
+          python -m unittest discover -s tests -p 'test_source_capture.py' -v
+          python -m unittest discover -s tests -p 'test_m100_forward_dispatch_contract.py' -v
+          python -m unittest discover -s tests -p 'test_fixture_source_bytes.py' -v
+          python -m unittest discover -s tests -p 'test_audit_forward_fixture_source_bytes.py' -v
+          python -m unittest discover -s tests -p 'test_m100_forward_market_ledger.py' -v
+          python -m unittest discover -s tests -p 'test_m100_forward_market_movement_audit.py' -v
+          python -m unittest discover -s tests -p 'test_m100_forward_injury_capture.py' -v
+
+  capture-real-future-fixtures:
+    needs: test-source-and-fixture-capture
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    concurrency:
+      group: m100-fixture-capture
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Collect ESPN scoreboard evidence for the next 48 hours
+        id: acquire
+        continue-on-error: true
+        run: |
+          python scripts/m100_forward_fixture_capture.py \
+            --output-dir forward_fixture_source_evidence \
+            --horizon-hours 48
+      - name: Verify original captured source bytes before index publication
+        id: raw_audit
+        if: steps.acquire.outcome == 'success'
+        run: |
+          python scripts/audit_forward_fixture_source_bytes.py \
+            --root forward_fixture_source_evidence \
+            --output forward_fixture_source_evidence/fixture_raw_provenance_audit.json
+      - name: Extract and append real observed market price candidates from original bytes
+        id: market_ledger
+        if: steps.acquire.outcome == 'success' && steps.raw_audit.outcome == 'success'
+        run: |
+          python scripts/m100_forward_market_ledger.py \
+            --root forward_fixture_source_evidence \
+            --previous data/matches/m100_forward_market_observation_ledger.json \
+            --output forward_fixture_source_evidence/market_observation_ledger.json
+      - name: Validate locally observed market changes from recorded source receipts
+        id: market_movement
+        if: steps.acquire.outcome == 'success' && steps.raw_audit.outcome == 'success' && steps.market_ledger.outcome == 'success'
+        run: |
+          python scripts/m100_forward_market_movement_audit.py \
+            --ledger forward_fixture_source_evidence/market_observation_ledger.json \
+            --output forward_fixture_source_evidence/market_observation_movement_audit.json
+      - name: Capture optional ESPN injury-source JSON bytes without requiring starting lineups
+        id: injury_capture
+        continue-on-error: true
+        if: steps.acquire.outcome == 'success' && steps.raw_audit.outcome == 'success'
+        run: |
+          python scripts/m100_forward_injury_capture.py \
+            --root forward_fixture_source_evidence \
+            --captures forward_fixture_source_evidence/injury_captures \
+            --output forward_fixture_source_evidence/injury_capture_summary.json
+      - name: Upload original raw responses, receipts, and index for 90 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: m100-forward-espn-fixtures-${{ github.run_id }}
+          path: forward_fixture_source_evidence/
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Publish latest source observation index to main
+        id: publish
+        if: steps.acquire.outcome == 'success' && steps.raw_audit.outcome == 'success' && steps.market_ledger.outcome == 'success' && steps.market_movement.outcome == 'success' && github.ref == 'refs/heads/main'
+        run: |
+          cp forward_fixture_source_evidence/forward_index.json data/matches/m100_forward_fixture_index.json
+          cp forward_fixture_source_evidence/fixture_raw_provenance_audit.json data/matches/m100_forward_fixture_raw_audit.json
+          cp forward_fixture_source_evidence/market_observation_ledger.json data/matches/m100_forward_market_observation_ledger.json
+          cp forward_fixture_source_evidence/market_observation_movement_audit.json data/matches/m100_forward_market_movement_audit.json
+          if [ -f forward_fixture_source_evidence/injury_capture_summary.json ]; then
+            cp forward_fixture_source_evidence/injury_capture_summary.json data/matches/m100_forward_injury_capture_summary.json
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/matches/m100_forward_fixture_index.json data/matches/m100_forward_fixture_raw_audit.json data/matches/m100_forward_market_observation_ledger.json data/matches/m100_forward_market_movement_audit.json
+          if [ -f data/matches/m100_forward_injury_capture_summary.json ]; then
+            git add data/matches/m100_forward_injury_capture_summary.json
+          fi
+          if git diff --cached --quiet; then
+            echo 'No new prospective fixture evidence changes'
+          else
+            git commit -m 'Record real upcoming ESPN fixture observations and raw archive references'
+            git pull --rebase origin main
+            git push origin main
+            echo 'published=true' >> "$GITHUB_OUTPUT"
+          fi
+      # GitHub Actions commits made with GITHUB_TOKEN do NOT trigger push
+      # workflows. Explicit workflow_dispatch is necessary to actually run
+      # the downstream freeze after each successful scheduled capture.
+      - name: Trigger freeze of newly published real fixtures
+        if: steps.acquire.outcome == 'success' && steps.publish.outputs.published == 'true' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run m100-forward-xg-freeze.yml --ref main --repo "$GITHUB_REPOSITORY"
+      - name: Do not misreport a full outage as successful acquisition
+        if: steps.acquire.outcome != 'success'
+        run: |
+          echo 'No valid real source captures; archived any partial diagnostics'
+          exit 1

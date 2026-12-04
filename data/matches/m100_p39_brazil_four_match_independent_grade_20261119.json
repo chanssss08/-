@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "status": "P39_CHAT_RECAP_DIRECTIONAL_AUDIT_RESEARCH_ONLY",
+  "source": {
+    "path": "data/matches/m100_chat_recap_2026_11_19_brazil_001_004_research.json",
+    "git_blob_sha": "2ac19a41dce6019fa6585fa2248ae0c0c8dfa9db",
+    "independent_source_timestamp_attested": false
+  },
+  "scope": "Four November 19 Brazil fixtures, not the historical 3657 original-match archive",
+  "matches": [
+    {
+      "number": "001",
+      "fixture": "Coritiba vs Santos",
+      "actual_score": "0-1",
+      "actual_1x2": "A",
+      "primary_1x2": "A",
+      "primary_hit": true,
+      "primary_wording_ambiguous": false,
+      "hedge_included": false,
+      "over_2_5_decision": "OVER",
+      "over_2_5_hit": false,
+      "exact_scoreline_covered": false,
+      "actual_total_goals": 1,
+      "actual_btts": false,
+      "asian_reference_settlements": [
+        {
+          "side": "A",
+          "line": -0.25,
+          "settlement": "win"
+        }
+      ],
+      "postmatch_xg_descriptive_only": {
+        "home": 0.65,
+        "away": 1.69
+      },
+      "frozen_1x2_probability_status": "NOT_AVAILABLE",
+      "frozen_joint_score_grid_status": "NOT_AVAILABLE",
+      "eligible_for_formal_brier": false
+    },
+    {
+      "number": "002",
+      "fixture": "Flamengo vs Athletico Paranaense",
+      "actual_score": "2-1",
+      "actual_1x2": "H",
+      "primary_1x2": "H",
+      "primary_hit": true,
+      "primary_wording_ambiguous": false,
+      "hedge_included": false,
+      "over_2_5_decision": "OVER",
+      "over_2_5_hit": true,
+      "exact_scoreline_covered": true,
+      "actual_total_goals": 3,
+      "actual_btts": true,
+      "asian_reference_settlements": [
+        {
+          "side": "H",
+          "line": -1.5,
+          "settlement": "loss"
+        },
+        {
+          "side": "H",
+          "line": -1.75,
+          "settlement": "loss"
+        }
+      ],
+      "postmatch_xg_descriptive_only": {
+        "home": 1.29,
+        "away": 0.14
+      },
+      "frozen_1x2_probability_status": "NOT_AVAILABLE",
+      "frozen_joint_score_grid_status": "NOT_AVAILABLE",
+      "eligible_for_formal_brier": false
+    },
+    {
+      "number": "003",
+      "fixture": "Corinthians vs Botafogo",
+      "actual_score": "4-0",
+      "actual_1x2": "H",
+      "primary_1x2": "H",
+      "primary_hit": true,
+      "primary_wording_ambiguous": false,
+      "hedge_included": false,
+      "over_2_5_decision": "NO_BINARY_CALL",
+      "over_2_5_hit": null,
+      "exact_scoreline_covered": false,
+      "actual_total_goals": 4,
+      "actual_btts": false,
+      "asian_reference_settlements": [
+        {
+          "side": "H",
+          "line": -0.5,
+          "settlement": "win"
+        }
+      ],
+      "postmatch_xg_descriptive_only": {
+        "home": 1.57,
+        "away": 0.12
+      },
+      "frozen_1x2_probability_status": "NOT_AVAILABLE",
+      "frozen_joint_score_grid_status": "NOT_AVAILABLE",
+      "eligible_for_formal_brier": false
+    },
+    {
+      "number": "004",
+      "fixture": "Gremio vs Bahia",
+      "actual_score": "0-0",
+      "actual_1x2": "D",
+      "primary_1x2": "H",
+      "primary_hit": false,
+      "primary_wording_ambiguous": true,
+      "hedge_included": true,
+      "over_2_5_decision": "OVER",
+      "over_2_5_hit": false,
+      "exact_scoreline_covered": false,
+      "actual_total_goals": 0,
+      "actual_btts": false,
+      "asian_reference_settlements": [
+        {
+          "side": "H",
+          "line": 0,
+          "settlement": "push"
+        },
+        {
+          "side": "H",
+          "line": -0.25,
+          "settlement": "half_loss"
+        }
+      ],
+      "postmatch_xg_descriptive_only": {
+        "home": 1.61,
+        "away": 1.1
+      },
+      "frozen_1x2_probability_status": "NOT_AVAILABLE",
+      "frozen_joint_score_grid_status": "NOT_AVAILABLE",
+      "eligible_for_formal_brier": false
+    }
+  ],
+  "summary": {
+    "primary_1x2_hits": 3,
+    "primary_1x2_count": 4,
+    "ambiguous_primary_wording": 1,
+    "explicit_over_2_5_hits": 1,
+    "explicit_over_2_5_decisions": 3,
+    "scorelines_covered": 1,
+    "scoreline_matches": 4,
+    "asian_lines_are_reference_only": true,
+    "model_probability_brier_scored_matches": 0,
+    "official_roi_calculated": false
+  },
+  "blockers": [
+    "Four matches have no independently time-attested frozen full score matrices",
+    "Only descriptive single-choice hit-rate from chat text is reportable",
+    "No post-match xG can be used to construct historical pre-match probabilities"
+  ],
+  "no_model_weights_modified": true,
+  "production_ready": false,
+  "selection_recommendation": "NO_CALL"
+}

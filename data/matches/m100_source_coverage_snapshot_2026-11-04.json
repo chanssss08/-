@@ -1,0 +1,131 @@
+{
+  "audit_version": "M100_SOURCE_COVERAGE_SNAPSHOT_V1",
+  "status": "EXACT_BATCH_RECONCILED_RESEARCH_ONLY",
+  "as_of_utc": "2026-11-04T07:15:00Z",
+  "basis": "last committed ESPN source fixture batch, not complete future fixtures, not postmatch freeze cohort",
+  "source_files_sha256": {
+    "m100_forward_fixture_index": "22e132f5616a50696d52d7a893bda1e9a5f30b35a4831efe782ad9f38d6e38d0",
+    "m100_forward_frozen_research_index": "eebf57bcc4bd5a88cbe6ba7e04ea54348233dab1ad8b7830cd614145869cedce",
+    "m100_forward_market_observation_ledger": "8080ea47a5185bd7604ae36c77b5120466e33bf4314c34d940e0d6944cf1a0c3",
+    "m100_forward_injury_capture_summary": "2db60c70a0884e9c733a0ac5b0e7c698e0435fa34aabfd186df007f5bf6bc701",
+    "m100_forward_fixture_raw_audit": "cf726cd3be2d0d83a3474967da7db45c4d9740c051da13a9d81d03ab163ad12f"
+  },
+  "consistency_checks": {
+    "fixture_count_match": true,
+    "f_index_links": true,
+    "market_index_links": true,
+    "injury_index_links": true,
+    "raw_index_links": true,
+    "raw_fixture_count": true,
+    "frozen_sanity": true,
+    "research_only": true,
+    "frozen_exact_same_fixtures": true,
+    "market_identity_match": true,
+    "no_post_kickoff_market_receipts": true,
+    "market_type_valid": true
+  },
+  "fixture_batch": {
+    "collected_at": "2026-11-01T08:54:42.675580+00:00",
+    "fixtures": 31,
+    "first_kickoff": "2026-11-01T11:15:00Z",
+    "last_kickoff": "2026-11-02T20:15:00Z",
+    "future_remaining": 0,
+    "reference_original_capture_claim": {
+      "source_captures": 36,
+      "fixtures": 31,
+      "original_bytes_reopened_in_this_audit": false,
+      "provider_authenticated": false
+    }
+  },
+  "research_forecast": {
+    "frozen": 16,
+    "not_frozen": 15,
+    "reason_counts": {
+      "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY": 16,
+      "INSUFFICIENT_DATA_CURRENT_SEASON_CLUB_IDENTITY": 2,
+      "INSUFFICIENT_OR_INVALID_MEASURED_XG": 3,
+      "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE": 10
+    },
+    "source_clock_authenticated": false,
+    "untouched_holdout_verified": false
+  },
+  "market_observations": {
+    "all_ledger_records": 414,
+    "current_batch_matched_pre_kickoff_records": 180,
+    "fixtures_with_moneyline": 30,
+    "fixtures_with_pointSpread": 30,
+    "fixtures_with_total": 30,
+    "fixtures_with_all_three": 30,
+    "unique_independent_bookmaker_quotations_verified": false,
+    "authentic_opening_and_closing_quotes_verified": false,
+    "publisher_market_timestamp_authenticated": false
+  },
+  "injuries": {
+    "raw_responses": 24,
+    "raw_empty_responses": 24,
+    "verified_player_injury_records": 0,
+    "lineups_required": false,
+    "no_injury_from_empty_payload_inferred": false
+  },
+  "by_league": {
+    "eng.1": {
+      "fixtures": 2,
+      "frozen": 2,
+      "market_1x2": 2,
+      "market_handicap": 2,
+      "market_totals": 2
+    },
+    "esp.1": {
+      "fixtures": 5,
+      "frozen": 3,
+      "market_1x2": 5,
+      "market_handicap": 5,
+      "market_totals": 5
+    },
+    "fra.1": {
+      "fixtures": 5,
+      "frozen": 5,
+      "market_1x2": 5,
+      "market_handicap": 5,
+      "market_totals": 5
+    },
+    "ger.1": {
+      "fixtures": 2,
+      "frozen": 1,
+      "market_1x2": 1,
+      "market_handicap": 1,
+      "market_totals": 1
+    },
+    "ita.1": {
+      "fixtures": 7,
+      "frozen": 5,
+      "market_1x2": 7,
+      "market_handicap": 7,
+      "market_totals": 7
+    },
+    "ned.1": {
+      "fixtures": 4,
+      "frozen": 0,
+      "market_1x2": 4,
+      "market_handicap": 4,
+      "market_totals": 4
+    },
+    "por.1": {
+      "fixtures": 6,
+      "frozen": 0,
+      "market_1x2": 6,
+      "market_handicap": 6,
+      "market_totals": 6
+    }
+  },
+  "separate_forward_postmatch_cohort": {
+    "distinct_frozen_fixtures_last_reported": 34,
+    "original_native_scores_reverified_last_reported": 15,
+    "unresolved_last_reported": 19,
+    "not_combined_with_fixture_batch": true
+  },
+  "predictive_accuracy_validated": false,
+  "model_weights_modified": false,
+  "production_ready": false,
+  "interpretation": "Structural matches and aggregate source coverage only, for an expired fixture batch. Current snapshot counts cannot be used to infer bookmaker opening/closing movement, injury absences, match win rates, prospectively frozen M100 accuracy, or production readiness. Original remote publisher and timestamps remain unauthenticated."
+}

@@ -1,0 +1,41 @@
+name: M99 review and calibration unit tests
+on:
+  push:
+    paths:
+      - "review/postmatch_review.py"
+      - "tests/test_postmatch_review.py"
+      - "scripts/compare_baselines_calibration.py"
+      - "tests/test_calibration.py"
+      - "scripts/import_openfootball.py"
+      - "tests/test_import_openfootball.py"
+      - "scripts/evaluate_independent_holdout.py"
+      - "tests/test_independent_holdout.py"
+      - "scripts/import_historical_odds.py"
+      - "tests/test_historical_odds.py"
+      - ".github/workflows/review-tests.yml"
+  pull_request:
+    paths:
+      - "review/postmatch_review.py"
+      - "tests/test_postmatch_review.py"
+      - "scripts/import_openfootball.py"
+      - "tests/test_import_openfootball.py"
+      - "scripts/evaluate_independent_holdout.py"
+      - "tests/test_independent_holdout.py"
+      - "scripts/import_historical_odds.py"
+      - "tests/test_historical_odds.py"
+      - ".github/workflows/review-tests.yml"
+  workflow_dispatch:
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile holdout evaluator
+        run: python -m py_compile scripts/evaluate_independent_holdout.py
+      - name: Run review, calibration and holdout tests
+        env:
+          PYTHONPATH: review
+        run: python -m unittest discover -s tests -p 'test_*.py' -v

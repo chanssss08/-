@@ -1,0 +1,42 @@
+name: Independent 2025-26 temporal holdout evaluation
+
+on:
+  workflow_dispatch:
+concurrency:
+  group: m99-shared-report-writes
+  queue: max
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Evaluate temporal holdout
+        run: python scripts/evaluate_independent_holdout.py
+      - name: Audit paired holdout uncertainty
+        run: python scripts/audit_holdout_uncertainty.py
+      - name: Commit holdout reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/matches/independent_holdout_2025_26.json data/matches/holdout_paired_uncertainty.json
+          if git diff --cached --quiet; then
+            echo "Holdout report unchanged."
+          else
+            git commit -m "Add holdout evaluation and paired uncertainty audit"
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || exit 1
+              if git push; then
+                exit 0
+              fi
+              sleep $((attempt * 2))
+            done
+            exit 1
+          fi

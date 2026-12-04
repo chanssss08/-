@@ -1,0 +1,69 @@
+name: M100 research pipeline regression
+on:
+  push:
+    paths:
+      - "historical_model.py"
+      - "forecast_robustness.py"
+      - "research_dynamic_xg.py"
+      - "engine.py"
+      - "model.py"
+      - "scripts/evaluate_m100_calendar.py"
+      - "scripts/calibrate_m100.py"
+      - "scripts/m100_prediction_archive.py"
+      - "scripts/m100_source_bundle.py"
+      - "scripts/m100_reliability_and_goal_tails.py"
+      - "scripts/m100_outcome_bytes.py"
+      - "scripts/m100_release_gate.py"
+      - "scripts/validate_release_gate.py"
+      - "source_reconciliation.py"
+      - "m100_engine.py"
+      - "schedule_load_audit.py"
+      - "market_validation/opening_latest_audit.py"
+      - "analyze_m100.py"
+      - "scripts/*understat_history.py"
+      - "tests/test_historical_model.py"
+      - "tests/test_m100*.py"
+      - "tests/test_understat_history_extraction.py"
+      - ".github/workflows/m100-research.yml"
+  pull_request:
+    paths:
+      - "historical_model.py"
+      - "forecast_robustness.py"
+      - "research_dynamic_xg.py"
+      - "engine.py"
+      - "model.py"
+      - "scripts/evaluate_m100_calendar.py"
+      - "scripts/calibrate_m100.py"
+      - "scripts/m100_prediction_archive.py"
+      - "scripts/m100_source_bundle.py"
+      - "scripts/m100_reliability_and_goal_tails.py"
+      - "scripts/m100_outcome_bytes.py"
+      - "scripts/m100_release_gate.py"
+      - "scripts/validate_release_gate.py"
+      - "source_reconciliation.py"
+      - "m100_engine.py"
+      - "schedule_load_audit.py"
+      - "market_validation/opening_latest_audit.py"
+      - "analyze_m100.py"
+      - "scripts/*understat_history.py"
+      - "tests/test_historical_model.py"
+      - "tests/test_m100*.py"
+      - "tests/test_understat_history_extraction.py"
+      - ".github/workflows/m100-research.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile research pipeline
+        run: python -m py_compile historical_model.py source_reconciliation.py m100_engine.py analyze_m100.py scripts/capture_understat_history.py scripts/extract_understat_history.py scripts/evaluate_m100_calendar.py market_validation/opening_latest_audit.py scripts/m100_reliability_and_goal_tails.py schedule_load_audit.py scripts/m100_source_bundle.py scripts/m100_prediction_archive.py
+      - name: Test full repository including M99 compatibility
+        env:
+          PYTHONPATH: review
+        run: python -m unittest discover -s tests -v

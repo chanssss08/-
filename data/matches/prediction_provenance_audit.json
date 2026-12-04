@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-10-25T07:38:18.669489+00:00",
+  "status": "PREDICTION_PROVENANCE_AUDIT_BLOCKED",
+  "prediction_rows": 0,
+  "invalid_probability_rows": 0,
+  "prediction_sha256": null,
+  "blockers": [
+    "frozen full-M99 prediction JSONL is missing",
+    "frozen prediction manifest is missing or invalid",
+    "manifest does not attest predictions frozen before results",
+    "manifest frozen_at_utc must be an ISO-8601 timestamp with timezone",
+    "manifest input_snapshot_file must be a safe filename within data/matches",
+    "manifest input_snapshot_sha256 must pin the exact pre-match input snapshot",
+    "manifest model_scope must be full_m99_engine",
+    "manifest must pin a 40-character model_commit_sha",
+    "manifest prediction_count must be a positive integer"
+  ],
+  "warnings": [
+    "Self-reported timestamps and hashes are integrity checks, not independent trusted timestamping or proof against deliberate falsification."
+  ],
+  "interpretation": "A structural provenance pass does not validate predictive quality, data correctness, or production readiness. Trusted external timestamping/signatures and verified pre-match input snapshots remain necessary."
+}

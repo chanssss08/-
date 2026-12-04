@@ -1,0 +1,99 @@
+name: M99 integrated report rebuild
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/rebuild-all-reports.yml"
+      - "scripts/**"
+      - "historical_model.py"
+      - "source_reconciliation.py"
+      - "m100_engine.py"
+      - "analyze_m100.py"
+      - "model.py"
+      - "engine.py"
+      - "prematch_contract.py"
+      - "analyze_prematch.py"
+      - "market_validation/**"
+      - "audit.py"
+      - "backtest.py"
+      - "training.py"
+      - "requirements.txt"
+      - "review/**"
+      - "data/matches/**"
+      - "data/teams.json"
+      - "data/league_params.json"
+  workflow_run:
+    workflows: ["Import historical bookmaker odds", "Import historical Understat xG data", "Archive historical Understat source response bodies"]
+    types: [completed]
+    branches: [main]
+
+concurrency:
+  group: m99-shared-report-writes
+  queue: max
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Sync main before rebuilding reports
+        run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate Python modules and run all tests
+        env:
+          PYTHONPATH: review
+        run: |
+          python -m compileall -q scripts tests model.py engine.py audit.py backtest.py training.py review
+          python -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Rebuild integrated historical reports
+        run: |
+          python scripts/audit_historical_data.py
+          python scripts/audit_season_coverage.py
+          python scripts/audit_team_aliases.py
+          python scripts/audit_feature_availability.py
+          python scripts/backtest_score_only_baseline.py
+          python scripts/backtest_team_poisson.py
+          python scripts/compare_baselines_calibration.py
+          python scripts/evaluate_independent_holdout.py
+          python scripts/audit_holdout_uncertainty.py
+          python scripts/backtest_market_odds.py
+          python scripts/backtest_over_under.py
+          python scripts/backtest_asian_handicap.py
+          python scripts/audit_historical_odds.py
+          python scripts/audit_odds_movement.py
+          python scripts/audit_prediction_provenance.py
+          python scripts/validate_release_gate.py
+          python scripts/report_build_manifest.py
+          python scripts/report_build_manifest.py --check
+      - name: Commit the generated report set with input and code provenance
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -c "from scripts.report_build_manifest import REPORTS; import subprocess; subprocess.run(['git','add','--',*REPORTS,'data/matches/report_build_manifest.json'],check=True)"
+          if git diff --cached --quiet; then
+            echo "All generated reports are current."
+          else
+            git commit -m "Rebuild integrated reports with source and input hashes"
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || exit 1
+              # Do not publish reports if rebasing changed their inputs or code.
+              python scripts/report_build_manifest.py --check || exit 1
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              sleep $((attempt * 2))
+            done
+            exit 1
+          fi

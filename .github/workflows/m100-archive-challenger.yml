@@ -1,0 +1,49 @@
+name: M100 historical xG challenger diagnostic (research only)
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/m100_archive_challenger_benchmark.py'
+      - 'tests/test_m100_archive_challenger_benchmark.py'
+      - 'research_dynamic_xg.py'
+      - '.github/workflows/m100-archive-challenger.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/m100_archive_challenger_benchmark.py'
+      - 'research_dynamic_xg.py'
+      - '.github/workflows/m100-archive-challenger.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  challenge-archive-chronological:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run no-data-leakage candidate regression
+        run: python -m unittest discover -s tests -p 'test_m100_archive_challenger_benchmark.py' -v
+      - name: Evaluate identical fixtures in all five available xG leagues
+        run: |
+          for league in england_premier_league france_ligue_1 germany_bundesliga italy_serie_a spain_la_liga; do
+            python scripts/m100_archive_challenger_benchmark.py \
+              --input data/matches/understat_xg_2018_2026.jsonl \
+              --output "m100_archive_challenger_${league}.json" \
+              --league "$league" \
+              --history-start 2022-08-01 \
+              --evaluation-start 2025-08-01 \
+              --evaluation-end 2026-07-31 \
+              --max-evaluated 450
+          done
+      - name: Preserve non-promotable diagnostic as audit artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: m100-challenger-unverified-archive-evaluation
+          path: m100_archive_challenger_*.json
+          retention-days: 30

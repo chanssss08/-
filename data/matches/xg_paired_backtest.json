@@ -1,0 +1,249 @@
+{
+  "generated_at_utc": "2026-10-18T06:34:56.372270+00:00",
+  "status": "DIAGNOSTIC_ONLY_NOT_PRODUCTION_VALIDATION",
+  "protocol": "exact fixture join; paired xG-covered fixtures only; chronological date batches; prior-match xG only; fixed 50/50 blend; no same-day leakage",
+  "xg_archive_records": 14285,
+  "result_records": 14285,
+  "matched_result_rows_with_valid_xg": 14266,
+  "test_seasons": [
+    "2022-23",
+    "2023-24",
+    "2024-25"
+  ],
+  "independent_holdout_season": "2025-26",
+  "paired_predictions": 7065,
+  "by_season": {
+    "2022-23": {
+      "goals_only": {
+        "matches": 1825,
+        "log_loss": 1.016035,
+        "brier_score": 0.6077,
+        "direction_accuracy": 0.509589
+      },
+      "historical_xg": {
+        "matches": 1825,
+        "log_loss": 1.017227,
+        "brier_score": 0.608477,
+        "direction_accuracy": 0.517808
+      },
+      "delta_goals_minus_xg": {
+        "log_loss": -0.001192,
+        "brier_score": -0.000777
+      }
+    },
+    "2023-24": {
+      "goals_only": {
+        "matches": 1747,
+        "log_loss": 1.016739,
+        "brier_score": 0.607734,
+        "direction_accuracy": 0.52261
+      },
+      "historical_xg": {
+        "matches": 1747,
+        "log_loss": 1.019048,
+        "brier_score": 0.609265,
+        "direction_accuracy": 0.519176
+      },
+      "delta_goals_minus_xg": {
+        "log_loss": -0.002309,
+        "brier_score": -0.001531
+      }
+    },
+    "2024-25": {
+      "goals_only": {
+        "matches": 1750,
+        "log_loss": 1.019847,
+        "brier_score": 0.610359,
+        "direction_accuracy": 0.492571
+      },
+      "historical_xg": {
+        "matches": 1750,
+        "log_loss": 1.020219,
+        "brier_score": 0.610565,
+        "direction_accuracy": 0.490286
+      },
+      "delta_goals_minus_xg": {
+        "log_loss": -0.000372,
+        "brier_score": -0.000206
+      }
+    },
+    "2025-26": {
+      "goals_only": {
+        "matches": 1743,
+        "log_loss": 1.018831,
+        "brier_score": 0.609104,
+        "direction_accuracy": 0.503155
+      },
+      "historical_xg": {
+        "matches": 1743,
+        "log_loss": 1.019163,
+        "brier_score": 0.609236,
+        "direction_accuracy": 0.506598
+      },
+      "delta_goals_minus_xg": {
+        "log_loss": -0.000332,
+        "brier_score": -0.000132
+      }
+    }
+  },
+  "by_league": {
+    "england_premier_league": {
+      "matches": 1520,
+      "goals_only": {
+        "matches": 1520,
+        "log_loss": 1.017944,
+        "brier_score": 0.609116,
+        "direction_accuracy": 0.504605
+      },
+      "historical_xg": {
+        "matches": 1520,
+        "log_loss": 1.019048,
+        "brier_score": 0.609853,
+        "direction_accuracy": 0.509868
+      },
+      "delta_goals_minus_xg": {
+        "log_loss": -0.001104,
+        "brier_score": -0.000737
+      }
+    },
+    "france_ligue_1": {
+      "matches": 1287,
+      "goals_only": {
+        "matches": 1287,
+        "log_loss": 1.024283,
+        "brier_score": 0.613936,
+        "direction_accuracy": 0.503497
+      },
+      "historical_xg": {
+        "matches": 1287,
+        "log_loss": 1.025001,
+        "brier_score": 0.614455,
+        "direction_accuracy": 0.50272
+      },
+      "delta_goals_minus_xg": {
+        "log_loss": -0.000718,
+        "brier_score": -0.000519
+      }
+    },
+    "germany_bundesliga": {
+      "matches": 1223,
+      "goals_only": {
+        "matches": 1223,
+        "log_loss": 1.017883,
+        "brier_score": 0.608131,
+        "direction_accuracy": 0.497956
+      },
+      "historical_xg": {
+        "matches": 1223,
+        "log_loss": 1.019833,
+        "brier_score": 0.60942,
+        "direction_accuracy": 0.496321
+      },
+      "delta_goals_minus_xg": {
+        "log_loss": -0.00195,
+        "brier_score": -0.001289
+      }
+    },
+    "italy_serie_a": {
+      "matches": 1517,
+      "goals_only": {
+        "matches": 1517,
+        "log_loss": 1.02376,
+        "brier_score": 0.612483,
+        "direction_accuracy": 0.503626
+      },
+      "historical_xg": {
+        "matches": 1517,
+        "log_loss": 1.024315,
+        "brier_score": 0.612759,
+        "direction_accuracy": 0.506262
+      },
+      "delta_goals_minus_xg": {
+        "log_loss": -0.000555,
+        "brier_score": -0.000276
+      }
+    },
+    "spain_la_liga": {
+      "matches": 1518,
+      "goals_only": {
+        "matches": 1518,
+        "log_loss": 1.006337,
+        "brier_score": 0.600585,
+        "direction_accuracy": 0.523057
+      },
+      "historical_xg": {
+        "matches": 1518,
+        "log_loss": 1.007398,
+        "brier_score": 0.601177,
+        "direction_accuracy": 0.524374
+      },
+      "delta_goals_minus_xg": {
+        "log_loss": -0.001061,
+        "brier_score": -0.000592
+      }
+    }
+  },
+  "paired_uncertainty": {
+    "all_test_seasons": {
+      "matches": 5322,
+      "dates": 550,
+      "replicates": 2000,
+      "seed": 20261015,
+      "delta_definition": "goals_only minus historical_xg; positive favors historical_xg",
+      "observed_delta": {
+        "log_loss": -0.001289,
+        "brier_score": -0.000836
+      },
+      "confidence_interval_95": {
+        "log_loss": [
+          -0.002216,
+          -0.000411
+        ],
+        "brier_score": [
+          -0.001502,
+          -0.000202
+        ]
+      }
+    },
+    "independent_holdout_2025_26": {
+      "matches": 1743,
+      "dates": 177,
+      "replicates": 2000,
+      "seed": 20261015,
+      "delta_definition": "goals_only minus historical_xg; positive favors historical_xg",
+      "observed_delta": {
+        "log_loss": -0.000332,
+        "brier_score": -0.000132
+      },
+      "confidence_interval_95": {
+        "log_loss": [
+          -0.001755,
+          0.000997
+        ],
+        "brier_score": [
+          -0.001157,
+          0.000833
+        ]
+      }
+    }
+  },
+  "overall": {
+    "goals_only": {
+      "matches": 7065,
+      "log_loss": 1.017843,
+      "brier_score": 0.608714,
+      "direction_accuracy": 0.507006
+    },
+    "historical_xg": {
+      "matches": 7065,
+      "log_loss": 1.018896,
+      "brier_score": 0.609376,
+      "direction_accuracy": 0.508563
+    }
+  },
+  "caveats": [
+    "Coverage uses exact normalized team strings and may be lower than the importer alias audit.",
+    "The fixed blend is an experiment, not tuned or promoted.",
+    "No betting ROI or closing-line value is measured."
+  ]
+}

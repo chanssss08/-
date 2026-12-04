@@ -1,0 +1,31 @@
+name: M100 competition diagnostic regression
+on:
+  push:
+    paths:
+      - "scripts/evaluate_m100_multileague.py"
+      - "scripts/evaluate_m100_calendar.py"
+      - "tests/test_m100_multileague.py"
+      - "historical_model.py"
+      - ".github/workflows/m100-multileague.yml"
+  pull_request:
+    paths:
+      - "scripts/evaluate_m100_multileague.py"
+      - "scripts/evaluate_m100_calendar.py"
+      - "tests/test_m100_multileague.py"
+      - "historical_model.py"
+      - ".github/workflows/m100-multileague.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run repository regression
+        env:
+          PYTHONPATH: review
+        run: python -m unittest discover -s tests -v

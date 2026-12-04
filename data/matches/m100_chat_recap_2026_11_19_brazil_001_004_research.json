@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "scope": "chat_postmatch_research_only",
+  "date_local_brazil": "2026-11-18",
+  "date_china": "2026-11-19",
+  "competition": "Brazil Serie A, round 35",
+  "status": "FOUR_MATCH_RESULT_AND_PROCESS_RECAP_SOURCES_CROSSCHECKED_NO_PRODUCTION_SCORING",
+  "prediction_provenance": {
+    "source": "prior chat final pre-match directional table (not repository frozen original forecast)",
+    "raw_frozen_prediction_file_verified": false,
+    "original_prediction_signed_timestamp_verified": false,
+    "prediction_text_reconstructed_from_current_conversation": true,
+    "metrics_are_descriptive_only": true
+  },
+  "matches": [
+    {
+      "number": "001",
+      "fixture": "Coritiba vs Santos",
+      "actual": {
+        "home_goals": 0,
+        "away_goals": 1,
+        "one_x_two": "A",
+        "total_goals": 1,
+        "over_2_5": false,
+        "both_teams_score": false
+      },
+      "final_chat_pre_match": {
+        "primary_direction": "A",
+        "hedge": [
+          "D"
+        ],
+        "total": "OVER_2_5_LEAN",
+        "asian": "SANTOS_MINUS_0_25_CAUTIOUS",
+        "scorelines": [
+          "1-1",
+          "1-2"
+        ]
+      },
+      "postmatch": {
+        "xg_home": 0.65,
+        "xg_away": 1.69,
+        "shots_home": 14,
+        "shots_away": 13,
+        "big_event": "Gabriel Barbosa 90+2' winning goal"
+      },
+      "audit": {
+        "primary_1x2_hit": true,
+        "total_lean_hit": false,
+        "scoreline_covered": false,
+        "asian_reference": "AWAY_MINUS_0_25_WINS_FULL",
+        "failure_analysis": "Over-estimated goal volume/BTTS; good underlying away chance-quality edge despite late 0-1 goal"
+      },
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/coritiba-saf-x-santos-fc/832238?view=escalacao",
+        "https://www.fotmob.com/pt-BR/matches/santos-vs-coritiba/2rhvtw",
+        "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/18/coritiba-e-santos-brasileirao.ghtm"
+      ]
+    },
+    {
+      "number": "002",
+      "fixture": "Flamengo vs Athletico Paranaense",
+      "actual": {
+        "home_goals": 2,
+        "away_goals": 1,
+        "one_x_two": "H",
+        "total_goals": 3,
+        "over_2_5": true,
+        "both_teams_score": true
+      },
+      "final_chat_pre_match": {
+        "primary_direction": "H",
+        "hedge": [],
+        "total": "OVER_2_5_LEAN",
+        "asian": "FLAMENGO_MINUS_1_5_PREFERRED_OVER_MINUS_1_75",
+        "scorelines": [
+          "2-0",
+          "3-0",
+          "2-1"
+        ]
+      },
+      "postmatch": {
+        "xg_home": 1.29,
+        "xg_away": 0.14,
+        "shots_home": 10,
+        "shots_away": 5,
+        "big_event": "Athletico scored extreme long-range early goal; Carrascal equalized; Jorginho penalty winner"
+      },
+      "audit": {
+        "primary_1x2_hit": true,
+        "total_lean_hit": true,
+        "scoreline_covered": true,
+        "asian_reference": "HOME_MINUS_1_5_AND_MINUS_1_75_BOTH_LOSE",
+        "failure_analysis": "Deep favorite win wrongly conflated with likely large margin; low away xG despite conceded exceptional shot; not automatically proof defense weak"
+      },
+      "sources": [
+        "https://www.fferj.com.br/partidas/6522",
+        "https://www.fotmob.com/pt-BR/matches/flamengo-vs-athletico-paranaense/3blkjw",
+        "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/18/flamengo-x-athletico-pr-pelo-campeonato-brasileiro.ghtm"
+      ]
+    },
+    {
+      "number": "003",
+      "fixture": "Corinthians vs Botafogo",
+      "actual": {
+        "home_goals": 4,
+        "away_goals": 0,
+        "one_x_two": "H",
+        "total_goals": 4,
+        "over_2_5": true,
+        "both_teams_score": false
+      },
+      "final_chat_pre_match": {
+        "primary_direction": "H",
+        "hedge": [
+          "D"
+        ],
+        "total": "TWO_TO_THREE_GOALS_NO_STRONG_BINARY_OU_DIRECTION",
+        "asian": "CORINTHIANS_MINUS_0_5_CAUTIOUS",
+        "scorelines": [
+          "1-0",
+          "1-1",
+          "2-1"
+        ]
+      },
+      "postmatch": {
+        "xg_home": 1.57,
+        "xg_away": 0.12,
+        "shots_home": 16,
+        "shots_away": 5,
+        "big_event": "Kaio Cesar hat-trick; one own goal credited by GE/UOL though FotMob score feed attributes second to Memphis"
+      },
+      "audit": {
+        "primary_1x2_hit": true,
+        "total_lean_hit": null,
+        "scoreline_covered": false,
+        "asian_reference": "HOME_MINUS_0_5_WINS_FULL",
+        "failure_analysis": "Undervalued opponent away attacking collapse and home right-tail/efficiency; scoring 4 off xG1.57 warns not to mechanically learn a 4-goal mean"
+      },
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2026/corinthians-x-botafogo/832234",
+        "https://www.fotmob.com/matches/botafogo-vs-corinthians/2rz59z",
+        "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/18/corinthians-volta-a-ganhar-por-quatro-gols-de-diferenca-apos-dois-anos-e-meio.ghtml"
+      ]
+    },
+    {
+      "number": "004",
+      "fixture": "Gremio vs Bahia",
+      "actual": {
+        "home_goals": 0,
+        "away_goals": 0,
+        "one_x_two": "D",
+        "total_goals": 0,
+        "over_2_5": false,
+        "both_teams_score": false
+      },
+      "final_chat_pre_match": {
+        "primary_direction": "H",
+        "direction_wording_ambiguous": true,
+        "direction_note": "Most recent final summary says draw-risk-high and home slightly favored; earlier iteration favored draw; conservative primary H scored, defense D recognized.",
+        "hedge": [
+          "D",
+          "A"
+        ],
+        "total": "OVER_2_5_LEAN",
+        "btts": "YES_LEAN",
+        "asian": "HOME_DRAW_NO_BET_PREFERRED_OVER_MINUS_0_25",
+        "scorelines": [
+          "1-1",
+          "2-1"
+        ]
+      },
+      "postmatch": {
+        "xg_home": 1.61,
+        "xg_away": 1.1,
+        "shots_home": 25,
+        "shots_away": 14,
+        "big_event": "Bahia keeper Ronaldo six saves; Gremio disallowed goal for offside"
+      },
+      "audit": {
+        "primary_1x2_hit": false,
+        "hedge_hit": true,
+        "total_lean_hit": false,
+        "btts_lean_hit": false,
+        "scoreline_covered": false,
+        "asian_reference": "HOME_DRAW_NO_BET_PUSH; HOME_MINUS_0_25_HALF_LOSS_IF_USED",
+        "failure_analysis": "Most important total-goal failure: over2.5 + BTTS yes despite actual 0-0; opportunities existed (2.71 combined xG) but finishing/keeper variance and lower game tempo require separate calibration"
+      },
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/x/832237?view=documentos",
+        "https://www.fotmob.com/pt-BR/matches/bahia-vs-gremio/2kpe0y",
+        "https://www.cnnbrasil.com.br/esportes/brasileirao/gremio-empata-com-bahia-e-se-complica-ainda-mais-na-luta-contra-o-z4/"
+      ]
+    }
+  ],
+  "summary": {
+    "1x2_primary_hits": 3,
+    "1x2_primary_decisions": 4,
+    "1x2_primary_accuracy": 0.75,
+    "strict_binary_over25_hits": 1,
+    "strict_binary_over25_decisions": 3,
+    "one_match_total_two_to_three_no_binary_grade": "003",
+    "exact_scoreline_covered": 1,
+    "scoreline_games": 4,
+    "asian_reference_results_not_formal_bet_records": [
+      "001 AWAY -0.25 full win",
+      "002 HOME -1.5 loss; -1.75 loss",
+      "003 HOME -0.5 full win",
+      "004 HOME 0 push; HOME -0.25 half loss if used"
+    ],
+    "xg_source": "FotMob post-match, not comparable to pre-match xG across distinct providers",
+    "market_odds_movement_independently_authenticated": false,
+    "no_postmatch_reweight": true,
+    "model_parameters_changed": false,
+    "production_ready": false,
+    "selection_recommendation": "NO_CALL"
+  }
+}

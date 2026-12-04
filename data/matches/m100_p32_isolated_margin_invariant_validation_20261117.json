@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "status": "P32_ISOLATED_PYTHON_MARGIN_INVARIANT_REPRODUCED_AND_PATCHED_NOT_FULL_REPO_TEST",
+  "date": "2026-11-17",
+  "analysis_runtime": "Python 3.13.5 in isolated local container",
+  "origin": "Manually transferred and adapted same pure P3.1 algorithm for focused local test; not byte-identical to GitHub source",
+  "reproduced_original_failure": {
+    "over_2_5": 0.7,
+    "home_wins_by_3plus_injected": 0.99,
+    "prior_validator_accepted_inconsistent_profile": true,
+    "impossible_reason": "a margin of three or more necessarily implies total goals over 2.5"
+  },
+  "patched_guard": {
+    "required": "one_sided_3plus <= home_wins_by_3plus + away_wins_by_3plus <= over_2_5",
+    "false_excessive_margin_rejected": true,
+    "false_zero_margin_when_one_sided_three_plus_rejected": true,
+    "valid_btts_yes_three_goal_margin_allowed": true
+  },
+  "actual_run": {
+    "isolated_focus_unit_test_methods": 6,
+    "passed": 6,
+    "failed": 0,
+    "random_independent_poisson_matrices": 250,
+    "random_dense_normalized_matrices": 75,
+    "synthetic_cohort_cases": 500,
+    "python_compileall": true
+  },
+  "not_executed": {
+    "full_repo_unittest_suite": true,
+    "github_identical_python_source_run": true,
+    "original_45_gzip_replay": true,
+    "original_14635_rows": true,
+    "original_3657_fixture_replay": true,
+    "windows_acceptance": true
+  },
+  "production_ready": false,
+  "weights_or_score_matrix_updated": false,
+  "selection_recommendation": "NO_CALL"
+}

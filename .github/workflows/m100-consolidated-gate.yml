@@ -1,0 +1,36 @@
+name: M100 consolidated regression and release audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.py'
+      - '.github/workflows/m100-consolidated-gate.yml'
+      - 'data/matches/release_gate_audit.json'
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression-and-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile repository Python
+        run: python -m compileall -q .
+      - name: Execute entire discovered regression suite
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Check committed M100 production status remains closed
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          report=json.loads(Path('data/matches/release_gate_audit.json').read_text(encoding='utf-8'))
+          assert report.get('production_gate_open') is False, 'Do not open without prospective evidence'
+          assert report.get('status') == 'PRODUCTION_GATE_CLOSED'
+          assert report.get('metrics') is None or isinstance(report['metrics'], dict)
+          print('M100 release evidence remains gated; this check does not validate predictions')
+          PY

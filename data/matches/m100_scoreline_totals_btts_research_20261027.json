@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "status": "RETROSPECTIVE_MULTIMARKET_SCORE_AUDIT_REUSED_ARCHIVE_NOT_FORWARD_VALIDATION",
+  "archive": "data/matches/understat_xg_2018_2026.jsonl",
+  "archive_sha256": "76aa01611b4e368c81e775c90bdb631345d51f9ff962e56dd7cbee14c1e0a2d9",
+  "selection_note": "Fixed 0.94 pooled mean-scale challenger explored with inspected 2024-25/2025-26 cohorts; not untouched OOS. No coefficient promoted.",
+  "history_start": "2022-08-01",
+  "competitions": [
+    "england_premier_league",
+    "spain_la_liga",
+    "germany_bundesliga",
+    "france_ligue_1",
+    "italy_serie_a"
+  ],
+  "pooled_prior": 2,
+  "dc_rho": -0.12,
+  "score_matrix_max_goals": 30,
+  "periods": {
+    "2024_25": {
+      "matches": 1673,
+      "pooled": {
+        "one_x_two_logloss": 0.974041,
+        "exact_score_logloss": 2.909831,
+        "over25_brier": 0.243597,
+        "over35_brier": 0.209865,
+        "btts_brier": 0.248202
+      },
+      "dc": {
+        "one_x_two_logloss": 0.971391,
+        "exact_score_logloss": 2.912395,
+        "over25_brier": 0.243597,
+        "over35_brier": 0.209865,
+        "btts_brier": 0.248588
+      },
+      "pooled_scaled_094": {
+        "one_x_two_logloss": 0.973391,
+        "exact_score_logloss": 2.901641,
+        "over25_brier": 0.241581,
+        "over35_brier": 0.207872,
+        "btts_brier": 0.248352
+      }
+    },
+    "2025_26": {
+      "matches": 1693,
+      "pooled": {
+        "one_x_two_logloss": 0.991938,
+        "exact_score_logloss": 2.900602,
+        "over25_brier": 0.247701,
+        "over35_brier": 0.208054,
+        "btts_brier": 0.247047
+      },
+      "dc": {
+        "one_x_two_logloss": 0.98929,
+        "exact_score_logloss": 2.90327,
+        "over25_brier": 0.247701,
+        "over35_brier": 0.208054,
+        "btts_brier": 0.247741
+      },
+      "pooled_scaled_094": {
+        "one_x_two_logloss": 0.991234,
+        "exact_score_logloss": 2.891284,
+        "over25_brier": 0.24588,
+        "over35_brier": 0.204918,
+        "btts_brier": 0.246516
+      }
+    }
+  },
+  "metric_interpretation": "Smaller log loss/Brier is better; no actual odds, yield or ROI inferred.",
+  "evidence_strength": {
+    "timestamp_authenticated_for_historical_xg": false,
+    "untouched_out_of_sample": false,
+    "independent_prospective_validation": false,
+    "source_reused_and_previously_inspected": true,
+    "claims_of_statistical_significance": false,
+    "default_m100_modified": false,
+    "production_ready": false,
+    "model_automatic_promotion": false
+  },
+  "research_tool": "scripts/m100_archive_challenger_benchmark.py",
+  "no_starting_lineups": true,
+  "finding": "DC slightly improves 1X2 log loss but worsens exact-score NLL and BTTS Brier in both inspected seasons. Pooled goal scaling 0.94 improves exact score and OU Brier in both but does not justify production promotion."
+}

@@ -1,0 +1,137 @@
+name: Archive historical Understat source response bodies
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/archive_understat_historical_source_bodies.py'
+      - 'scripts/understat_source_archive.py'
+      - 'tests/test_understat_source_archive.py'
+      - '.github/workflows/archive-understat-historical-bodies.yml'
+  pull_request:
+    paths:
+      - 'scripts/archive_understat_historical_source_bodies.py'
+      - 'scripts/understat_source_archive.py'
+      - 'tests/test_understat_source_archive.py'
+      - '.github/workflows/archive-understat-historical-bodies.yml'
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  regression:
+    outputs:
+      importer_related_changed: ${{ steps.change_check.outputs.importer_related_changed }}
+      archive_logic_changed: ${{ steps.change_check.outputs.archive_logic_changed }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Detect whether this push also triggers the importer
+        id: change_check
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          CURRENT_SHA: ${{ github.sha }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != "push" ] || [ -z "$BEFORE_SHA" ] || [ "$BEFORE_SHA" = "0000000000000000000000000000000000000000" ]; then
+            echo 'importer_related_changed=false' >> "$GITHUB_OUTPUT"
+            echo 'archive_logic_changed=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          changed="$(git diff --name-only "$BEFORE_SHA" "$CURRENT_SHA")"
+          if printf '%s\n' "$changed" | grep -Eq '^(scripts/import_understat_xg.py|scripts/understat_source_archive.py)$'; then
+            echo 'importer_related_changed=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'importer_related_changed=false' >> "$GITHUB_OUTPUT"
+          fi
+          if printf '%s\n' "$changed" | grep -Eq '^(scripts/archive_understat_historical_source_bodies.py|\.github/workflows/archive-understat-historical-bodies.yml)$'; then
+            echo 'archive_logic_changed=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'archive_logic_changed=false' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test source archive binding and tamper rejection offline
+        run: |
+          python -m py_compile scripts/understat_source_archive.py scripts/archive_understat_historical_source_bodies.py
+          python -m unittest discover -s tests -p 'test_understat_source_archive.py' -v
+          python -m unittest discover -s tests -p 'test_understat_history_extraction.py' -v
+
+  archive-historical-sources:
+    needs: regression
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.regression.outputs.importer_related_changed != 'true' && (needs.regression.outputs.archive_logic_changed == 'true' || github.event_name == 'workflow_dispatch')
+    concurrency:
+      group: m99-shared-report-writes
+      queue: max
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Archive only source bodies that match existing manifest hashes and imported rows
+        run: python scripts/archive_understat_historical_source_bodies.py
+      - name: Verify archive coverage without overstating publisher authentication
+        id: verify
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from scripts.understat_source_archive import verify_source_archive
+          base=Path('data/matches')
+          manifest=json.loads((base/'understat_xg_manifest.json').read_bytes())
+          rows=[json.loads(line) for line in (base/'understat_xg_2018_2026.jsonl').read_text().splitlines() if line.strip()]
+          scope=manifest.get('scope', {})
+          expected=len(scope.get('seasons_start_year', []))*len(scope.get('leagues', {}))
+          audit=verify_source_archive(base, manifest['sources'], rows,
+              require_all=manifest['raw_response_bytes_archived'] is True,
+              expected_source_count=expected)
+          assert manifest['raw_response_bytes_archived'] is audit['all_sources_archived']
+          assert audit['production_ready'] is False
+          print(json.dumps(audit, ensure_ascii=False, indent=2))
+          PY
+      - name: Retain raw source archive and audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: understat-source-body-archive-${{ github.run_id }}
+          path: |
+            data/matches/understat_source_archive/
+            data/matches/understat_source_archive_manifest.json
+            data/matches/understat_xg_manifest.json
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Commit durable source-body archive
+        id: publish
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/matches/understat_source_archive_manifest.json data/matches/understat_xg_manifest.json
+          if [ -d data/matches/understat_source_archive ]; then git add data/matches/understat_source_archive; fi
+          if git diff --cached --quiet; then
+            echo 'Source archive unchanged'
+          else
+            git commit -m 'Archive verified Understat response bodies without changing xG rows'
+            git pull --rebase origin main
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || exit 1
+              if git push; then
+                echo 'published=true' >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
+              sleep $((attempt * 2))
+            done
+            exit 1
+          fi
+      - name: Refresh M100 research after successful archive audit
+        if: steps.publish.outcome == 'success' && steps.verify.outcome == 'success' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run m100-forward-xg-freeze.yml --ref main --repo "$GITHUB_REPOSITORY"

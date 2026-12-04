@@ -1,0 +1,27 @@
+{
+  "generated_at_utc": "2026-10-25T07:38:18.612050+00:00",
+  "schema_version": "M99.7.4",
+  "status": "NO_VERIFIABLE_MOVEMENT_SERIES",
+  "input_rows": 14284,
+  "timestamped_rows": 0,
+  "timestamp_coverage": 0.0,
+  "timestamp_fields": {},
+  "rows_missing_snapshot_timestamp": 14284,
+  "rows_with_invalid_timestamp_fields": 0,
+  "rows_with_conflicting_timestamp_fields": 0,
+  "rows_missing_fixture_identity": 0,
+  "timestamped_rows_with_invalid_1x2": 0,
+  "duplicate_snapshots_ignored": 0,
+  "fixtures_with_conflicting_snapshots": 0,
+  "source_series_with_conflicting_snapshots": 0,
+  "timestamped_rows_missing_quote_source": 0,
+  "source_series_with_two_or_more_valid_snapshots": 0,
+  "fixtures_with_two_or_more_valid_snapshots": 0,
+  "movement_samples": [],
+  "warnings": [
+    "No consistent valid timezone-aware snapshot timestamp was found; opening/closing odds, CLV, and time-ordered movement remain unverified.",
+    "Snapshot timestamps are syntactically checked only; source provenance and pre-kickoff semantics require independent attestation."
+  ],
+  "production_ready": false,
+  "interpretation": "Audit only. No timestamped movement evidence is not equivalent to zero movement; it means movement cannot be measured from this archive."
+}

@@ -1,0 +1,31 @@
+{
+  "generated_at_utc": "2026-10-25T07:38:15.639649+00:00",
+  "holdout_season": "2025-26",
+  "status": "POST_HOC_PAIRED_UNCERTAINTY_DIAGNOSTIC_NOT_FULL_M99_VALIDATION",
+  "matches_compared": 1752,
+  "distinct_match_dates": 178,
+  "bootstrap": {
+    "method": "paired calendar-date cluster bootstrap; sample dates with replacement and retain all matches on each sampled date",
+    "replicates": 2000,
+    "seed": 20261013,
+    "interval": "percentile 95%"
+  },
+  "delta_definition": "score-only loss minus team-Poisson loss; positive values favor team-Poisson",
+  "log_loss": {
+    "score_only_minus_team_poisson": 0.05488842,
+    "ci95_low": 0.04584179,
+    "ci95_high": 0.06436659,
+    "team_poisson_lower_loss_match_share": 0.616438
+  },
+  "brier_score": {
+    "score_only_minus_team_poisson": 0.03991401,
+    "ci95_low": 0.03319278,
+    "ci95_high": 0.04690309,
+    "team_poisson_lower_loss_match_share": 0.614726
+  },
+  "limitations": [
+    "This interval quantifies paired uncertainty for these result-only baselines on the existing 2025-26 holdout; it does not validate the full M99 engine.",
+    "This is a post-hoc descriptive analysis, not a new untouched holdout and not a basis for tuning model parameters.",
+    "It evaluates probability loss only, not betting ROI, closing-line value, or staking performance."
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "status": "REAL_14635_ROW_V8_ARITHMETIC_REPLAY_NOT_PRIVATE_PYTHON_ACCEPTANCE",
+  "date": "2026-11-12",
+  "source_path": "data/matches/understat_xg_2018_2026.jsonl",
+  "source_git_blob_sha": "5129d0b5e31e11bf983ac123f1440573b61849a0",
+  "archive_rows": 14635,
+  "initial_history_date": "2022-08-01",
+  "evaluation_start": "2024-08-01",
+  "evaluation_end": "2026-10-31",
+  "algorithm": "Executed JS formula mirror of historical_model._estimate_prior_xg: 10 prior venue matches per team, shrinkage 8, >=50 league matches and >=5 home/away venue examples, target-day outcomes withheld, 31x31 Poisson score matrix. Separate prior observed goals baseline, prior xG baseline, fixed arithmetic 50:50 goal-mean blend. No parameter search.",
+  "original_fixtures": 3854,
+  "same_fixture_scored": 3657,
+  "excluded_insufficient_history": 197,
+  "by_league_1x2": {
+    "england_premier_league": {
+      "original": 831,
+      "n": 798,
+      "excluded": 33,
+      "xg": [
+        1.01705122,
+        0.60797194,
+        0.51002506
+      ],
+      "goals": [
+        1.03144468,
+        0.61837569,
+        0.50125313
+      ],
+      "blend": [
+        1.0199881,
+        0.61023681,
+        0.51002506
+      ]
+    },
+    "spain_la_liga": {
+      "original": 849,
+      "n": 793,
+      "excluded": 56,
+      "xg": [
+        0.99457752,
+        0.59217698,
+        0.51450189
+      ],
+      "goals": [
+        1.00200217,
+        0.59774099,
+        0.50567465
+      ],
+      "blend": [
+        0.99396403,
+        0.5917882,
+        0.51702396
+      ]
+    },
+    "germany_bundesliga": {
+      "original": 667,
+      "n": 625,
+      "excluded": 42,
+      "xg": [
+        1.0157693,
+        0.60599473,
+        0.5056
+      ],
+      "goals": [
+        1.03270391,
+        0.61809205,
+        0.4976
+      ],
+      "blend": [
+        1.02021391,
+        0.60908021,
+        0.504
+      ]
+    },
+    "italy_serie_a": {
+      "original": 831,
+      "n": 792,
+      "excluded": 39,
+      "xg": [
+        1.00749461,
+        0.60203128,
+        0.51767677
+      ],
+      "goals": [
+        1.01865664,
+        0.60940789,
+        0.51515152
+      ],
+      "blend": [
+        1.00819423,
+        0.60210615,
+        0.51767677
+      ]
+    },
+    "france_ligue_1": {
+      "original": 676,
+      "n": 649,
+      "excluded": 27,
+      "xg": [
+        0.9995826,
+        0.59663778,
+        0.5146379
+      ],
+      "goals": [
+        1.01306737,
+        0.60598306,
+        0.51155624
+      ],
+      "blend": [
+        1.00163955,
+        0.59805767,
+        0.52234206
+      ]
+    }
+  },
+  "pooled_proper_scores": {
+    "baseline": {
+      "log_loss": 1.00678903,
+      "multiclass_brier": 0.60091095,
+      "top_choice_accuracy": 0.51271534,
+      "over_2_5_brier": 0.24635129,
+      "over_3_5_brier": 0.2127752,
+      "btts_brier": 0.24904581,
+      "total_6plus_brier": 0.06132167,
+      "exact_score_log_loss": 2.9501119
+    },
+    "goals_only": {
+      "log_loss": 1.01924455,
+      "multiclass_brier": 0.60971124,
+      "top_choice_accuracy": 0.50642603,
+      "over_2_5_brier": 0.24908165,
+      "over_3_5_brier": 0.21444909,
+      "btts_brier": 0.24988981,
+      "total_6plus_brier": 0.06128894,
+      "exact_score_log_loss": 2.97075999
+    },
+    "goals_xg_blend_50": {
+      "log_loss": 1.00857303,
+      "multiclass_brier": 0.60211639,
+      "top_choice_accuracy": 0.51435603,
+      "over_2_5_brier": 0.24525778,
+      "over_3_5_brier": 0.21147305,
+      "btts_brier": 0.24796637,
+      "total_6plus_brier": 0.06080667,
+      "exact_score_log_loss": 2.94679258
+    }
+  },
+  "observations": "Current xG baseline has lower 1X2 log-loss and multiclass Brier than goals-only and 50:50 hybrid on this different 3657-match retrospective cohort. The hybrid improves some total-goal and BTTS scores but the results are not independent forward validation.",
+  "p21_comparability": "P2.1 older 7065-case report uses different goals-only/xG method/scope and original 14285-row source epoch; therefore its opposite ranking is not a contradiction on identical data.",
+  "tested_raw_github_blob_in_v8": true,
+  "private_python_full_runner_executed": false,
+  "verified_45_compressed_upstream_source_bodies_in_this_turn": false,
+  "bookmaker_quotes_used": false,
+  "original_upstream_prematch_timestamps_authenticated": false,
+  "untouched_future_holdout": false,
+  "numerical_model_weights_modified": false,
+  "production_ready": false,
+  "selection_recommendation": "NO_CALL"
+}

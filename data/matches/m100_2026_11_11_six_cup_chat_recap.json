@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "status": "SIX_MATCH_PREVIOUS_CHAT_CALLS_GRADED_NOT_M100_FROZEN_ENGINE",
+  "analysis_dates": "2026-11-11",
+  "graded_at_date": "2026-11-12",
+  "scope": "6 user-requested cup matches, latest explicit primary predictions as authored before kickoff, no lookahead",
+  "not_a_random_or_prospective_holdout": true,
+  "production_ready": false,
+  "starting_lineups_as_predictions": false,
+  "bookmaker_bets_or_prices_verified": false,
+  "model_probability_snapshots_verified": false,
+  "comparability": "These are natural-language manual suggestions. The core M100 research engine has not generated verified 1X2 probabilities for these 6 cup matches; this is not M100 calibrated accuracy.",
+  "settlement_rules": "90min only; half/quarter Asian settled by standard line sign; no implied bet ROI; 'do not chase' is NOT a bet and is not graded.",
+  "fixtures": [
+    {
+      "id": "2026-11-11-yokohama-kashima",
+      "competition": "J.League Cup 2026 QF first leg",
+      "home": "Yokohama F. Marinos",
+      "away": "Kashima Antlers",
+      "score": [
+        2,
+        3
+      ],
+      "ht": [
+        2,
+        1
+      ],
+      "pre": {
+        "one_x_two": "A",
+        "backup": "D",
+        "total_2_5": "OVER",
+        "asian": {
+          "side": "away",
+          "line": -0.25
+        },
+        "primary_score": "1-2",
+        "secondary_score": "1-1"
+      },
+      "observed": {
+        "red_card": "Yokohama F. Marinos 31st minute, AFTER kickoff: not admissible as prematch feature"
+      },
+      "source_urls": [
+        "https://www.jleague.jp/en/match/leaguecup/2026/111103/",
+        "https://www.antlers.co.jp/en/blogs/games/20261111190006"
+      ],
+      "recomputed_recommendation_grade": {
+        "one_x_two": "WIN",
+        "backup_contains_actual": false,
+        "total_2_5": "WIN",
+        "exact_primary": false,
+        "exact_any_top_two": false,
+        "asian": "WIN",
+        "total_3_5": "NOT_SELECTED",
+        "btts": "NOT_SELECTED"
+      }
+    },
+    {
+      "id": "2026-11-11-kobe-machida",
+      "competition": "J.League Cup 2026 QF first leg",
+      "home": "Vissel Kobe",
+      "away": "FC Machida Zelvia",
+      "score": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ],
+      "pre": {
+        "one_x_two": "D",
+        "backup": "H",
+        "total_2_5": "UNDER",
+        "asian": null,
+        "primary_score": "1-1",
+        "secondary_score": "0-0"
+      },
+      "observed": {
+        "goal": "Mitchell Duke 85th minute; under-2.5 correct but result lean draw wrong"
+      },
+      "source_urls": [
+        "https://www.jleague.jp/en/match/leaguecup/2026/111101/"
+      ],
+      "recomputed_recommendation_grade": {
+        "one_x_two": "LOSS",
+        "backup_contains_actual": false,
+        "total_2_5": "WIN",
+        "exact_primary": false,
+        "exact_any_top_two": false,
+        "asian": "NOT_SELECTED",
+        "total_3_5": "NOT_SELECTED",
+        "btts": "NOT_SELECTED"
+      }
+    },
+    {
+      "id": "2026-11-11-kawasaki-kashiwa",
+      "competition": "J.League Cup 2026 QF first leg",
+      "home": "Kawasaki Frontale",
+      "away": "Kashiwa Reysol",
+      "score": [
+        1,
+        2
+      ],
+      "ht": [
+        0,
+        0
+      ],
+      "pre": {
+        "one_x_two": "A",
+        "backup": "D",
+        "total_2_5": "OVER",
+        "asian": {
+          "side": "away",
+          "line": -0.25
+        },
+        "primary_score": "1-2",
+        "secondary_score": "2-2"
+      },
+      "observed": {
+        "note": "Kashiwa scored twice late (84',87'); do not treat timing as known before kickoff"
+      },
+      "source_urls": [
+        "https://www.jleague.jp/match/leaguecup/2026/111104/",
+        "https://reysol.co.jp/english/result/"
+      ],
+      "recomputed_recommendation_grade": {
+        "one_x_two": "WIN",
+        "backup_contains_actual": false,
+        "total_2_5": "WIN",
+        "exact_primary": true,
+        "exact_any_top_two": true,
+        "asian": "WIN",
+        "total_3_5": "NOT_SELECTED",
+        "btts": "NOT_SELECTED"
+      }
+    },
+    {
+      "id": "2026-11-11-urawa-cerezo",
+      "competition": "J.League Cup 2026 QF first leg",
+      "home": "Urawa Reds",
+      "away": "Cerezo Osaka",
+      "score": [
+        2,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ],
+      "pre": {
+        "one_x_two": "H",
+        "backup": "D",
+        "total_2_5": "OVER",
+        "asian": {
+          "side": "home",
+          "line": -0.5
+        },
+        "primary_score": "2-1",
+        "secondary_score": "1-1",
+        "tertiary_score": "2-0"
+      },
+      "observed": {
+        "note": "0-2 total contradicts over 2.5, but 2-0 was documented as a tertiary cover score"
+      },
+      "source_urls": [
+        "https://www.urawa-reds.co.jp/en/game/report/?game=52"
+      ],
+      "recomputed_recommendation_grade": {
+        "one_x_two": "WIN",
+        "backup_contains_actual": false,
+        "total_2_5": "LOSS",
+        "exact_primary": false,
+        "exact_any_top_two": false,
+        "asian": "WIN",
+        "total_3_5": "NOT_SELECTED",
+        "btts": "NOT_SELECTED"
+      }
+    },
+    {
+      "id": "2026-11-11-sheffield-wednesday-accrington",
+      "competition": "EFL Trophy 2026 group final",
+      "home": "Sheffield Wednesday",
+      "away": "Accrington Stanley",
+      "score": [
+        0,
+        4
+      ],
+      "ht": [
+        0,
+        2
+      ],
+      "pre": {
+        "one_x_two": "D",
+        "backup": "H",
+        "total_2_5": "OVER",
+        "total_3_5": "UNDER",
+        "btts": "YES",
+        "asian": {
+          "side": "away",
+          "line": 1
+        },
+        "primary_score": "1-1",
+        "secondary_score": "2-1"
+      },
+      "observed": {
+        "shots": [
+          7,
+          19
+        ],
+        "shots_on_target": [
+          3,
+          8
+        ],
+        "postmatch_xg_examples": [
+          [
+            0.65,
+            2.64
+          ],
+          [
+            0.57,
+            2.26
+          ]
+        ],
+        "assessed_error": "Heavy home rotation and cup non-urgency outweighed league/team pedigree; prior injury report claimed Charlie Caton unavailable, but he entered as a substitute and scored. That pregame claim was not reliable and must not be used as measured absence.",
+        "source_asof_limitation": "The real lineup and postmatch player appearance are ONLY used to explain after-the-fact error, never as prematch input."
+      },
+      "source_urls": [
+        "https://www.skysports.com/football/sheffield-wednesday-vs-accrington-stanley/577409",
+        "https://www.yorkshirepost.co.uk/sport/football/sheffield-wednesday/sheffield-wednesday-0-accrington-stanley-4-young-owls-unable-to-make-the-case-in-front-of-dave-challinor-9345881",
+        "https://www.fotmob.com/matches/accrington-stanley-vs-sheffield-wednesday/2xltmy"
+      ],
+      "recomputed_recommendation_grade": {
+        "one_x_two": "LOSS",
+        "backup_contains_actual": false,
+        "total_2_5": "WIN",
+        "exact_primary": false,
+        "exact_any_top_two": false,
+        "asian": "WIN",
+        "total_3_5": "LOSS",
+        "btts": "LOSS"
+      }
+    },
+    {
+      "id": "2026-11-11-barnsley-oldham",
+      "competition": "EFL Trophy 2026 group final",
+      "home": "Barnsley",
+      "away": "Oldham Athletic",
+      "score": [
+        5,
+        2
+      ],
+      "ht": [
+        3,
+        0
+      ],
+      "pre": {
+        "one_x_two": "H",
+        "backup": "D",
+        "total_2_5": "OVER",
+        "total_3_5": null,
+        "btts": "YES",
+        "asian": {
+          "side": "home",
+          "line": -0.5
+        },
+        "primary_score": "2-1",
+        "secondary_score": "2-2"
+      },
+      "observed": {
+        "shots": [
+          21,
+          9
+        ],
+        "shots_on_target": [
+          11,
+          3
+        ],
+        "postmatch_xg_provider": [
+          2.52,
+          2.12
+        ],
+        "assessed_error": "Direction correct but total 7 goals and 5-goal home score were beyond stated 3-4-goal forecast. Do not fit a high-tail multiplier from one match."
+      },
+      "source_urls": [
+        "https://www.skysports.com/barnsley",
+        "https://www.kovascore.com/football/match/efl-trophy/barnsley-oldham-4814828",
+        "https://www.onelightscore.com/soccer/gb-eng-efl-trophy/barnsley-vs-oldham-2026-11-10"
+      ],
+      "recomputed_recommendation_grade": {
+        "one_x_two": "WIN",
+        "backup_contains_actual": false,
+        "total_2_5": "WIN",
+        "exact_primary": false,
+        "exact_any_top_two": false,
+        "asian": "WIN",
+        "total_3_5": "NOT_SELECTED",
+        "btts": "WIN"
+      }
+    }
+  ],
+  "summary": {
+    "n": 6,
+    "win1x2": 4,
+    "backup_included": 0,
+    "overunder2_5": 5,
+    "total_3_5_n": 1,
+    "total_3_5_w": 0,
+    "btts_n": 2,
+    "btts_w": 1,
+    "asian_n": 5,
+    "asian_w": 5,
+    "primary_score_exact": 1,
+    "top_two_score_exact": 1
+  },
+  "prior_batch": "data/matches/m100_2026_11_10_efl_trophy_two_match_chat_recap.json",
+  "combined_manual_1x2_hits_last_eight": 5,
+  "combined_manual_1x2_n_last_eight": 8,
+  "combined_manual_ou2_5_hits_last_eight": 7,
+  "combined_manual_ou2_5_n_last_eight": 8,
+  "combined_primary_exact_hits_last_eight": 1,
+  "combined_primary_exact_n_last_eight": 8,
+  "model_weights_changed": false,
+  "model_output_accuracy_improvement_claimed": false,
+  "selection_recommendation": "NO_CALL"
+}

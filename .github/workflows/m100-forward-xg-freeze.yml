@@ -1,0 +1,256 @@
+name: M100 freeze real forward xG research (NO_CALL)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'data/matches/m100_forward_fixture_index.json'
+      - 'data/matches/understat_xg_2018_2026.jsonl'
+      - 'data/matches/understat_xg_manifest.json'
+      - 'data/matches/understat_source_archive_manifest.json'
+      - 'data/matches/understat_source_archive/**'
+      - 'data/matches/m100_evidence_index.json'
+      - 'data/matches/m100_evidence_archives/**'
+      - 'scripts/m100_forward_research_freeze.py'
+      - 'scripts/m100_batch_schedule_capture.py'
+      - 'scripts/m100_windows_forward_runner.py'
+      - 'tests/test_m100_windows_forward_runner.py'
+      - 'scripts/capture_espn_schedule_history.py'
+      - 'scripts/extract_espn_completed_schedule.py'
+      - 'm100_schedule_congestion.py'
+      - 'tests/test_m100_batch_schedule_capture.py'
+      - 'tests/test_capture_espn_schedule_history.py'
+      - 'tests/test_extract_espn_completed_schedule.py'
+      - 'tests/test_m100_schedule_congestion.py'
+      - 'model.py'
+      - 'scripts/m100_forward_freeze_registry.py'
+      - 'scripts/m100_forward_market_asof_audit.py'
+      - 'scripts/predeclare_m100_evidence_cohort.py'
+      - 'tests/test_m100_forward_research_freeze.py'
+      - 'tests/test_m100_frozen_probability_rounding.py'
+      - 'tests/test_m100_forward_market_asof_audit.py'
+      - 'tests/test_predeclare_m100_evidence_cohort.py'
+      - '.github/workflows/m100-forward-xg-freeze.yml'
+  pull_request:
+    paths:
+      - 'scripts/m100_forward_research_freeze.py'
+      - 'scripts/m100_batch_schedule_capture.py'
+      - 'scripts/m100_windows_forward_runner.py'
+      - 'tests/test_m100_windows_forward_runner.py'
+      - 'scripts/capture_espn_schedule_history.py'
+      - 'scripts/extract_espn_completed_schedule.py'
+      - 'm100_schedule_congestion.py'
+      - 'tests/test_m100_batch_schedule_capture.py'
+      - 'tests/test_capture_espn_schedule_history.py'
+      - 'tests/test_extract_espn_completed_schedule.py'
+      - 'tests/test_m100_schedule_congestion.py'
+      - 'model.py'
+      - 'scripts/m100_forward_freeze_registry.py'
+      - 'scripts/m100_forward_market_asof_audit.py'
+      - 'scripts/predeclare_m100_evidence_cohort.py'
+      - 'tests/test_m100_forward_research_freeze.py'
+      - 'tests/test_m100_frozen_probability_rounding.py'
+      - 'tests/test_m100_forward_market_asof_audit.py'
+      - 'tests/test_predeclare_m100_evidence_cohort.py'
+      - 'data/matches/m100_evidence_index.json'
+      - 'data/matches/m100_evidence_archives/**'
+      - '.github/workflows/m100-forward-xg-freeze.yml'
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate live xG bridge source and test genuine-forecasts-only rules
+        run: |
+          python -m py_compile scripts/m100_forward_research_freeze.py scripts/predeclare_m100_evidence_cohort.py
+          python -m unittest discover -s tests -p 'test_m100_forward_research_freeze.py' -v
+          python -m unittest discover -s tests -p 'test_m100_frozen_probability_rounding.py' -v
+          python -m unittest discover -s tests -p 'test_predeclare_m100_evidence_cohort.py' -v
+          python -m unittest discover -s tests -p 'test_m100_source_bundle.py' -v
+          python -m unittest discover -s tests -p 'test_m100_forward_freeze_registry.py' -v
+          python -m unittest discover -s tests -p 'test_m100_forward_market_asof_audit.py' -v
+          python -m unittest discover -s tests -p 'test_m100_schedule_congestion.py' -v
+          python -m unittest discover -s tests -p 'test_extract_espn_completed_schedule.py' -v
+          python -m unittest discover -s tests -p 'test_capture_espn_schedule_history.py' -v
+          python -m unittest discover -s tests -p 'test_m100_batch_schedule_capture.py' -v
+          python -m unittest discover -s tests -p 'test_m100_windows_forward_runner.py' -v
+
+  freeze-prospective-research-only:
+    needs: regression
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    concurrency:
+      group: m100-forward-freeze
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Freeze actual future ESPN fixtures from real archived Understat xG
+        id: freeze
+        continue-on-error: true
+        run: |
+          python scripts/m100_forward_research_freeze.py \
+            --fixtures data/matches/m100_forward_fixture_index.json \
+            --manifest data/matches/understat_xg_manifest.json \
+            --history data/matches/understat_xg_2018_2026.jsonl \
+            --model-commit-sha "$GITHUB_SHA" \
+            --output-dir forward_xg_research_freezes
+      - name: Retain original frozen model source+inputs+outputs and report (90 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: m100-forward-xg-research-${{ github.run_id }}
+          path: forward_xg_research_freezes/
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Verify output remains uncalibrated research, not official M100 scores
+        if: steps.freeze.outcome == 'success'
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root=Path('forward_xg_research_freezes')
+          report=json.loads((root/'frozen_research_index.json').read_text())
+          assert report['status']=='REAL_FORWARD_RESEARCH_FREEZES_NOT_PRODUCTION'
+          assert report['production_ready'] is False
+          assert report['m100_release_gate_remains_closed'] is True
+          assert report['predeclared_untouched_cohort'] is False
+          assert report['auto_scored_matches']==0
+          assert report['frozen_research_forecasts']<=report['planned_fixtures_observed']
+          assert len(report['fixtures'])==report['planned_fixtures_observed']
+          assert all(x['direction']=='NO_CALL' for x in report['fixtures'])
+          assert all(x['production_ready'] is False for x in report['fixtures'])
+          print({'observed':report['planned_fixtures_observed'],
+                 'research_freezes':report['frozen_research_forecasts'],
+                 'unfrozen':report['not_frozen_count'],
+                 'reasons':report['reason_counts']})
+          PY
+      - name: Audit as-of market receipts against the just-frozen research predictions
+        id: market_asof
+        if: steps.freeze.outcome == 'success'
+        run: |
+          python scripts/m100_forward_market_asof_audit.py \
+            --ledger data/matches/m100_forward_market_observation_ledger.json \
+            --freeze-index forward_xg_research_freezes/frozen_research_index.json \
+            --output forward_xg_research_freezes/market_asof_freeze_audit.json
+      - name: Predeclare one immutable future-only M100 evidence cohort
+        id: cohort
+        if: steps.freeze.outcome == 'success'
+        run: |
+          python scripts/predeclare_m100_evidence_cohort.py             --frozen-index forward_xg_research_freezes/frozen_research_index.json             --freeze-root forward_xg_research_freezes/freezes             --evidence-root data/matches/m100_evidence_archives             --index data/matches/m100_evidence_index.json             --min-hours 2 > cohort_predeclare_report.json
+          cat cohort_predeclare_report.json
+          status="$(python -c 'import json; print(json.load(open("cohort_predeclare_report.json"))["status"])')"
+          if [ "$status" = "PREDECLARED_FORWARD_RESEARCH_COHORT_PENDING_OUTCOMES" ]; then
+            echo 'new_cohort=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'new_cohort=false' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Commit research freeze and predeclared cohort evidence
+        id: publish
+        if: steps.freeze.outcome == 'success' && steps.market_asof.outcome == 'success' && github.ref == 'refs/heads/main'
+        run: |
+          python scripts/m100_forward_freeze_registry.py \
+            --registry data/matches/m100_forward_freeze_registry.json \
+            --report forward_xg_research_freezes/frozen_research_index.json \
+            --previous-report data/matches/m100_forward_frozen_research_index.json
+          cp forward_xg_research_freezes/frozen_research_index.json data/matches/m100_forward_frozen_research_index.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/matches/m100_forward_frozen_research_index.json data/matches/m100_forward_freeze_registry.json
+          if [ -f data/matches/m100_evidence_index.json ]; then
+            git add data/matches/m100_evidence_index.json
+            if [ -d data/matches/m100_evidence_archives ]; then git add data/matches/m100_evidence_archives; fi
+          fi
+          if git diff --cached --quiet; then
+            echo 'No research index changes'
+          else
+            git commit -m 'Freeze prospective real measured xG research without production promotion'
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || exit 1
+              if git push origin main; then
+                echo 'published=true' >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
+              sleep $((attempt * 2))
+            done
+            exit 1
+          fi
+      - name: Refresh official release audit after the first cohort is committed
+        if: steps.freeze.outcome == 'success' && steps.publish.outputs.published == 'true' && steps.cohort.outputs.new_cohort == 'true' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run rebuild-all-reports.yml --ref main --repo "$GITHUB_REPOSITORY"
+      # GITHUB_TOKEN commits do not trigger push workflows; explicitly run the
+      # outcome collector after a newly published freeze registry/index.
+      - name: Trigger postmatch outcome audit for new freeze cohort
+        if: steps.freeze.outcome == 'success' && steps.publish.outputs.published == 'true' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run m100-forward-postmatch.yml --ref main --repo "$GITHUB_REPOSITORY"
+      - name: Refuse claiming healthy research freeze if upstream evidence fails
+        if: steps.freeze.outcome != 'success'
+        run: |
+          echo 'Real xG research bridge blocked; do not simulate missing source data'
+          exit 1
+
+  acquire-real-schedule-research-only:
+    needs: regression
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      # This job cannot change xG forecasts or the production release gate.
+      - name: Capture shared ESPN source bytes for prospective schedule diagnostics
+        id: schedule
+        continue-on-error: true
+        run: |
+          mkdir -p schedule_evidence
+          python scripts/m100_batch_schedule_capture.py \
+            --fixture-index data/matches/m100_forward_fixture_index.json \
+            --league eng.1 --league esp.1 --league ger.1 \
+            --league ita.1 --league fra.1 \
+            --league uefa.champions --league uefa.europa \
+            --window-days 7 --max-fixtures 12 \
+            --capture-root schedule_evidence/captures \
+            --output schedule_evidence/m100_schedule_batch.json
+      - name: Explicitly report blocked source collection rather than fake rest
+        if: steps.schedule.outcome != 'success'
+        run: |
+          mkdir -p schedule_evidence
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          report={'status':'SOURCE_COLLECTION_BLOCKED',
+                  'schedule_coverage_verified':False,
+                  'model_forecasts_updated':False,
+                  'production_ready':False,
+                  'interpretation':'See source acquisition logs; no fatigue observations asserted.'}
+          Path('schedule_evidence/m100_schedule_capture_failure.json').write_text(
+              json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+          PY
+      - name: Archive raw receipts and bounded research diagnostics (30 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: m100-schedule-original-source-${{ github.run_id }}
+          path: schedule_evidence/
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "status": "RESEARCH_ARCHIVE_PRIOR_GRID_ONLY_NOT_PROSPECTIVE",
+  "archive_file": "data/matches/understat_xg_2018_2026.jsonl",
+  "archive_sha256": "76aa01611b4e368c81e775c90bdb631345d51f9ff962e56dd7cbee14c1e0a2d9",
+  "historical_retrieval_not_authenticated_as_prematch": true,
+  "holdout_previously_inspected": true,
+  "training_2024_25": {
+    "cases": 1673,
+    "chosen": "time_decay_pooled@2",
+    "log_loss": 0.974041,
+    "baseline8_log_loss": 0.998782
+  },
+  "later_2025_26": {
+    "cases": 1693,
+    "baseline8": {
+      "accuracy": 0.505021,
+      "log_loss": 1.017024,
+      "multiclass_brier": 0.607822
+    },
+    "chosen": {
+      "accuracy": 0.525103,
+      "log_loss": 0.991938,
+      "multiclass_brier": 0.590609
+    },
+    "paired_difference": {
+      "accuracy": 0.020083,
+      "log_loss": -0.025086,
+      "multiclass_brier": -0.017213
+    },
+    "other_unselected_later_candidate": {
+      "name": "pooled@2",
+      "log_loss": 0.989928
+    },
+    "bootstrap_day_block_2000rep_95pct": {
+      "accuracy": [
+        0.005122,
+        0.035129
+      ],
+      "log_loss": [
+        -0.033949,
+        -0.016656
+      ],
+      "multiclass_brier": [
+        -0.023551,
+        -0.011396
+      ]
+    },
+    "paired_fixture_sha256": "705ab836b72c907e456291db62d88bfae5cfb877063d11e230b865b8c17511e6",
+    "by_league_selected_minus_baseline8": {
+      "england_premier_league": {
+        "n": 370,
+        "log_loss": -0.017898,
+        "accuracy": 0.013513
+      },
+      "spain_la_liga": {
+        "n": 361,
+        "log_loss": -0.015856,
+        "accuracy": 0.00831
+      },
+      "germany_bundesliga": {
+        "n": 296,
+        "log_loss": -0.038482,
+        "accuracy": 0.016892
+      },
+      "france_ligue_1": {
+        "n": 296,
+        "log_loss": -0.023168,
+        "accuracy": 0.013513
+      },
+      "italy_serie_a": {
+        "n": 370,
+        "log_loss": -0.032097,
+        "accuracy": 0.045946
+      }
+    }
+  },
+  "by_league_match_count": {
+    "england_premier_league": 370,
+    "spain_la_liga": 361,
+    "germany_bundesliga": 296,
+    "france_ligue_1": 296,
+    "italy_serie_a": 370
+  },
+  "research_runner": "scripts/m100_prior_grid_replay.py",
+  "input_parameter_values": [
+    2,
+    8,
+    16
+  ],
+  "selected_candidate_auto_promoted": false,
+  "default_baseline_changed": false,
+  "production_ready": false,
+  "official_accuracy_certified": false,
+  "limitations": [
+    "Selection and later research seasons use archived after-the-fact data; publication timestamps unverified.",
+    "The archive was analyzed before this experiment and later research season is not independently untouched.",
+    "No bookmaker opening/latest market data or lineup data included; no return on investment calculated.",
+    "Paired bootstrap intervals describe uncertainty inside reused historical records and do not establish live predictive skill."
+  ],
+  "local_regression_validation": {
+    "observed_tests": 1099,
+    "failures": 0,
+    "errors": 0,
+    "python": "3.13",
+    "note": "Full local extracted repository with current GitHub probability-mass test alias fix, plus new grid scripts; not independently authenticated CI for final remote commit."
+  }
+}

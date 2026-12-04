@@ -1,0 +1,72 @@
+name: Audit mismatched historical xG fixture identities
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "scripts/audit_xg_match_identity.py"
+      - "scripts/audit_xg_unmatched_candidates.py"
+      - "tests/test_xg_match_identity_triage.py"
+      - ".github/workflows/xg-identity-triage.yml"
+  push:
+    paths:
+      - "scripts/audit_xg_match_identity.py"
+      - "scripts/audit_xg_unmatched_candidates.py"
+      - "tests/test_xg_match_identity_triage.py"
+      - "data/matches/understat_xg_2018_2026.jsonl"
+      - "data/matches/openfootball_2018_2025.jsonl"
+      - ".github/workflows/xg-identity-triage.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: m99-shared-report-writes
+  cancel-in-progress: false
+
+jobs:
+  fixture-identity-triage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run source-identity collision and date mismatch regressions
+        run: python -m unittest discover -s tests -p 'test_xg_match_identity_triage.py' -v
+      - name: Audit full historical archives without assigning xG to uncertain fixtures
+        run: python scripts/audit_xg_unmatched_candidates.py
+      - name: Verify no fabricated joined rows are promoted
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root = Path('data/matches')
+          old = json.loads((root / 'understat_xg_unmatched_audit.json').read_text())
+          triage = json.loads((root / 'understat_xg_identity_triage.json').read_text())
+          assert triage['status'] == 'TRIAGE_ONLY_NOT_AUTHENTICATED'
+          assert triage['matches_auto_joined'] == 0
+          assert triage['production_ready'] is False
+          assert triage['exact_fixture_matches'] == old['exact_unique_matches']
+          assert triage['unmatched_result_rows'] == old['unmatched_result_rows']
+          assert sum(triage['triage_counts'].values()) == triage['unmatched_result_rows']
+          assert all(not item['model_join_allowed'] for item in triage['review_items'])
+          print(json.dumps({'exact_matches': triage['exact_fixture_matches'],
+                            'unmatched': triage['unmatched_result_rows'],
+                            'triage': triage['triage_counts'],
+                            'promoted': triage['matches_auto_joined']}))
+          PY
+      - name: Commit identity triage report on default branch only
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/matches/understat_xg_unmatched_audit.json data/matches/understat_xg_identity_triage.json
+          if git diff --cached --quiet; then
+            echo 'No identity-triage changes to commit'
+          else
+            git commit -m 'Audit unresolved xG fixture identity discrepancies without automatic joins'
+            git pull --rebase origin main
+            git push origin main
+          fi

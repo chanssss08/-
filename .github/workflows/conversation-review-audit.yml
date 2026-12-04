@@ -1,0 +1,107 @@
+name: Post-match conversation review audit
+
+on:
+  push:
+    paths:
+      - scripts/audit_conversation_reviews.py
+      - m100_engine.py
+      - m100_draft_support.py
+      - m100_schedule_congestion.py
+      - scripts/extract_espn_completed_schedule.py
+      - scripts/capture_espn_schedule_history.py
+      - scripts/m100_batch_schedule_capture.py
+      - scripts/m100_schedule_offline_acceptance.py
+      - scripts/m100_source_coverage_audit.py
+      - scripts/m100_windows_forward_runner.py
+      - tests/test_m100_windows_forward_runner.py
+      - scripts/m100_windows_postmatch_runner.py
+      - scripts/m100_forward_lifecycle_freshness.py
+      - tests/test_m100_forward_lifecycle_freshness.py
+      - scripts/windows/run_m100_postmatch.ps1
+      - tests/test_m100_windows_postmatch_runner.py
+      - tests/test_m100_source_coverage_audit.py
+      - tests/test_m100_batch_schedule_capture.py
+      - tests/test_m100_schedule_offline_acceptance.py
+      - tests/test_capture_espn_schedule_history.py
+      - tests/test_extract_espn_completed_schedule.py
+      - tests/test_m100_schedule_congestion.py
+      - tests/test_m100_draft_support.py
+      - tests/test_m100_draft_consistency.py
+      - tests/test_conversation_review_audit.py
+      - data/matches/reviews/**
+      - .github/workflows/conversation-review-audit.yml
+  pull_request:
+    paths:
+      - scripts/audit_conversation_reviews.py
+      - m100_engine.py
+      - m100_draft_support.py
+      - m100_schedule_congestion.py
+      - scripts/extract_espn_completed_schedule.py
+      - scripts/capture_espn_schedule_history.py
+      - scripts/m100_batch_schedule_capture.py
+      - scripts/m100_schedule_offline_acceptance.py
+      - scripts/m100_source_coverage_audit.py
+      - scripts/m100_windows_forward_runner.py
+      - tests/test_m100_windows_forward_runner.py
+      - scripts/m100_windows_postmatch_runner.py
+      - scripts/m100_forward_lifecycle_freshness.py
+      - tests/test_m100_forward_lifecycle_freshness.py
+      - scripts/windows/run_m100_postmatch.ps1
+      - tests/test_m100_windows_postmatch_runner.py
+      - tests/test_m100_source_coverage_audit.py
+      - tests/test_m100_batch_schedule_capture.py
+      - tests/test_m100_schedule_offline_acceptance.py
+      - tests/test_capture_espn_schedule_history.py
+      - tests/test_extract_espn_completed_schedule.py
+      - tests/test_m100_schedule_congestion.py
+      - tests/test_m100_draft_support.py
+      - tests/test_m100_draft_consistency.py
+      - tests/test_conversation_review_audit.py
+      - data/matches/reviews/**
+      - .github/workflows/conversation-review-audit.yml
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -p 'test_conversation_review_audit.py' -v
+      - name: Compile review and M100 audit components
+        run: python -m py_compile scripts/audit_conversation_reviews.py m100_draft_support.py m100_schedule_congestion.py scripts/extract_espn_completed_schedule.py scripts/capture_espn_schedule_history.py scripts/m100_batch_schedule_capture.py scripts/m100_schedule_offline_acceptance.py m100_engine.py
+      - name: Score-matrix draft-support tests
+        run: python -m unittest discover -s tests -p 'test_m100_draft_support.py' -v
+      - name: Test stale earliest-owner lifecycle and fulltime recheck queue (offline)
+        run: python -m unittest discover -s tests -p 'test_m100_forward_lifecycle_freshness.py' -v
+      - name: Test Windows standalone postmatch source replay (no network)
+        run: python -m unittest discover -s tests -p 'test_m100_windows_postmatch_runner.py' -v
+      - name: Test Windows standalone local capture runner (no network)
+        run: python -m unittest discover -s tests -p 'test_m100_windows_forward_runner.py' -v
+      - name: Test exact source, forecast, market coverage and leakage
+        run: python -m unittest discover -s tests -p 'test_m100_source_coverage_audit.py' -v
+      - name: Validate Windows-compatible local acceptance contract
+        run: python -m unittest discover -s tests -p 'test_m100_schedule_offline_acceptance.py' -v
+      - name: Run all offline M100 schedule and core regressions without source network
+        run: python scripts/m100_schedule_offline_acceptance.py --report /tmp/m100_schedule_offline_acceptance.json
+      - name: Verify ESPN multi-league real-capture pipeline (offline mocked)
+        run: python -m unittest discover -s tests -p 'test_capture_espn_schedule_history.py' -v
+      - name: Verify ESPN raw-source schedule extractor
+        run: python -m unittest discover -s tests -p 'test_extract_espn_completed_schedule.py' -v
+      - name: M100 cross-competition schedule tests
+        run: python -m unittest discover -s tests -p 'test_m100_schedule_congestion.py' -v
+      - name: M100 draft-integration tests
+        run: python -m unittest discover -s tests -p 'test_m100_draft_consistency.py' -v
+      - name: Recompute November review from source selections
+        run: |
+          python scripts/audit_conversation_reviews.py \
+            --input data/matches/reviews/2026-11-03_001-011_conversation_review.json \
+            --output /tmp/review_audit.json
+          python -c 'import json; from pathlib import Path; r=json.loads(Path("/tmp/review_audit.json").read_text()); m=r["metrics"]; assert (m["matches"],m["primary_1x2_hits"],m["total_hits"],m["asian_hits"]) == (11,7,6,4); assert r["model_validation_status"]=="NOT_VALIDATED"; print(json.dumps(m, ensure_ascii=False))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: conversation-review-audit
+          path: /tmp/review_audit.json

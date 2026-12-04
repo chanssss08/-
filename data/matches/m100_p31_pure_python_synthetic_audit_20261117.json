@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "status": "P31_PURE_PYTHON_SYNTHETIC_500_CASE_AUDIT_NOT_ORIGINAL_DATA",
+  "executed_date": "2026-11-17",
+  "synthetic_fixtures": 500,
+  "synthetic_train_period_fixtures": 200,
+  "synthetic_train_event_classes": {
+    "over_btts": 0,
+    "over_no_btts": 120,
+    "under_btts": 40,
+    "under_no_btts": 40
+  },
+  "synthetic_original_fourclass_brier": 0.62,
+  "synthetic_joint_fourclass_brier": 0.635,
+  "synthetic_original_one_sided_3plus_brier": 0.25,
+  "synthetic_joint_one_sided_3plus_brier": 0.2625,
+  "source_goal_shape_p30_isolated_math_tests_passed": 10,
+  "p31_isolated_pure_python_tests_passed": 16,
+  "total_isolated_pure_python_tests_passed": 26,
+  "python_compileall_isolated_passed": true,
+  "original_45_source_bodies_verified_by_this_run": false,
+  "original_14635_xg_rows_verified_by_this_run": false,
+  "original_3657_replay_run": false,
+  "complete_repo_integration_tests_run": false,
+  "real_world_accuracy_improved_proven": false,
+  "production_ready": false,
+  "selection_recommendation": "NO_CALL",
+  "interpretation": "In this deliberately artificial cohort the joint tilt worsens fourclass Brier. Do not claim improvement or deploy. Historical original-source and untouched future tests remain pending."
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "status": "P21_ACTUAL_REPOSITORY_PAIRED_BASELINE_DIAGNOSTIC_NOT_NEW_RUN",
+  "as_of_date": "2026-11-12",
+  "frozen_input_git_blob_shas": {
+    "xg_paired_backtest.json": "4420340764c26cc73f66f98d5342f62f5c36b2f2",
+    "understat_xg_manifest.json": "e4ee8aeacfa79c967c45e8ee2e490cecc98e6494"
+  },
+  "compared_historical_matches": 7065,
+  "scoring": {
+    "goals_only": {
+      "matches": 7065,
+      "log_loss": 1.017843,
+      "brier_score": 0.608714,
+      "direction_accuracy": 0.507006
+    },
+    "historical_xg": {
+      "matches": 7065,
+      "log_loss": 1.018896,
+      "brier_score": 0.609376,
+      "direction_accuracy": 0.508563
+    },
+    "xg_minus_goals_only": {
+      "log_loss": 0.001053,
+      "brier_score": 0.000662,
+      "direction_accuracy": 0.001557
+    }
+  },
+  "correct_interpretation": "Lower log loss and Brier mean better. 7,065 already-inspected historical matches: goals-only beats historical xG on both proper scores, although xG has slightly higher argmax hit rate. The source protocol was not independently time-authenticated.",
+  "all_four_seasons_xg_higher_logloss_and_brier": true,
+  "all_five_leagues_xg_higher_logloss_and_brier": true,
+  "per_season": {
+    "2022-23": {
+      "n": 1825,
+      "xg_minus_goals_only": {
+        "log_loss": 0.001192,
+        "brier_score": 0.000777
+      }
+    },
+    "2023-24": {
+      "n": 1747,
+      "xg_minus_goals_only": {
+        "log_loss": 0.002309,
+        "brier_score": 0.001531
+      }
+    },
+    "2024-25": {
+      "n": 1750,
+      "xg_minus_goals_only": {
+        "log_loss": 0.000372,
+        "brier_score": 0.000206
+      }
+    },
+    "2025-26": {
+      "n": 1743,
+      "xg_minus_goals_only": {
+        "log_loss": 0.000332,
+        "brier_score": 0.000132
+      }
+    }
+  },
+  "per_league": {
+    "england_premier_league": {
+      "n": 1520,
+      "xg_minus_goals_only": {
+        "log_loss": 0.001104,
+        "brier_score": 0.000737
+      }
+    },
+    "france_ligue_1": {
+      "n": 1287,
+      "xg_minus_goals_only": {
+        "log_loss": 0.000718,
+        "brier_score": 0.000519
+      }
+    },
+    "germany_bundesliga": {
+      "n": 1223,
+      "xg_minus_goals_only": {
+        "log_loss": 0.00195,
+        "brier_score": 0.001289
+      }
+    },
+    "italy_serie_a": {
+      "n": 1517,
+      "xg_minus_goals_only": {
+        "log_loss": 0.000555,
+        "brier_score": 0.000276
+      }
+    },
+    "spain_la_liga": {
+      "n": 1518,
+      "xg_minus_goals_only": {
+        "log_loss": 0.001061,
+        "brier_score": 0.000592
+      }
+    }
+  },
+  "reported_2025_26_95pct_intervals": {
+    "log_loss": [
+      -0.001755,
+      0.000997
+    ],
+    "brier_score": [
+      -0.001157,
+      0.000833
+    ]
+  },
+  "reported_2025_26_intervals_include_zero": true,
+  "reported_2025_26_holdout_n": 1743,
+  "historical_xg_archive_rows_in_old_paired_backtest": 14285,
+  "current_historical_xg_archive_manifest_rows": 14635,
+  "additional_rows_not_in_original_paired_snapshot": 350,
+  "full_current_archive_and_raw_historical_publication_times_not_rechecked": true,
+  "no_retrained_model_coefficients": true,
+  "baseline_not_auto_promoted": true,
+  "production_ready": false,
+  "selection_recommendation": "NO_CALL"
+}

@@ -1,0 +1,120 @@
+name: Import historical Understat xG data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "15 4 * * 2" # weekly 2026-27 xG refresh; each run enforces a five-league coverage floor
+  push:
+    paths:
+      - "scripts/import_understat_xg.py"
+      - "scripts/current_season_xg_gate.py"
+      - "scripts/understat_source_archive.py"
+      - ".github/workflows/import-understat-xg.yml"
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  import-xg:
+    if: github.ref == 'refs/heads/main'
+    concurrency:
+      group: m99-shared-report-writes
+      queue: max
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sync main before importing xG
+        run: git pull --rebase origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate importer syntax and current-year guard
+        run: |
+          python -m py_compile scripts/import_understat_xg.py scripts/current_season_xg_gate.py scripts/understat_source_archive.py
+          python -m unittest discover -s tests -p "test_current_season_xg_gate.py" -v
+          python -m unittest discover -s tests -p "test_understat_source_archive.py" -v
+      - name: Fetch historical xG and measure match join coverage
+        run: python scripts/import_understat_xg.py
+      - name: Verify imported data is real, finite, sourced, and non-empty
+        run: |
+          python - <<'PY'
+          import json, math
+          from pathlib import Path
+          base = Path("data/matches")
+          manifest = json.loads((base / "understat_xg_manifest.json").read_text(encoding="utf-8"))
+          audit = json.loads((base / "understat_xg_join_audit.json").read_text(encoding="utf-8"))
+          current = json.loads((base / "current_season_xg_audit.json").read_text(encoding="utf-8"))
+          rows = [json.loads(x) for x in (base / "understat_xg_2018_2026.jsonl").read_text(encoding="utf-8").splitlines() if x.strip()]
+          assert rows and len(rows) == manifest["records_imported"] > 0, "No real xG records imported"
+          assert current["eligible"] and current["season_start_year"] == 2026, "No complete 2026-27 five-league xG acquisition"
+          assert 2026 in manifest["seasons_present"], "2026-27 current season missing"
+          assert all(current["records_by_league"][league] > 0 for league in manifest["scope"]["leagues"].values()), "Missing current season league"
+          assert current["production_ready"] is False, "Current acquisition is not audited historical availability"
+          assert all(r.get("source") == "Understat" and r.get("source_match_id") and r.get("source_url") for r in rows), "Missing provenance"
+          assert all(math.isfinite(r["home_xg"]) and r["home_xg"] >= 0 and math.isfinite(r["away_xg"]) and r["away_xg"] >= 0 for r in rows), "Invalid xG"
+          assert audit["results_checked"] > 0, "Existing results archive was not checked"
+          print(json.dumps({
+              "xg_records": len(rows),
+              "leagues": manifest["leagues_present"],
+              "seasons": manifest["seasons_present"],
+              "records_by_league": manifest["records_by_league"],
+              "joined_results": audit["exact_fixture_key_matches"],
+              "result_coverage": audit["matched_result_coverage"],
+              "skipped_source_rows": manifest["skipped_count"],
+              "status": manifest["status"],
+              "current_2026_27": current["records_by_league"],
+              "historical_prematch_availability_verified": current["historical_prematch_availability_verified"]
+          }, ensure_ascii=False, indent=2))
+          PY
+      - name: Verify source-body archive and extracted row binding
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from scripts.understat_source_archive import verify_source_archive
+          base = Path("data/matches")
+          manifest = json.loads((base / "understat_xg_manifest.json").read_bytes())
+          rows = [json.loads(line) for line in (base / "understat_xg_2018_2026.jsonl").read_text().splitlines() if line.strip()]
+          scope = manifest.get("scope", {})
+          expected = len(scope.get("seasons_start_year", [])) * len(scope.get("leagues", {}))
+          audit = verify_source_archive(base, manifest["sources"], rows,
+              require_all=manifest["raw_response_bytes_archived"] is True,
+              expected_source_count=expected)
+          assert manifest["raw_response_bytes_archived"] is audit["all_sources_archived"]
+          print(json.dumps(audit, ensure_ascii=False, indent=2))
+          PY
+      - name: Commit xG archive and coverage evidence
+        id: publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/matches/understat_xg_2018_2026.jsonl data/matches/understat_xg_manifest.json data/matches/understat_xg_join_audit.json data/matches/current_season_xg_audit.json data/matches/understat_source_archive data/matches/understat_source_archive_manifest.json
+          if git diff --cached --quiet; then
+            echo "Understat xG archive and coverage report are unchanged."
+          else
+            git commit -m "Import sourced historical Understat xG data"
+            git pull --rebase origin main
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || exit 1
+              if git push; then
+                echo 'published=true' >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
+              sleep $((attempt * 2))
+            done
+            exit 1
+          fi
+      - name: Trigger archive backfill or M100 refresh after new xG source publication
+        if: steps.publish.outputs.published == 'true' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          archived="$(python -c 'import json; print(str(json.load(open("data/matches/understat_xg_manifest.json"))["raw_response_bytes_archived"]).lower())')"
+          if [ "$archived" = "true" ]; then
+            gh workflow run m100-forward-xg-freeze.yml --ref main --repo "$GITHUB_REPOSITORY"
+          else
+            gh workflow run archive-understat-historical-bodies.yml --ref main --repo "$GITHUB_REPOSITORY"
+          fi

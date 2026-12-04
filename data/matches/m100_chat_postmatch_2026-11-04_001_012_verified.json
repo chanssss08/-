@@ -1,0 +1,497 @@
+{
+  "schema": "m100-conversation-postmatch-001-012-v1",
+  "review_at_utc": "2026-11-05T06:26:00Z",
+  "original_chat_prediction_source": "2026-11-04 chat prematch: 001-002 latest accessible forecast, 003-012 last updated at 21:45 UTC+08:00",
+  "fixture_count": 12,
+  "results_verified_against_league_or_federation_pages": true,
+  "original_conversation_not_machine_sha256_frozen": true,
+  "note": "Report is a transparent ex-post review of chat selections only; not an authenticated pre-match frozen production cohort or model backtest.",
+  "summary": {
+    "primary_win_draw_loss_correct": 8,
+    "primary_wrong": 4,
+    "backup_correct_where_primary_wrong": 2,
+    "exact_score_in_pre_match_scenarios": 2,
+    "asian_settlement_categorical": {
+      "HALF_LOSS": 2,
+      "HALF_WIN": 1,
+      "LOSS": 2,
+      "PUSH": 2,
+      "WIN": 5
+    },
+    "goals_line_settlement_categorical": {
+      "LOSS": 1,
+      "WIN": 6,
+      "null": 3,
+      "PUSH": 1,
+      "HALF_LOSS": 1
+    },
+    "observed_goals_bucket": {
+      "total_0_1": 2,
+      "total_2_3": 4,
+      "total_4plus": 6
+    },
+    "selected_exact_goals_bucket_hitted": 2,
+    "selected_exact_goals_bucket_total": 6
+  },
+  "breakdown": [
+    {
+      "id": "001",
+      "competition": "AFC Champions League Elite",
+      "home_team": "浦项制铁",
+      "away_team": "大阪钢巴",
+      "final_90min_score": "3-3",
+      "actual_direction": "D",
+      "total_goals": 6,
+      "original_prediction": {
+        "main_1x2": "A",
+        "backup_1x2": "D",
+        "score_scenarios": [
+          "0-1",
+          "1-2",
+          "1-1"
+        ],
+        "asian_side": "A",
+        "asian_handicap_line": -0.25,
+        "asian_optional_alternate_line": null,
+        "ou_side": "under",
+        "ou_line": 2.75,
+        "ou_optional_alternate_line": null,
+        "exact_total_bucket_0_1_2_3_4plus": "2-3"
+      },
+      "result_audit": {
+        "primary_1x2_correct": false,
+        "backup_1x2_correct": true,
+        "exact_score_scenario_matched": false,
+        "asian_handicap_theoretical_settlement": "HALF_LOSS",
+        "asian_optional_alternate_theoretical_settlement": null,
+        "goals_line_theoretical_settlement": "LOSS",
+        "goals_optional_alternate_theoretical_settlement": null,
+        "total_bucket_matched": false
+      },
+      "official_or_league_result_page": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md4-fc-pohang-steelers-kor-3-3-gamba-osaka-jpn-1",
+      "review_note": "三度领先三度被追平，89分钟扳成3-3，低进球假设明显失败"
+    },
+    {
+      "id": "002",
+      "competition": "AFC Champions League Elite",
+      "home_team": "武里南联",
+      "away_team": "鹿岛鹿角",
+      "final_90min_score": "0-0",
+      "actual_direction": "D",
+      "total_goals": 0,
+      "original_prediction": {
+        "main_1x2": "A",
+        "backup_1x2": "D",
+        "score_scenarios": [
+          "0-1",
+          "1-2"
+        ],
+        "asian_side": "A",
+        "asian_handicap_line": -0.25,
+        "asian_optional_alternate_line": -0.5,
+        "ou_side": "under",
+        "ou_line": 3,
+        "ou_optional_alternate_line": null,
+        "exact_total_bucket_0_1_2_3_4plus": "2-3"
+      },
+      "result_audit": {
+        "primary_1x2_correct": false,
+        "backup_1x2_correct": true,
+        "exact_score_scenario_matched": false,
+        "asian_handicap_theoretical_settlement": "HALF_LOSS",
+        "asian_optional_alternate_theoretical_settlement": "LOSS",
+        "goals_line_theoretical_settlement": "WIN",
+        "goals_optional_alternate_theoretical_settlement": null,
+        "total_bucket_matched": false
+      },
+      "official_or_league_result_page": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md4-buriram-united-tha-0-0-kashima-antlers-jpn",
+      "review_note": "客队未转化机会，备选平局覆盖但主推客胜失败；此前盘口主线分歧不得当成客队全市场升盘"
+    },
+    {
+      "id": "003",
+      "competition": "UEFA Europa League",
+      "home_team": "雷恩",
+      "away_team": "奥林匹亚科斯",
+      "final_90min_score": "0-0",
+      "actual_direction": "D",
+      "total_goals": 0,
+      "original_prediction": {
+        "main_1x2": "D",
+        "backup_1x2": "A",
+        "score_scenarios": [
+          "1-1",
+          "1-2"
+        ],
+        "asian_side": "A",
+        "asian_handicap_line": 0.25,
+        "asian_optional_alternate_line": null,
+        "ou_side": "under",
+        "ou_line": 3,
+        "ou_optional_alternate_line": null,
+        "exact_total_bucket_0_1_2_3_4plus": "2-3"
+      },
+      "result_audit": {
+        "primary_1x2_correct": true,
+        "backup_1x2_correct": false,
+        "exact_score_scenario_matched": false,
+        "asian_handicap_theoretical_settlement": "HALF_WIN",
+        "asian_optional_alternate_theoretical_settlement": null,
+        "goals_line_theoretical_settlement": "WIN",
+        "goals_optional_alternate_theoretical_settlement": null,
+        "total_bucket_matched": false
+      },
+      "official_or_league_result_page": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures/",
+      "review_note": "平局方向正确但低估了双方零封的可能，2–3球区间失败"
+    },
+    {
+      "id": "004",
+      "competition": "UEFA Champions League",
+      "home_team": "费内巴切",
+      "away_team": "利物浦",
+      "final_90min_score": "3-2",
+      "actual_direction": "H",
+      "total_goals": 5,
+      "original_prediction": {
+        "main_1x2": "A",
+        "backup_1x2": null,
+        "score_scenarios": [
+          "1-2",
+          "1-3"
+        ],
+        "asian_side": "A",
+        "asian_handicap_line": -1,
+        "asian_optional_alternate_line": null,
+        "ou_side": "over",
+        "ou_line": 2.75,
+        "ou_optional_alternate_line": null,
+        "exact_total_bucket_0_1_2_3_4plus": null
+      },
+      "result_audit": {
+        "primary_1x2_correct": false,
+        "backup_1x2_correct": false,
+        "exact_score_scenario_matched": false,
+        "asian_handicap_theoretical_settlement": "LOSS",
+        "asian_optional_alternate_theoretical_settlement": null,
+        "goals_line_theoretical_settlement": "WIN",
+        "goals_optional_alternate_theoretical_settlement": null,
+        "total_bucket_matched": null
+      },
+      "official_or_league_result_page": "https://www.uefa.com/uefachampionsleague/news/02ab-21fe508a035b-5eed0199e0b2-1000--champions-league-round-up-como-equal-biggest-ever-win-real/",
+      "review_note": "利物浦两次领先却被逆转，客胜和让球均失败；大球判断正确"
+    },
+    {
+      "id": "005",
+      "competition": "UEFA Champions League",
+      "home_team": "RB莱比锡",
+      "away_team": "曼城",
+      "final_90min_score": "2-3",
+      "actual_direction": "A",
+      "total_goals": 5,
+      "original_prediction": {
+        "main_1x2": "A",
+        "backup_1x2": "D",
+        "score_scenarios": [
+          "1-2",
+          "2-2",
+          "1-3"
+        ],
+        "asian_side": "A",
+        "asian_handicap_line": -1,
+        "asian_optional_alternate_line": null,
+        "ou_side": "over",
+        "ou_line": 3,
+        "ou_optional_alternate_line": null,
+        "exact_total_bucket_0_1_2_3_4plus": null
+      },
+      "result_audit": {
+        "primary_1x2_correct": true,
+        "backup_1x2_correct": false,
+        "exact_score_scenario_matched": false,
+        "asian_handicap_theoretical_settlement": "PUSH",
+        "asian_optional_alternate_theoretical_settlement": null,
+        "goals_line_theoretical_settlement": "WIN",
+        "goals_optional_alternate_theoretical_settlement": null,
+        "total_bucket_matched": null
+      },
+      "official_or_league_result_page": "https://www.uefa.com/uefachampionsleague/news/02ab-21fe508a035b-5eed0199e0b2-1000--champions-league-round-up-como-equal-biggest-ever-win-real/",
+      "review_note": "曼城终场前绝杀，客胜正确但客让1球走盘；低估双方交换进球的幅度"
+    },
+    {
+      "id": "006",
+      "competition": "UEFA Champions League",
+      "home_team": "波尔图",
+      "away_team": "那不勒斯",
+      "final_90min_score": "4-1",
+      "actual_direction": "H",
+      "total_goals": 5,
+      "original_prediction": {
+        "main_1x2": "H",
+        "backup_1x2": "D",
+        "score_scenarios": [
+          "2-1",
+          "1-1",
+          "2-0"
+        ],
+        "asian_side": "H",
+        "asian_handicap_line": -0.25,
+        "asian_optional_alternate_line": null,
+        "ou_side": null,
+        "ou_line": null,
+        "ou_optional_alternate_line": null,
+        "exact_total_bucket_0_1_2_3_4plus": "2-3"
+      },
+      "result_audit": {
+        "primary_1x2_correct": true,
+        "backup_1x2_correct": false,
+        "exact_score_scenario_matched": false,
+        "asian_handicap_theoretical_settlement": "WIN",
+        "asian_optional_alternate_theoretical_settlement": null,
+        "goals_line_theoretical_settlement": null,
+        "goals_optional_alternate_theoretical_settlement": null,
+        "total_bucket_matched": false
+      },
+      "official_or_league_result_page": "https://www.uefa.com/uefachampionsleague/news/02ab-21fe508a035b-5eed0199e0b2-1000--champions-league-round-up-como-equal-biggest-ever-win-real/",
+      "review_note": "赛前最后一版改为主胜正确，但4-1使2–3球区间和比分预测失效"
+    },
+    {
+      "id": "007",
+      "competition": "UEFA Champions League",
+      "home_team": "埃因霍温",
+      "away_team": "布鲁日",
+      "final_90min_score": "1-2",
+      "actual_direction": "A",
+      "total_goals": 3,
+      "original_prediction": {
+        "main_1x2": "H",
+        "backup_1x2": "D",
+        "score_scenarios": [
+          "3-2",
+          "2-2",
+          "2-1"
+        ],
+        "asian_side": "H",
+        "asian_handicap_line": -0.5,
+        "asian_optional_alternate_line": null,
+        "ou_side": "over",
+        "ou_line": 3,
+        "ou_optional_alternate_line": 3.25,
+        "exact_total_bucket_0_1_2_3_4plus": null
+      },
+      "result_audit": {
+        "primary_1x2_correct": false,
+        "backup_1x2_correct": false,
+        "exact_score_scenario_matched": false,
+        "asian_handicap_theoretical_settlement": "LOSS",
+        "asian_optional_alternate_theoretical_settlement": null,
+        "goals_line_theoretical_settlement": "PUSH",
+        "goals_optional_alternate_theoretical_settlement": "HALF_LOSS",
+        "total_bucket_matched": null
+      },
+      "official_or_league_result_page": "https://www.uefa.com/uefachampionsleague/news/02ab-21fe508a035b-5eed0199e0b2-1000--champions-league-round-up-como-equal-biggest-ever-win-real/",
+      "review_note": "布鲁日反击获胜，主胜及让球失败，大3走盘/大3.25输半"
+    },
+    {
+      "id": "008",
+      "competition": "UEFA Champions League",
+      "home_team": "多特蒙德",
+      "away_team": "皇家贝蒂斯",
+      "final_90min_score": "2-1",
+      "actual_direction": "H",
+      "total_goals": 3,
+      "original_prediction": {
+        "main_1x2": "H",
+        "backup_1x2": "D",
+        "score_scenarios": [
+          "2-1",
+          "1-1",
+          "2-2"
+        ],
+        "asian_side": "H",
+        "asian_handicap_line": -0.5,
+        "asian_optional_alternate_line": null,
+        "ou_side": null,
+        "ou_line": null,
+        "ou_optional_alternate_line": null,
+        "exact_total_bucket_0_1_2_3_4plus": "2-3"
+      },
+      "result_audit": {
+        "primary_1x2_correct": true,
+        "backup_1x2_correct": false,
+        "exact_score_scenario_matched": true,
+        "asian_handicap_theoretical_settlement": "WIN",
+        "asian_optional_alternate_theoretical_settlement": null,
+        "goals_line_theoretical_settlement": null,
+        "goals_optional_alternate_theoretical_settlement": null,
+        "total_bucket_matched": true
+      },
+      "official_or_league_result_page": "https://www.uefa.com/uefachampionsleague/news/02ab-21fe508a035b-5eed0199e0b2-1000--champions-league-round-up-como-equal-biggest-ever-win-real/",
+      "review_note": "胜平负、让球、总球区间和主参考比分2-1一致"
+    },
+    {
+      "id": "009",
+      "competition": "UEFA Champions League",
+      "home_team": "维京",
+      "away_team": "萨巴赫",
+      "final_90min_score": "4-1",
+      "actual_direction": "H",
+      "total_goals": 5,
+      "original_prediction": {
+        "main_1x2": "H",
+        "backup_1x2": null,
+        "score_scenarios": [
+          "3-1",
+          "2-1",
+          "2-0"
+        ],
+        "asian_side": "H",
+        "asian_handicap_line": -1,
+        "asian_optional_alternate_line": null,
+        "ou_side": "over",
+        "ou_line": 3,
+        "ou_optional_alternate_line": null,
+        "exact_total_bucket_0_1_2_3_4plus": null
+      },
+      "result_audit": {
+        "primary_1x2_correct": true,
+        "backup_1x2_correct": false,
+        "exact_score_scenario_matched": false,
+        "asian_handicap_theoretical_settlement": "WIN",
+        "asian_optional_alternate_theoretical_settlement": null,
+        "goals_line_theoretical_settlement": "WIN",
+        "goals_optional_alternate_theoretical_settlement": null,
+        "total_bucket_matched": null
+      },
+      "official_or_league_result_page": "https://www.uefa.com/uefachampionsleague/news/02ab-21fe508a035b-5eed0199e0b2-1000--champions-league-round-up-como-equal-biggest-ever-win-real/",
+      "review_note": "胜负、让球及大3均正确；实际5球高于主要比分预测"
+    },
+    {
+      "id": "010",
+      "competition": "UEFA Champions League",
+      "home_team": "朗斯",
+      "away_team": "科莫",
+      "final_90min_score": "1-9",
+      "actual_direction": "A",
+      "total_goals": 10,
+      "original_prediction": {
+        "main_1x2": "A",
+        "backup_1x2": "D",
+        "score_scenarios": [
+          "1-2",
+          "0-2",
+          "1-1"
+        ],
+        "asian_side": "A",
+        "asian_handicap_line": -0.25,
+        "asian_optional_alternate_line": null,
+        "ou_side": "over",
+        "ou_line": 2.5,
+        "ou_optional_alternate_line": null,
+        "exact_total_bucket_0_1_2_3_4plus": null
+      },
+      "result_audit": {
+        "primary_1x2_correct": true,
+        "backup_1x2_correct": false,
+        "exact_score_scenario_matched": false,
+        "asian_handicap_theoretical_settlement": "WIN",
+        "asian_optional_alternate_theoretical_settlement": null,
+        "goals_line_theoretical_settlement": "WIN",
+        "goals_optional_alternate_theoretical_settlement": null,
+        "total_bucket_matched": null
+      },
+      "official_or_league_result_page": "https://www.uefa.com/uefachampionsleague/news/02ab-21fe508a035b-5eed0199e0b2-1000--champions-league-round-up-como-equal-biggest-ever-win-real/",
+      "review_note": "客胜与大球正确，但9-1共10球远远超出预估；模型右尾覆盖有重大缺口"
+    },
+    {
+      "id": "011",
+      "competition": "UEFA Champions League",
+      "home_team": "布拉格斯拉维亚",
+      "away_team": "阿森纳",
+      "final_90min_score": "1-2",
+      "actual_direction": "A",
+      "total_goals": 3,
+      "original_prediction": {
+        "main_1x2": "A",
+        "backup_1x2": null,
+        "score_scenarios": [
+          "0-2",
+          "0-3"
+        ],
+        "asian_side": "A",
+        "asian_handicap_line": -1,
+        "asian_optional_alternate_line": -1.25,
+        "ou_side": null,
+        "ou_line": null,
+        "ou_optional_alternate_line": null,
+        "exact_total_bucket_0_1_2_3_4plus": "2-3"
+      },
+      "result_audit": {
+        "primary_1x2_correct": true,
+        "backup_1x2_correct": false,
+        "exact_score_scenario_matched": false,
+        "asian_handicap_theoretical_settlement": "PUSH",
+        "asian_optional_alternate_theoretical_settlement": "HALF_LOSS",
+        "goals_line_theoretical_settlement": null,
+        "goals_optional_alternate_theoretical_settlement": null,
+        "total_bucket_matched": true
+      },
+      "official_or_league_result_page": "https://www.uefa.com/uefachampionsleague/news/02ab-21fe508a035b-5eed0199e0b2-1000--champions-league-round-up-como-equal-biggest-ever-win-real/",
+      "review_note": "阿森纳客胜、总球区间正确；让1走盘，让1.25输半，未能零封"
+    },
+    {
+      "id": "012",
+      "competition": "EFL Championship",
+      "home_team": "布里斯托城",
+      "away_team": "狼队",
+      "final_90min_score": "1-2",
+      "actual_direction": "A",
+      "total_goals": 3,
+      "original_prediction": {
+        "main_1x2": "A",
+        "backup_1x2": "D",
+        "score_scenarios": [
+          "0-1",
+          "1-1",
+          "1-2"
+        ],
+        "asian_side": "A",
+        "asian_handicap_line": -0.25,
+        "asian_optional_alternate_line": null,
+        "ou_side": "under",
+        "ou_line": 2.75,
+        "ou_optional_alternate_line": null,
+        "exact_total_bucket_0_1_2_3_4plus": null
+      },
+      "result_audit": {
+        "primary_1x2_correct": true,
+        "backup_1x2_correct": false,
+        "exact_score_scenario_matched": true,
+        "asian_handicap_theoretical_settlement": "WIN",
+        "asian_optional_alternate_theoretical_settlement": null,
+        "goals_line_theoretical_settlement": "HALF_LOSS",
+        "goals_optional_alternate_theoretical_settlement": null,
+        "total_bucket_matched": null
+      },
+      "official_or_league_result_page": "https://www.efl.com/news/2026/november/04/sky-bet-championship--wolves-close-in-on-top-spot/",
+      "review_note": "客胜、让球和1-2比分正确，小2.75输半；狼队第82、89分钟逆转"
+    }
+  ],
+  "guardrails": {
+    "past_chat_1x2_accuracy_is_only_batch_descriptive": true,
+    "bookmaker_odds_identity_and_prices_not_verifiable_from_chat": true,
+    "handicap_settlement_from_indicated_hypothetical_lines_only": true,
+    "actual_bet_roi_or_profits": false,
+    "postmatch_data_used_to_change_model_weights": false,
+    "screen_odds_used": false,
+    "starting_lineups_used": false,
+    "unseen_injuries_assumed_absent": false,
+    "production_ready": false
+  },
+  "future_correction_notes": [
+    "Do not blend main-choice success with backup/dual-choice success.",
+    "Audit low-total misclassification: 001 six goals, 002 and 003 scoreless; separate probability calibration from 2-3 goals band accuracy.",
+    "Improve model evidence for asymmetric away victory and heavy right-tail scoreline distributions: 010 Como nine away goals, not a routine 1-2 outcome.",
+    "Check systematic optimism about strong favourites: 004 Liverpool lost after twice leading and 007 PSV lost to an acknowledged counterattacking Brugge.",
+    "Maintain quarter-line fair-settlement logic: 003 plus-quarter half-win; 005 and 011 minus-one push; 012 under 2.75 half-loss.",
+    "Do not train only on this selected chat batch; evaluate directional, goal-bucket and handicaps on the complete predeclared real-source retrospective archive, then independent forward data."
+  ]
+}

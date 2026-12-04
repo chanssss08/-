@@ -1,0 +1,536 @@
+{
+  "title": "M100 2026-11-05 001-013 full conversation batch postmatch review",
+  "status": "CONVERSATION_EX_POST_RESULTS_VERIFIED_NOT_AUTHENTICATED_FORWARD_COHORT",
+  "as_of_utc": "2026-11-06T04:47:00Z",
+  "prior_conversation_snapshot": "001: 2026-11-05 17:28 Asia/Shanghai; 002-013: latest 2026-11-05 21:46 Asia/Shanghai",
+  "source_binding_scope": "Exact fixture scores from AFC/J.League, UEFA Europa League and UEFA Conference League matchday recaps, and CBF",
+  "no_screenshot_odds_used": true,
+  "immutable_prior_predictions_byte_authenticated": false,
+  "bookmaker_market_price_or_live_line_authenticated": false,
+  "theoretical_lines_are_conversation_advised_not_proven_bets": true,
+  "true_full_archive_model_accuracy_claimed": false,
+  "actual_wagers_or_profit_claimed": false,
+  "production_ready": false,
+  "total_cases": 13,
+  "summary": {
+    "primary_1x2_correct": 5,
+    "primary_1x2_wrong": 8,
+    "backup_correct_on_primary_miss": 3,
+    "reference_score_scenario_exact_hits": 5,
+    "asian_line_settlements": {
+      "half_loss": 1,
+      "loss": 5,
+      "win": 7
+    },
+    "ou_explicit_settlements": {
+      "loss": 6,
+      "push": 1,
+      "win": 4
+    },
+    "explicit_ou_count": 11,
+    "broad_goal_bucket_2_to_3": 2,
+    "broad_goal_bucket_hits": 0,
+    "actual_0_1_goals": 2,
+    "actual_2_3_goals": 7,
+    "actual_4plus_goals": 4
+  },
+  "fixture_reviews": [
+    {
+      "id": "001",
+      "home": "町田泽维亚",
+      "away": "上海申花",
+      "final_score": "2-1",
+      "final_result": "H",
+      "total_goals": 3,
+      "previous_forecast": {
+        "main_1x2": "H",
+        "backup_1x2": null,
+        "asian": {
+          "team": "H",
+          "line": -1.25
+        },
+        "total": {
+          "side": "under",
+          "line": 3
+        },
+        "goal_bucket": null,
+        "score_scenarios": [
+          "2-0",
+          "1-0",
+          "3-0"
+        ]
+      },
+      "postmatch_check": {
+        "main_1x2_correct": true,
+        "backup_1x2_correct": null,
+        "asian_quarter_line_theoretical_settlement": "half_loss",
+        "ou_line_theoretical_settlement": "push",
+        "goal_bucket_correct": null,
+        "score_scenario_exact_hit": false
+      },
+      "original_result_sources": [
+        "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-g-fc-machida-zelvia-jpn-2-1-shanghai-shenhua-fc-chn",
+        "https://www.jleague.jp/match/acl2/2026/110503/"
+      ],
+      "diagnostics": "主胜命中，但深让-1.25输半，小3走盘。预测零封失效，申花实际扳平后町田78分钟再领先。"
+    },
+    {
+      "id": "002",
+      "home": "水晶宫",
+      "away": "霍芬海姆",
+      "final_score": "1-1",
+      "final_result": "D",
+      "total_goals": 2,
+      "previous_forecast": {
+        "main_1x2": "D",
+        "backup_1x2": "A",
+        "asian": {
+          "team": "A",
+          "line": 0.5
+        },
+        "total": {
+          "side": "over",
+          "line": 2.5
+        },
+        "goal_bucket": null,
+        "score_scenarios": [
+          "1-1",
+          "1-2",
+          "2-2"
+        ]
+      },
+      "postmatch_check": {
+        "main_1x2_correct": true,
+        "backup_1x2_correct": false,
+        "asian_quarter_line_theoretical_settlement": "win",
+        "ou_line_theoretical_settlement": "loss",
+        "goal_bucket_correct": null,
+        "score_scenario_exact_hit": true
+      },
+      "original_result_sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/02ab-22004d716327-dd7c42bc0d91-1000--europa-league-matchday-4-highlights-and-round-up-ferencva/"
+      ],
+      "diagnostics": "平局和1-1命中，受让+0.5赢，大2.5输。十人水晶宫补时追平，市场受让方向有效不代表总进球有效。"
+    },
+    {
+      "id": "003",
+      "home": "布拉格斯巴达",
+      "away": "伯恩茅斯",
+      "final_score": "1-3",
+      "final_result": "A",
+      "total_goals": 4,
+      "previous_forecast": {
+        "main_1x2": "A",
+        "backup_1x2": null,
+        "asian": {
+          "team": "A",
+          "line": -1
+        },
+        "total": {
+          "side": "over",
+          "line": 2.5
+        },
+        "goal_bucket": null,
+        "score_scenarios": [
+          "0-2",
+          "1-2",
+          "0-1"
+        ]
+      },
+      "postmatch_check": {
+        "main_1x2_correct": true,
+        "backup_1x2_correct": null,
+        "asian_quarter_line_theoretical_settlement": "win",
+        "ou_line_theoretical_settlement": "win",
+        "goal_bucket_correct": null,
+        "score_scenario_exact_hit": false
+      },
+      "original_result_sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/02ab-22004d716327-dd7c42bc0d91-1000--europa-league-matchday-4-highlights-and-round-up-ferencva/"
+      ],
+      "diagnostics": "客胜、客让1及大2.5正确，但斯巴达先领先且半场前十人应战，不能把两球赢盘全部归因为赛前实力差。"
+    },
+    {
+      "id": "004",
+      "home": "奈梅亨",
+      "away": "奥莫尼亚",
+      "final_score": "3-1",
+      "final_result": "H",
+      "total_goals": 4,
+      "previous_forecast": {
+        "main_1x2": "D",
+        "backup_1x2": null,
+        "asian": {
+          "team": "A",
+          "line": 0.5
+        },
+        "total": {
+          "side": "under",
+          "line": 3.5
+        },
+        "goal_bucket": null,
+        "score_scenarios": [
+          "1-1",
+          "2-1",
+          "1-2"
+        ]
+      },
+      "postmatch_check": {
+        "main_1x2_correct": false,
+        "backup_1x2_correct": null,
+        "asian_quarter_line_theoretical_settlement": "loss",
+        "ou_line_theoretical_settlement": "loss",
+        "goal_bucket_correct": null,
+        "score_scenario_exact_hit": false
+      },
+      "original_result_sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/02ab-22004d716327-dd7c42bc0d91-1000--europa-league-matchday-4-highlights-and-round-up-ferencva/"
+      ],
+      "diagnostics": "主胜发生，赛前平局、客队受让、偏小3.5同时错误。过度放大主队伤停及退盘信号，低估主队攻击兑现。"
+    },
+    {
+      "id": "005",
+      "home": "皇家社会",
+      "away": "里昂",
+      "final_score": "1-1",
+      "final_result": "D",
+      "total_goals": 2,
+      "previous_forecast": {
+        "main_1x2": "H",
+        "backup_1x2": "D",
+        "asian": {
+          "team": "H",
+          "line": -0.5
+        },
+        "total": {
+          "side": "over",
+          "line": 2.5
+        },
+        "goal_bucket": null,
+        "score_scenarios": [
+          "2-1",
+          "1-1",
+          "2-0"
+        ]
+      },
+      "postmatch_check": {
+        "main_1x2_correct": false,
+        "backup_1x2_correct": true,
+        "asian_quarter_line_theoretical_settlement": "loss",
+        "ou_line_theoretical_settlement": "loss",
+        "goal_bucket_correct": null,
+        "score_scenario_exact_hit": true
+      },
+      "original_result_sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/02ab-22004d716327-dd7c42bc0d91-1000--europa-league-matchday-4-highlights-and-round-up-ferencva/"
+      ],
+      "diagnostics": "主胜错误，备选平局及1-1正确；主让-0.5与大2.5均错误。主场和欧赔支持权重偏高。"
+    },
+    {
+      "id": "006",
+      "home": "AC米兰",
+      "away": "费伦茨瓦罗斯",
+      "final_score": "0-2",
+      "final_result": "A",
+      "total_goals": 2,
+      "previous_forecast": {
+        "main_1x2": "H",
+        "backup_1x2": "D",
+        "asian": {
+          "team": "A",
+          "line": 1.5
+        },
+        "total": {
+          "side": "over",
+          "line": 2.5
+        },
+        "goal_bucket": null,
+        "score_scenarios": [
+          "2-1",
+          "1-1",
+          "2-2"
+        ]
+      },
+      "postmatch_check": {
+        "main_1x2_correct": false,
+        "backup_1x2_correct": false,
+        "asian_quarter_line_theoretical_settlement": "win",
+        "ou_line_theoretical_settlement": "loss",
+        "goal_bucket_correct": null,
+        "score_scenario_exact_hit": false
+      },
+      "original_result_sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/02ab-22004d716327-dd7c42bc0d91-1000--europa-league-matchday-4-highlights-and-round-up-ferencva/"
+      ],
+      "diagnostics": "米兰主胜及防平都错，但费伦茨瓦罗斯受让+1.5赢；大2.5错误。已识别米兰伤停和客队好状态却仍没给客胜足够权重。"
+    },
+    {
+      "id": "007",
+      "home": "特拉布宗体育",
+      "away": "弗赖堡",
+      "final_score": "0-1",
+      "final_result": "A",
+      "total_goals": 1,
+      "previous_forecast": {
+        "main_1x2": "H",
+        "backup_1x2": "D",
+        "asian": {
+          "team": "H",
+          "line": 0
+        },
+        "total": null,
+        "goal_bucket": "2-3",
+        "score_scenarios": [
+          "2-1",
+          "1-1",
+          "1-0"
+        ]
+      },
+      "postmatch_check": {
+        "main_1x2_correct": false,
+        "backup_1x2_correct": false,
+        "asian_quarter_line_theoretical_settlement": "loss",
+        "ou_line_theoretical_settlement": null,
+        "goal_bucket_correct": false,
+        "score_scenario_exact_hit": false
+      },
+      "original_result_sources": [
+        "https://www.uefa.com/uefaconferenceleague/news/02ab-220049e7e20f-44ef5f39bc84-1000--uefa-conference-league-matchday-3-highlights-and-round-up/"
+      ],
+      "diagnostics": "主胜及防平都错、平手盘输，实际仅1球使2-3球判断失败。客队14分钟定位球得分，主队未能追平。"
+    },
+    {
+      "id": "008",
+      "home": "桑德兰",
+      "away": "萨格勒布迪纳摩",
+      "final_score": "0-2",
+      "final_result": "A",
+      "total_goals": 2,
+      "previous_forecast": {
+        "main_1x2": "H",
+        "backup_1x2": "D",
+        "asian": {
+          "team": "A",
+          "line": 1.25
+        },
+        "total": {
+          "side": "over",
+          "line": 2.5
+        },
+        "goal_bucket": null,
+        "score_scenarios": [
+          "1-1",
+          "2-1",
+          "1-2"
+        ]
+      },
+      "postmatch_check": {
+        "main_1x2_correct": false,
+        "backup_1x2_correct": false,
+        "asian_quarter_line_theoretical_settlement": "win",
+        "ou_line_theoretical_settlement": "loss",
+        "goal_bucket_correct": null,
+        "score_scenario_exact_hit": false
+      },
+      "original_result_sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/02ab-22004d716327-dd7c42bc0d91-1000--europa-league-matchday-4-highlights-and-round-up-ferencva/"
+      ],
+      "diagnostics": "桑德兰主胜及防平皆错；赛前迪纳摩受让+1.25赢，但大2.5输。低估客队赢球而不只是守盘的机会。"
+    },
+    {
+      "id": "009",
+      "home": "塞尔塔",
+      "away": "圣吉罗斯",
+      "final_score": "1-2",
+      "final_result": "A",
+      "total_goals": 3,
+      "previous_forecast": {
+        "main_1x2": "D",
+        "backup_1x2": "A",
+        "asian": {
+          "team": "A",
+          "line": 0.25
+        },
+        "total": {
+          "side": "over",
+          "line": 2.5
+        },
+        "goal_bucket": null,
+        "score_scenarios": [
+          "1-1",
+          "1-2",
+          "0-1"
+        ]
+      },
+      "postmatch_check": {
+        "main_1x2_correct": false,
+        "backup_1x2_correct": true,
+        "asian_quarter_line_theoretical_settlement": "win",
+        "ou_line_theoretical_settlement": "win",
+        "goal_bucket_correct": null,
+        "score_scenario_exact_hit": true
+      },
+      "original_result_sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/02ab-22004d716327-dd7c42bc0d91-1000--europa-league-matchday-4-highlights-and-round-up-ferencva/"
+      ],
+      "diagnostics": "平局主方向错，备选客胜及1-2比分正确；客队+0.25赢，大2.5赢。优势客队仍过度放在平局方向。"
+    },
+    {
+      "id": "010",
+      "home": "本菲卡",
+      "away": "波兹南莱赫",
+      "final_score": "3-1",
+      "final_result": "H",
+      "total_goals": 4,
+      "previous_forecast": {
+        "main_1x2": "H",
+        "backup_1x2": null,
+        "asian": {
+          "team": "H",
+          "line": -1.5
+        },
+        "total": {
+          "side": "over",
+          "line": 3
+        },
+        "goal_bucket": null,
+        "score_scenarios": [
+          "3-0",
+          "3-1",
+          "4-1"
+        ]
+      },
+      "postmatch_check": {
+        "main_1x2_correct": true,
+        "backup_1x2_correct": null,
+        "asian_quarter_line_theoretical_settlement": "win",
+        "ou_line_theoretical_settlement": "win",
+        "goal_bucket_correct": null,
+        "score_scenario_exact_hit": true
+      },
+      "original_result_sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/02ab-22004d716327-dd7c42bc0d91-1000--europa-league-matchday-4-highlights-and-round-up-ferencva/"
+      ],
+      "diagnostics": "主胜、主让-1.5、大3及3-1比分全部命中；但此前对深盘有谨慎，不可事后改称支持-2.5。"
+    },
+    {
+      "id": "011",
+      "home": "阿尔克马尔",
+      "away": "尤文图斯",
+      "final_score": "1-2",
+      "final_result": "A",
+      "total_goals": 3,
+      "previous_forecast": {
+        "main_1x2": "D",
+        "backup_1x2": "A",
+        "asian": {
+          "team": "H",
+          "line": 0.5
+        },
+        "total": {
+          "side": "over",
+          "line": 2.5
+        },
+        "goal_bucket": null,
+        "score_scenarios": [
+          "1-1",
+          "1-2",
+          "2-1"
+        ]
+      },
+      "postmatch_check": {
+        "main_1x2_correct": false,
+        "backup_1x2_correct": true,
+        "asian_quarter_line_theoretical_settlement": "loss",
+        "ou_line_theoretical_settlement": "win",
+        "goal_bucket_correct": null,
+        "score_scenario_exact_hit": true
+      },
+      "original_result_sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/02ab-22004d716327-dd7c42bc0d91-1000--europa-league-matchday-4-highlights-and-round-up-ferencva/"
+      ],
+      "diagnostics": "平局主方向错，备选尤文客胜和1-2命中；AZ+0.5输，大2.5赢。AZ主场历史不败过度影响赛果主方向。"
+    },
+    {
+      "id": "012",
+      "home": "勒沃库森",
+      "away": "马赛",
+      "final_score": "0-1",
+      "final_result": "A",
+      "total_goals": 1,
+      "previous_forecast": {
+        "main_1x2": "H",
+        "backup_1x2": null,
+        "asian": {
+          "team": "H",
+          "line": -1
+        },
+        "total": {
+          "side": "over",
+          "line": 2.5
+        },
+        "goal_bucket": null,
+        "score_scenarios": [
+          "2-1",
+          "3-1",
+          "2-0"
+        ]
+      },
+      "postmatch_check": {
+        "main_1x2_correct": false,
+        "backup_1x2_correct": null,
+        "asian_quarter_line_theoretical_settlement": "loss",
+        "ou_line_theoretical_settlement": "loss",
+        "goal_bucket_correct": null,
+        "score_scenario_exact_hit": false
+      },
+      "original_result_sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/02ab-22004d716327-dd7c42bc0d91-1000--europa-league-matchday-4-highlights-and-round-up-ferencva/"
+      ],
+      "diagnostics": "主胜、主让-1、大2.5及全部比分失败；欧战前三场零封和战绩对主胜的加权过大。"
+    },
+    {
+      "id": "013",
+      "home": "帕尔梅拉斯",
+      "away": "瑞模贝雷",
+      "final_score": "6-1",
+      "final_result": "H",
+      "total_goals": 7,
+      "previous_forecast": {
+        "main_1x2": "H",
+        "backup_1x2": null,
+        "asian": {
+          "team": "H",
+          "line": -1.5
+        },
+        "total": null,
+        "goal_bucket": "2-3",
+        "score_scenarios": [
+          "2-0",
+          "3-0",
+          "3-1"
+        ]
+      },
+      "postmatch_check": {
+        "main_1x2_correct": true,
+        "backup_1x2_correct": null,
+        "asian_quarter_line_theoretical_settlement": "win",
+        "ou_line_theoretical_settlement": null,
+        "goal_bucket_correct": false,
+        "score_scenario_exact_hit": false
+      },
+      "original_result_sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/palmeiras-x-remo/832224?view=escalacao"
+      ],
+      "diagnostics": "巴西足协证实正确对阵为帕尔梅拉斯对瑞模贝雷，主胜和-1.5赢；实际7球，2-3球区间与所有比分错，严重低估尾部。"
+    }
+  ],
+  "research_only_next_actions": [
+    "Audit largest primary direction misses: 004 NEC 3-1 Omonia, 006 AC Milan 0-2 Ferencvaros, 008 Sunderland 0-2 Dinamo, 012 Leverkusen 0-1 Marseille.",
+    "Do not count the backed-up draw or away-win as original main-choice accuracy.",
+    "Assess conditional bookmaker favorite / domestic league xG opponent-strength weighting on an unchanged historical full league cohort, not this small batch.",
+    "Separately evaluate Asian line and 1X2 disagreement: 006 and 008 covered with underdogs while favored team actually lost.",
+    "Evaluate 013 seven-goal total vs 2-3-goal bucket with preserved extreme goal tails; do not infer a global need to raise all overs.",
+    "Keep first-party result scores and previous unverified xG/line histories separate; no automatic weights or model promotion."
+  ]
+}

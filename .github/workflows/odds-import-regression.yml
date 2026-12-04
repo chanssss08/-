@@ -1,0 +1,25 @@
+name: Historical odds importer regression
+
+on:
+  pull_request:
+    paths:
+      - "scripts/import_historical_odds.py"
+      - "tests/test_historical_odds.py"
+      - ".github/workflows/odds-import-regression.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  importer-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile importer
+        run: python -m py_compile scripts/import_historical_odds.py
+      - name: Run importer regression tests
+        run: python -m unittest discover -s tests -p 'test_historical_odds.py' -v

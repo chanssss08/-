@@ -1,0 +1,68 @@
+name: M99 strict core engine regression
+on:
+  push:
+    paths:
+      - "prematch_contract.py"
+      - "analyze_prematch.py"
+      - "market_validation/**"
+      - "tests/test_prematch*.py"
+      - "tests/test_optional_prematch_lineups.py"
+      - "tests/prematch_fixtures.py"
+      - "tests/test_market_audit.py"
+      - "tests/test_line_market_audit.py"
+      - "model.py"
+      - "requirements.txt"
+      - "engine.py"
+      - "audit.py"
+      - "backtest.py"
+      - "training.py"
+      - "tests/test_root_module_quality.py"
+      - "tests/test_m9973_core.py"
+      - "scripts/audit_odds_movement.py"
+      - "tests/test_odds_movement.py"
+      - ".github/workflows/m99-core-tests.yml"
+  pull_request:
+    paths:
+      - "prematch_contract.py"
+      - "analyze_prematch.py"
+      - "market_validation/**"
+      - "tests/test_prematch*.py"
+      - "tests/test_optional_prematch_lineups.py"
+      - "tests/prematch_fixtures.py"
+      - "tests/test_market_audit.py"
+      - "tests/test_line_market_audit.py"
+      - "scripts/audit_odds_movement.py"
+      - "tests/test_odds_movement.py"
+      - ".github/workflows/m99-core-tests.yml"
+      - "model.py"
+      - "engine.py"
+      - "audit.py"
+      - "backtest.py"
+      - "training.py"
+      - "tests/test_root_module_quality.py"
+      - "tests/test_m9973_core.py"
+  workflow_dispatch:
+jobs:
+  core-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate runtime requirements
+        run: python -m pip install -r requirements.txt
+      - name: Compile core modules
+        run: python -m py_compile model.py engine.py prematch_contract.py analyze_prematch.py market_validation/*.py audit.py backtest.py training.py scripts/audit_odds_movement.py
+      - name: Run core regression tests
+        run: |
+          python -m unittest discover -s tests -p 'test_m9973_core.py' -v
+          python -m unittest discover -s tests -p 'test_root_module_quality.py' -v
+          python -m unittest discover -s tests -p 'test_odds_movement.py' -v
+          python -m unittest discover -s tests -p 'test_prematch*.py' -v
+          python -m unittest discover -s tests -p 'test_optional_prematch_lineups.py' -v
+          python -m unittest discover -s tests -p 'test_market_audit.py' -v
+          python -m unittest discover -s tests -p 'test_line_market_audit.py' -v
+      - name: Audit archived odds snapshot timestamps
+        run: python scripts/audit_odds_movement.py
+
