@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "status": "CAPTURED_MARKET_OBSERVATIONS_UNAUTHENTICATED",
-  "current_forward_index_sha256": "c6cc341b1c7a04db48ef9bdb04071e8a757b73fc61a2f1886942a636f4ecbeb4",
+  "current_forward_index_sha256": "4f8af1d1764a86a0c202653a1029627e85dd8d3442d7652b6a5f16987ec698de",
   "source_byte_audit_status": "LOCAL_RAW_BYTES_VERIFIED_SOURCE_UNAUTHENTICATED",
-  "observations_added_this_capture": 210,
-  "observations_total": 873,
+  "observations_added_this_capture": 126,
+  "observations_total": 999,
   "fixtures_with_observations": 164,
   "observations_by_market": {
-    "moneyline": 291,
-    "pointSpread": 291,
-    "total": 291
+    "moneyline": 333,
+    "pointSpread": 333,
+    "total": 333
   },
   "observations": [
     {
@@ -29402,6 +29402,4248 @@
       "independent_bookmaker_source_verified": false,
       "production_eligible": false,
       "observation_sha256": "bd9c1659cf9be603144b4c87e849ac93409916bd1f78d982f1ec978674d632d8"
+    },
+    {
+      "fixture_id": "espn:eng.1:401878747",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "home_team_id": "393",
+      "away_team_id": "331",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-3e3aa3245da843eba57bbf8526b94b83",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.833985+00:00",
+      "raw_body_sha256": "ec4fe7c93e82ffc0cb6de22bb59577300bd5bc2e629455e44ee44009dd94ccec",
+      "receipt_sha256": "4c8f219f7e549bd3661ccc403e805c5026c90e2826de1f39de3c9fe4ecb87a6d",
+      "extracted_decimal_prices": {
+        "home": 3.15,
+        "draw": 3.3,
+        "away": 2.35
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/5/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/5/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/5/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "e4ddef6ad685ec2e980490eb08e43288b5a8d7d8a5e68f99566e9d62f6dcdbda"
+    },
+    {
+      "fixture_id": "espn:eng.1:401878747",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "home_team_id": "393",
+      "away_team_id": "331",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-3e3aa3245da843eba57bbf8526b94b83",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.833985+00:00",
+      "raw_body_sha256": "ec4fe7c93e82ffc0cb6de22bb59577300bd5bc2e629455e44ee44009dd94ccec",
+      "receipt_sha256": "4c8f219f7e549bd3661ccc403e805c5026c90e2826de1f39de3c9fe4ecb87a6d",
+      "extracted_decimal_prices": {
+        "home": 1.5882352941176472,
+        "away": 2.25
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/5/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/5/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "7caf984f065f05765c5e23595833a3ce2d496d7b09654f7a601932d15c2990a0"
+    },
+    {
+      "fixture_id": "espn:eng.1:401878747",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "home_team_id": "393",
+      "away_team_id": "331",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-3e3aa3245da843eba57bbf8526b94b83",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.833985+00:00",
+      "raw_body_sha256": "ec4fe7c93e82ffc0cb6de22bb59577300bd5bc2e629455e44ee44009dd94ccec",
+      "receipt_sha256": "4c8f219f7e549bd3661ccc403e805c5026c90e2826de1f39de3c9fe4ecb87a6d",
+      "extracted_decimal_prices": {
+        "over": 2.0,
+        "under": 1.8
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/5/competitions/0/odds/0/total/over/close",
+        "under": "/events/5/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "55de19d9716c61a71c4f3a9e278a1e076320184156223e23f4ebe1c19effa0a2"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879214",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-05T20:00:00Z",
+      "home_team_id": "337",
+      "away_team_id": "382",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-3e3aa3245da843eba57bbf8526b94b83",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.833985+00:00",
+      "raw_body_sha256": "ec4fe7c93e82ffc0cb6de22bb59577300bd5bc2e629455e44ee44009dd94ccec",
+      "receipt_sha256": "4c8f219f7e549bd3661ccc403e805c5026c90e2826de1f39de3c9fe4ecb87a6d",
+      "extracted_decimal_prices": {
+        "home": 3.25,
+        "draw": 3.8,
+        "away": 2.1
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/6/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/6/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/6/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "56f107638ea368c0585941e976e7326595f93b1ad45d812a9ae54ebfbfcbc080"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879214",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-05T20:00:00Z",
+      "home_team_id": "337",
+      "away_team_id": "382",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-3e3aa3245da843eba57bbf8526b94b83",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.833985+00:00",
+      "raw_body_sha256": "ec4fe7c93e82ffc0cb6de22bb59577300bd5bc2e629455e44ee44009dd94ccec",
+      "receipt_sha256": "4c8f219f7e549bd3661ccc403e805c5026c90e2826de1f39de3c9fe4ecb87a6d",
+      "extracted_decimal_prices": {
+        "home": 1.7142857142857144,
+        "away": 2.0
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/6/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/6/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "84aa9e8c83d18563df3cae6b63005f978e655451b0b75bf9bc9965938db0ccc7"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879214",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-05T20:00:00Z",
+      "home_team_id": "337",
+      "away_team_id": "382",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-3e3aa3245da843eba57bbf8526b94b83",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.833985+00:00",
+      "raw_body_sha256": "ec4fe7c93e82ffc0cb6de22bb59577300bd5bc2e629455e44ee44009dd94ccec",
+      "receipt_sha256": "4c8f219f7e549bd3661ccc403e805c5026c90e2826de1f39de3c9fe4ecb87a6d",
+      "extracted_decimal_prices": {
+        "over": 2.3,
+        "under": 1.606060606060606
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/6/competitions/0/odds/0/total/over/close",
+        "under": "/events/6/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "0087096e7466807a0561087d4c94958dfce77c01739ec15673ea562a3e880869"
+    },
+    {
+      "fixture_id": "espn:eng.1:401878748",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "home_team_id": "361",
+      "away_team_id": "366",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-e327896fe00d458486ac4cc39afeac77",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.973963+00:00",
+      "raw_body_sha256": "15ddaea04a4d686f7952378efa5ed1d9f576033130b38e4085a238e9d6994795",
+      "receipt_sha256": "d1c6468d9c2dcba97df60f1af2e2cb0cccab346c83a866c1a42937998c7dc03e",
+      "extracted_decimal_prices": {
+        "home": 1.8,
+        "draw": 3.75,
+        "away": 4.5
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "78121724915e3bfdaf3b997664ba5253a7686362969cb25622619f46df3f0370"
+    },
+    {
+      "fixture_id": "espn:eng.1:401878748",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "home_team_id": "361",
+      "away_team_id": "366",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-e327896fe00d458486ac4cc39afeac77",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.973963+00:00",
+      "raw_body_sha256": "15ddaea04a4d686f7952378efa5ed1d9f576033130b38e4085a238e9d6994795",
+      "receipt_sha256": "d1c6468d9c2dcba97df60f1af2e2cb0cccab346c83a866c1a42937998c7dc03e",
+      "extracted_decimal_prices": {
+        "home": 1.7407407407407407,
+        "away": 1.9523809523809523
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "1aa1dc73e2c38c937106e4bbc0b1717980f07c8488e675ec0b9df35135e5ed12"
+    },
+    {
+      "fixture_id": "espn:eng.1:401878748",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "home_team_id": "361",
+      "away_team_id": "366",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-e327896fe00d458486ac4cc39afeac77",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.973963+00:00",
+      "raw_body_sha256": "15ddaea04a4d686f7952378efa5ed1d9f576033130b38e4085a238e9d6994795",
+      "receipt_sha256": "d1c6468d9c2dcba97df60f1af2e2cb0cccab346c83a866c1a42937998c7dc03e",
+      "extracted_decimal_prices": {
+        "over": 1.9090909090909092,
+        "under": 1.9090909090909092
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "d8aa8df21ee5fa0a43dc99f6cbf5e612cc01faed949d03a54a8cabe9649a74de"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879209",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-06T16:30:00Z",
+      "home_team_id": "367",
+      "away_team_id": "359",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-e327896fe00d458486ac4cc39afeac77",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.973963+00:00",
+      "raw_body_sha256": "15ddaea04a4d686f7952378efa5ed1d9f576033130b38e4085a238e9d6994795",
+      "receipt_sha256": "d1c6468d9c2dcba97df60f1af2e2cb0cccab346c83a866c1a42937998c7dc03e",
+      "extracted_decimal_prices": {
+        "home": 3.95,
+        "draw": 3.55,
+        "away": 1.9523809523809523
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "72323bd04619e8e2650cd1a4ffd1b2bf3f51be2f97b5c33d8c8818871ef935fd"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879209",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-06T16:30:00Z",
+      "home_team_id": "367",
+      "away_team_id": "359",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-e327896fe00d458486ac4cc39afeac77",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.973963+00:00",
+      "raw_body_sha256": "15ddaea04a4d686f7952378efa5ed1d9f576033130b38e4085a238e9d6994795",
+      "receipt_sha256": "d1c6468d9c2dcba97df60f1af2e2cb0cccab346c83a866c1a42937998c7dc03e",
+      "extracted_decimal_prices": {
+        "home": 1.8,
+        "away": 1.9090909090909092
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "7baeaeafc1329e7984352301b055ba3f5a648b320d8e0a8fc90308620c427f86"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879209",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-06T16:30:00Z",
+      "home_team_id": "367",
+      "away_team_id": "359",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-e327896fe00d458486ac4cc39afeac77",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.973963+00:00",
+      "raw_body_sha256": "15ddaea04a4d686f7952378efa5ed1d9f576033130b38e4085a238e9d6994795",
+      "receipt_sha256": "d1c6468d9c2dcba97df60f1af2e2cb0cccab346c83a866c1a42937998c7dc03e",
+      "extracted_decimal_prices": {
+        "over": 1.9090909090909092,
+        "under": 1.9090909090909092
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "2f7509d0cce71379830d462c32b9fdaf086f3d188c1a7570acbab25c030b3ab8"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879212",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "home_team_id": "368",
+      "away_team_id": "370",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-e327896fe00d458486ac4cc39afeac77",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.973963+00:00",
+      "raw_body_sha256": "15ddaea04a4d686f7952378efa5ed1d9f576033130b38e4085a238e9d6994795",
+      "receipt_sha256": "d1c6468d9c2dcba97df60f1af2e2cb0cccab346c83a866c1a42937998c7dc03e",
+      "extracted_decimal_prices": {
+        "home": 2.35,
+        "draw": 3.4,
+        "away": 3.05
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "a6e8db53e6059a2e9ea1d6c1a617ff59262cf93c1d8e11802e94f25bbc95f422"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879212",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "home_team_id": "368",
+      "away_team_id": "370",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-e327896fe00d458486ac4cc39afeac77",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.973963+00:00",
+      "raw_body_sha256": "15ddaea04a4d686f7952378efa5ed1d9f576033130b38e4085a238e9d6994795",
+      "receipt_sha256": "d1c6468d9c2dcba97df60f1af2e2cb0cccab346c83a866c1a42937998c7dc03e",
+      "extracted_decimal_prices": {
+        "home": 2.25,
+        "away": 1.5714285714285714
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "4418a92cd2c2d11c043cfcb9a543960cc0699403d7c593b10969f851c1657c0a"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879212",
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "home_team_id": "368",
+      "away_team_id": "370",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-e327896fe00d458486ac4cc39afeac77",
+      "capture_retrieved_at_utc": "2026-12-05T17:13:59.973963+00:00",
+      "raw_body_sha256": "15ddaea04a4d686f7952378efa5ed1d9f576033130b38e4085a238e9d6994795",
+      "receipt_sha256": "d1c6468d9c2dcba97df60f1af2e2cb0cccab346c83a866c1a42937998c7dc03e",
+      "extracted_decimal_prices": {
+        "over": 1.9523809523809523,
+        "under": 1.8333333333333335
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "5706793c9220ea544f6259308bb5c31ae374b00ec422aeceb3237234295e8f81"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880122",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "home_team_id": "379",
+      "away_team_id": "394",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-9afe8f618a824c9aa3ba04bca11ffca5",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:00.242703+00:00",
+      "raw_body_sha256": "d7e640fadad549f1501a09eb0432017e8a297497a82f97d3c1e6aa41921a66dd",
+      "receipt_sha256": "b08d8f1c5ac9986222d33027900a365b397c1f0a8a6eb4fec8b6527c14b771fb",
+      "extracted_decimal_prices": {
+        "home": 1.7142857142857144,
+        "draw": 4.1,
+        "away": 4.5
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "71307658dff886792d4151be70e2ba647ad2fe5a66d0e151f97163ea06dd5706"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880122",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "home_team_id": "379",
+      "away_team_id": "394",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-9afe8f618a824c9aa3ba04bca11ffca5",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:00.242703+00:00",
+      "raw_body_sha256": "d7e640fadad549f1501a09eb0432017e8a297497a82f97d3c1e6aa41921a66dd",
+      "receipt_sha256": "b08d8f1c5ac9986222d33027900a365b397c1f0a8a6eb4fec8b6527c14b771fb",
+      "extracted_decimal_prices": {
+        "home": 1.6666666666666665,
+        "away": 2.1
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "124e5b8a69deb48fd1bb33685a7465eff05f71eac2d94032fbebda6753a570c7"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880122",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "home_team_id": "379",
+      "away_team_id": "394",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-9afe8f618a824c9aa3ba04bca11ffca5",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:00.242703+00:00",
+      "raw_body_sha256": "d7e640fadad549f1501a09eb0432017e8a297497a82f97d3c1e6aa41921a66dd",
+      "receipt_sha256": "b08d8f1c5ac9986222d33027900a365b397c1f0a8a6eb4fec8b6527c14b771fb",
+      "extracted_decimal_prices": {
+        "over": 1.625,
+        "under": 2.25
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "622991bdf5381525c091cbb88ab68e7dd71b343f396457789895444a4c2e4d07"
+    },
+    {
+      "fixture_id": "espn:ger.1:401884714",
+      "competition": "German Bundesliga",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "home_team_id": "125",
+      "away_team_id": "137",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ger.1-f35c36dc93764d2baf4a9b6b794d1494",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:00.565437+00:00",
+      "raw_body_sha256": "2d9c2b9830e806783f01317c2731614de077490efe763364574d36434ea6dfd0",
+      "receipt_sha256": "874d3e0dbe8fb2d962ce614a184d2225d18c75eeab98fa25f16afee074db1282",
+      "extracted_decimal_prices": {
+        "home": 2.0,
+        "draw": 3.8,
+        "away": 3.15
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/5/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/5/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/5/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "2a0459feac2bd581392f22de8ee2f4de7b4d2b1ac872644c5a5590e69abc8e8d"
+    },
+    {
+      "fixture_id": "espn:ger.1:401884714",
+      "competition": "German Bundesliga",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "home_team_id": "125",
+      "away_team_id": "137",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ger.1-f35c36dc93764d2baf4a9b6b794d1494",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:00.565437+00:00",
+      "raw_body_sha256": "2d9c2b9830e806783f01317c2731614de077490efe763364574d36434ea6dfd0",
+      "receipt_sha256": "874d3e0dbe8fb2d962ce614a184d2225d18c75eeab98fa25f16afee074db1282",
+      "extracted_decimal_prices": {
+        "home": 1.9523809523809523,
+        "away": 1.7692307692307692
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/5/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/5/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "66bd81769bb57f64413e9c9797f292fb91a1a84646480e0e04019765bad97d5f"
+    },
+    {
+      "fixture_id": "espn:ger.1:401884714",
+      "competition": "German Bundesliga",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "home_team_id": "125",
+      "away_team_id": "137",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ger.1-f35c36dc93764d2baf4a9b6b794d1494",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:00.565437+00:00",
+      "raw_body_sha256": "2d9c2b9830e806783f01317c2731614de077490efe763364574d36434ea6dfd0",
+      "receipt_sha256": "874d3e0dbe8fb2d962ce614a184d2225d18c75eeab98fa25f16afee074db1282",
+      "extracted_decimal_prices": {
+        "over": 2.05,
+        "under": 1.7407407407407407
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/5/competitions/0/odds/0/total/over/close",
+        "under": "/events/5/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "720a75b97953793d07fbe810cad83d14bfd36fc25cdef0e730555d7be4b75253"
+    },
+    {
+      "fixture_id": "espn:ger.1:401884710",
+      "competition": "German Bundesliga",
+      "kickoff_utc": "2026-12-06T16:30:00Z",
+      "home_team_id": "10388",
+      "away_team_id": "134",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ger.1-81c52d40ef7a4b2ea652384d927a2f1b",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:00.621593+00:00",
+      "raw_body_sha256": "800630348e7bebac067ad830d2934a248afcd298bfac925c1d4484652094e096",
+      "receipt_sha256": "69ae069202c8c4540e824b2f2ed9de983ccd68e33c1aa29154872e1ec0192184",
+      "extracted_decimal_prices": {
+        "home": 3.4,
+        "draw": 4.1,
+        "away": 1.8333333333333335
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "550fe41642f7227cf4c22c0fa5197bb2227b0737b0685dffc56be528aedca225"
+    },
+    {
+      "fixture_id": "espn:ger.1:401884710",
+      "competition": "German Bundesliga",
+      "kickoff_utc": "2026-12-06T16:30:00Z",
+      "home_team_id": "10388",
+      "away_team_id": "134",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ger.1-81c52d40ef7a4b2ea652384d927a2f1b",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:00.621593+00:00",
+      "raw_body_sha256": "800630348e7bebac067ad830d2934a248afcd298bfac925c1d4484652094e096",
+      "receipt_sha256": "69ae069202c8c4540e824b2f2ed9de983ccd68e33c1aa29154872e1ec0192184",
+      "extracted_decimal_prices": {
+        "home": 1.9090909090909092,
+        "away": 1.8
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "c7559c43f91a68129c84a49728da8316b9d6e85572c382c498a41ec2638f66fb"
+    },
+    {
+      "fixture_id": "espn:ger.1:401884710",
+      "competition": "German Bundesliga",
+      "kickoff_utc": "2026-12-06T16:30:00Z",
+      "home_team_id": "10388",
+      "away_team_id": "134",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ger.1-81c52d40ef7a4b2ea652384d927a2f1b",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:00.621593+00:00",
+      "raw_body_sha256": "800630348e7bebac067ad830d2934a248afcd298bfac925c1d4484652094e096",
+      "receipt_sha256": "69ae069202c8c4540e824b2f2ed9de983ccd68e33c1aa29154872e1ec0192184",
+      "extracted_decimal_prices": {
+        "over": 1.9090909090909092,
+        "under": 1.8695652173913042
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "d4171dd6a04bc1ce4abcd1d5738899997ba842d77fc42920a7f162c3ff75d2aa"
+    },
+    {
+      "fixture_id": "espn:ger.1:401884711",
+      "competition": "German Bundesliga",
+      "kickoff_utc": "2026-12-06T14:30:00Z",
+      "home_team_id": "133",
+      "away_team_id": "124",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ger.1-81c52d40ef7a4b2ea652384d927a2f1b",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:00.621593+00:00",
+      "raw_body_sha256": "800630348e7bebac067ad830d2934a248afcd298bfac925c1d4484652094e096",
+      "receipt_sha256": "69ae069202c8c4540e824b2f2ed9de983ccd68e33c1aa29154872e1ec0192184",
+      "extracted_decimal_prices": {
+        "home": 4.7,
+        "draw": 4.1,
+        "away": 1.606060606060606
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "2eaf0e8f6c9684d09fab399e680ec1bf9197df22327e91753ee1250e7aeee066"
+    },
+    {
+      "fixture_id": "espn:ger.1:401884711",
+      "competition": "German Bundesliga",
+      "kickoff_utc": "2026-12-06T14:30:00Z",
+      "home_team_id": "133",
+      "away_team_id": "124",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ger.1-81c52d40ef7a4b2ea652384d927a2f1b",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:00.621593+00:00",
+      "raw_body_sha256": "800630348e7bebac067ad830d2934a248afcd298bfac925c1d4484652094e096",
+      "receipt_sha256": "69ae069202c8c4540e824b2f2ed9de983ccd68e33c1aa29154872e1ec0192184",
+      "extracted_decimal_prices": {
+        "home": 2.25,
+        "away": 1.5714285714285714
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "c955c624a9b7d7a8194e4970f6711e495e56c3ed26fc3bae3889bb26ff60d943"
+    },
+    {
+      "fixture_id": "espn:ger.1:401884711",
+      "competition": "German Bundesliga",
+      "kickoff_utc": "2026-12-06T14:30:00Z",
+      "home_team_id": "133",
+      "away_team_id": "124",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ger.1-81c52d40ef7a4b2ea652384d927a2f1b",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:00.621593+00:00",
+      "raw_body_sha256": "800630348e7bebac067ad830d2934a248afcd298bfac925c1d4484652094e096",
+      "receipt_sha256": "69ae069202c8c4540e824b2f2ed9de983ccd68e33c1aa29154872e1ec0192184",
+      "extracted_decimal_prices": {
+        "over": 1.5882352941176472,
+        "under": 2.35
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "3599edda06360fd59a5c4b5e55d995b0eb42e9dceedf701d7366155657972731"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882777",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "home_team_id": "102",
+      "away_team_id": "89",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-9569b65d2d1946538dcccdd9643b81b9",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.006598+00:00",
+      "raw_body_sha256": "983fcbb00d88d5b67a6d932de12f7fbd0e29cc3b28d3cf429f0b6bec286eb051",
+      "receipt_sha256": "09c6672423c30170d992076e6ad3062ad58e0a92835916070b4f770f40841f2a",
+      "extracted_decimal_prices": {
+        "home": 1.9523809523809523,
+        "draw": 4.1,
+        "away": 3.5
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "9d114bb606d4abb01b6350a90f5c341a5d63e1bd7d0d7a4a1e32df7ca19f94c9"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882777",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "home_team_id": "102",
+      "away_team_id": "89",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-9569b65d2d1946538dcccdd9643b81b9",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.006598+00:00",
+      "raw_body_sha256": "983fcbb00d88d5b67a6d932de12f7fbd0e29cc3b28d3cf429f0b6bec286eb051",
+      "receipt_sha256": "09c6672423c30170d992076e6ad3062ad58e0a92835916070b4f770f40841f2a",
+      "extracted_decimal_prices": {
+        "home": 1.8695652173913042,
+        "away": 1.8333333333333335
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "0ea8bb8efcef6a56f11a200c9fdf33abc3253fb90fcbe38bbee85a6e4a06247b"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882777",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "home_team_id": "102",
+      "away_team_id": "89",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-9569b65d2d1946538dcccdd9643b81b9",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.006598+00:00",
+      "raw_body_sha256": "983fcbb00d88d5b67a6d932de12f7fbd0e29cc3b28d3cf429f0b6bec286eb051",
+      "receipt_sha256": "09c6672423c30170d992076e6ad3062ad58e0a92835916070b4f770f40841f2a",
+      "extracted_decimal_prices": {
+        "over": 2.1,
+        "under": 1.7407407407407407
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "82b0e2fa41b9f7775bb4e227e4862a88d5932586603cb7ba931f64a28b21df21"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882783",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-05T20:00:00Z",
+      "home_team_id": "83",
+      "away_team_id": "85",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-9569b65d2d1946538dcccdd9643b81b9",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.006598+00:00",
+      "raw_body_sha256": "983fcbb00d88d5b67a6d932de12f7fbd0e29cc3b28d3cf429f0b6bec286eb051",
+      "receipt_sha256": "09c6672423c30170d992076e6ad3062ad58e0a92835916070b4f770f40841f2a",
+      "extracted_decimal_prices": {
+        "home": 1.1739130434782608,
+        "draw": 8.0,
+        "away": 14.0
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/3/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/3/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "7b4acf5c1dc465893036f2c97102db06271f244c8631655eba2deee46956ed01"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882783",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-05T20:00:00Z",
+      "home_team_id": "83",
+      "away_team_id": "85",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-9569b65d2d1946538dcccdd9643b81b9",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.006598+00:00",
+      "raw_body_sha256": "983fcbb00d88d5b67a6d932de12f7fbd0e29cc3b28d3cf429f0b6bec286eb051",
+      "receipt_sha256": "09c6672423c30170d992076e6ad3062ad58e0a92835916070b4f770f40841f2a",
+      "extracted_decimal_prices": {
+        "home": 2.25,
+        "away": 1.5714285714285714
+      },
+      "extracted_side_lines": {
+        "home": -2.5,
+        "away": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/3/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "eb6647b5dc374991407f7b07fadb66f69f861518f3ead431e91aeaadfccac335"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882783",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-05T20:00:00Z",
+      "home_team_id": "83",
+      "away_team_id": "85",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-9569b65d2d1946538dcccdd9643b81b9",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.006598+00:00",
+      "raw_body_sha256": "983fcbb00d88d5b67a6d932de12f7fbd0e29cc3b28d3cf429f0b6bec286eb051",
+      "receipt_sha256": "09c6672423c30170d992076e6ad3062ad58e0a92835916070b4f770f40841f2a",
+      "extracted_decimal_prices": {
+        "over": 1.9523809523809523,
+        "under": 1.8695652173913042
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/3/competitions/0/odds/0/total/over/close",
+        "under": "/events/3/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "c9280615f1d879f6d2ec573973b90b15e1f15b15e9e11e2f1f77397ab16de840"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882781",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-06T13:00:00Z",
+      "home_team_id": "97",
+      "away_team_id": "3751",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-01eca613739e42f2a5a3431de70aa0ad",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.184936+00:00",
+      "raw_body_sha256": "d1dcc5c7e8e76243c2e3556c88f5cff6d614bbcbb5e8eaf37990dcf1c57044cd",
+      "receipt_sha256": "f9c50528037c700df98e5cd91ff9efc76c58d8b22542bc84383bbfa020585409",
+      "extracted_decimal_prices": {
+        "home": 2.0,
+        "draw": 3.5,
+        "away": 3.75
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "2c09f919106bc0ba4b03490c6178b1b0563abfebcaaebc1bb42b7ba79646973c"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882781",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-06T13:00:00Z",
+      "home_team_id": "97",
+      "away_team_id": "3751",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-01eca613739e42f2a5a3431de70aa0ad",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.184936+00:00",
+      "raw_body_sha256": "d1dcc5c7e8e76243c2e3556c88f5cff6d614bbcbb5e8eaf37990dcf1c57044cd",
+      "receipt_sha256": "f9c50528037c700df98e5cd91ff9efc76c58d8b22542bc84383bbfa020585409",
+      "extracted_decimal_prices": {
+        "home": 1.9090909090909092,
+        "away": 1.7692307692307692
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "d0d24588da8b05d7fe9e3f43609d02a03a9440039b66f6559cf1b4d69e9b138a"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882781",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-06T13:00:00Z",
+      "home_team_id": "97",
+      "away_team_id": "3751",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-01eca613739e42f2a5a3431de70aa0ad",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.184936+00:00",
+      "raw_body_sha256": "d1dcc5c7e8e76243c2e3556c88f5cff6d614bbcbb5e8eaf37990dcf1c57044cd",
+      "receipt_sha256": "f9c50528037c700df98e5cd91ff9efc76c58d8b22542bc84383bbfa020585409",
+      "extracted_decimal_prices": {
+        "over": 2.1,
+        "under": 1.7407407407407407
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "bc13abadda24e15bcc5d74b1596ab748fd958ad0d3ec587b179beba1ec91d041"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882782",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-06T17:30:00Z",
+      "home_team_id": "2922",
+      "away_team_id": "94",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-01eca613739e42f2a5a3431de70aa0ad",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.184936+00:00",
+      "raw_body_sha256": "d1dcc5c7e8e76243c2e3556c88f5cff6d614bbcbb5e8eaf37990dcf1c57044cd",
+      "receipt_sha256": "f9c50528037c700df98e5cd91ff9efc76c58d8b22542bc84383bbfa020585409",
+      "extracted_decimal_prices": {
+        "home": 2.6,
+        "draw": 2.9,
+        "away": 3.1
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "64f0e06b6528cddc3d89c7936786bdc6e70c089deebc4affe9fc739b72cea335"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882782",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-06T17:30:00Z",
+      "home_team_id": "2922",
+      "away_team_id": "94",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-01eca613739e42f2a5a3431de70aa0ad",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.184936+00:00",
+      "raw_body_sha256": "d1dcc5c7e8e76243c2e3556c88f5cff6d614bbcbb5e8eaf37990dcf1c57044cd",
+      "receipt_sha256": "f9c50528037c700df98e5cd91ff9efc76c58d8b22542bc84383bbfa020585409",
+      "extracted_decimal_prices": {
+        "home": 2.5,
+        "away": 1.4761904761904763
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "e7660c8b153f671853e2556d6656fdf063deab6bae7e4254edccca3e0377450f"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882782",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-06T17:30:00Z",
+      "home_team_id": "2922",
+      "away_team_id": "94",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-01eca613739e42f2a5a3431de70aa0ad",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.184936+00:00",
+      "raw_body_sha256": "d1dcc5c7e8e76243c2e3556c88f5cff6d614bbcbb5e8eaf37990dcf1c57044cd",
+      "receipt_sha256": "f9c50528037c700df98e5cd91ff9efc76c58d8b22542bc84383bbfa020585409",
+      "extracted_decimal_prices": {
+        "over": 1.5882352941176472,
+        "under": 2.35
+      },
+      "extracted_side_lines": {
+        "over": 1.5,
+        "under": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "d1208b1bfdbaa55cd7d72ce34dc4f527b41d2efdfba23a08adf0c1ec790a48e1"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882784",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-06T20:00:00Z",
+      "home_team_id": "1068",
+      "away_team_id": "244",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-01eca613739e42f2a5a3431de70aa0ad",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.184936+00:00",
+      "raw_body_sha256": "d1dcc5c7e8e76243c2e3556c88f5cff6d614bbcbb5e8eaf37990dcf1c57044cd",
+      "receipt_sha256": "f9c50528037c700df98e5cd91ff9efc76c58d8b22542bc84383bbfa020585409",
+      "extracted_decimal_prices": {
+        "home": 1.5882352941176472,
+        "draw": 4.5,
+        "away": 5.0
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/3/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/3/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "7b2ba9051091d76a8ec1f0b56bca5036567fb717c78a04c69624ef4f45800365"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882784",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-06T20:00:00Z",
+      "home_team_id": "1068",
+      "away_team_id": "244",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-01eca613739e42f2a5a3431de70aa0ad",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.184936+00:00",
+      "raw_body_sha256": "d1dcc5c7e8e76243c2e3556c88f5cff6d614bbcbb5e8eaf37990dcf1c57044cd",
+      "receipt_sha256": "f9c50528037c700df98e5cd91ff9efc76c58d8b22542bc84383bbfa020585409",
+      "extracted_decimal_prices": {
+        "home": 1.5555555555555556,
+        "away": 2.3
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/3/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "f189c788670a26c718c44e8db4ebe9ccf1daedfa302ae40ad33abed469714cd3"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882784",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-06T20:00:00Z",
+      "home_team_id": "1068",
+      "away_team_id": "244",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-01eca613739e42f2a5a3431de70aa0ad",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.184936+00:00",
+      "raw_body_sha256": "d1dcc5c7e8e76243c2e3556c88f5cff6d614bbcbb5e8eaf37990dcf1c57044cd",
+      "receipt_sha256": "f9c50528037c700df98e5cd91ff9efc76c58d8b22542bc84383bbfa020585409",
+      "extracted_decimal_prices": {
+        "over": 2.25,
+        "under": 1.6451612903225805
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/3/competitions/0/odds/0/total/over/close",
+        "under": "/events/3/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "980ec824755f77b5881f96703d618854373131ae40d3bffaca8b161796c00545"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882785",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-06T15:15:00Z",
+      "home_team_id": "93",
+      "away_team_id": "86",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-01eca613739e42f2a5a3431de70aa0ad",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.184936+00:00",
+      "raw_body_sha256": "d1dcc5c7e8e76243c2e3556c88f5cff6d614bbcbb5e8eaf37990dcf1c57044cd",
+      "receipt_sha256": "f9c50528037c700df98e5cd91ff9efc76c58d8b22542bc84383bbfa020585409",
+      "extracted_decimal_prices": {
+        "home": 5.25,
+        "draw": 4.8,
+        "away": 1.526315789473684
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "9b142d007dcefb93db7e8c6801f62620be72c937436ed696b7067f3496aee4d0"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882785",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-06T15:15:00Z",
+      "home_team_id": "93",
+      "away_team_id": "86",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-01eca613739e42f2a5a3431de70aa0ad",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.184936+00:00",
+      "raw_body_sha256": "d1dcc5c7e8e76243c2e3556c88f5cff6d614bbcbb5e8eaf37990dcf1c57044cd",
+      "receipt_sha256": "f9c50528037c700df98e5cd91ff9efc76c58d8b22542bc84383bbfa020585409",
+      "extracted_decimal_prices": {
+        "home": 1.5555555555555556,
+        "away": 2.3
+      },
+      "extracted_side_lines": {
+        "home": 1.5,
+        "away": -1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "96fa16470aa14e2a2c63d3157bbe79e9e2ef03076008b8934286273a2569d769"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882785",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-06T15:15:00Z",
+      "home_team_id": "93",
+      "away_team_id": "86",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-01eca613739e42f2a5a3431de70aa0ad",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.184936+00:00",
+      "raw_body_sha256": "d1dcc5c7e8e76243c2e3556c88f5cff6d614bbcbb5e8eaf37990dcf1c57044cd",
+      "receipt_sha256": "f9c50528037c700df98e5cd91ff9efc76c58d8b22542bc84383bbfa020585409",
+      "extracted_decimal_prices": {
+        "over": 2.15,
+        "under": 1.7142857142857144
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "bea40cb28bd5ec3072398fe14f95e137e1568bef98fcdd375f37574c34c10b0b"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874788",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "114",
+      "away_team_id": "113",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-e6f840ddb13243acbc9a8dcfeb4fa3ab",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.614605+00:00",
+      "raw_body_sha256": "019118acfd74e9fa6d2849d2ab43e4b53add0c1a64477aaf0d3475cef65fd27e",
+      "receipt_sha256": "8eb3eadc14d5e15b8574e10a36ce09cbe60532cf58b96bdbc36786b569717903",
+      "extracted_decimal_prices": {
+        "home": 1.3225806451612903,
+        "draw": 5.25,
+        "away": 7.5
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "9b700de5f4d0c5ed156f23742d1bacbb7f1ab0399b4cae20efd69dc7bfe1396f"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874788",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "114",
+      "away_team_id": "113",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-e6f840ddb13243acbc9a8dcfeb4fa3ab",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.614605+00:00",
+      "raw_body_sha256": "019118acfd74e9fa6d2849d2ab43e4b53add0c1a64477aaf0d3475cef65fd27e",
+      "receipt_sha256": "8eb3eadc14d5e15b8574e10a36ce09cbe60532cf58b96bdbc36786b569717903",
+      "extracted_decimal_prices": {
+        "home": 1.8695652173913042,
+        "away": 1.8
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "545372b53708506658a0814e9a642fa5961db2401913299487e5c9beabbb3d8e"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874788",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "114",
+      "away_team_id": "113",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-e6f840ddb13243acbc9a8dcfeb4fa3ab",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.614605+00:00",
+      "raw_body_sha256": "019118acfd74e9fa6d2849d2ab43e4b53add0c1a64477aaf0d3475cef65fd27e",
+      "receipt_sha256": "8eb3eadc14d5e15b8574e10a36ce09cbe60532cf58b96bdbc36786b569717903",
+      "extracted_decimal_prices": {
+        "over": 2.1,
+        "under": 1.7142857142857144
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "07788cb6149230ce57ffe84099eea61013374d99ff8092b796956c26a69b3507"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874995",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-06T19:45:00Z",
+      "home_team_id": "103",
+      "away_team_id": "115",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-baedb00a850d49718ebafd5fcf2b91d1",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.687175+00:00",
+      "raw_body_sha256": "d047aabc8073d965d63d6899faa94eb41ad6c27c3b7ab01eb5414e65d7cd1b07",
+      "receipt_sha256": "25e23ba7e10377299b623c7023a33e36f3848d1073a2b55462d7a2053ef9cc32",
+      "extracted_decimal_prices": {
+        "home": 1.2,
+        "draw": 6.0,
+        "away": 11.0
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/3/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/3/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "985a544814333b36403c8f199b4b95ccb5aa3267d6019556fdcba97fd61f5aad"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874995",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-06T19:45:00Z",
+      "home_team_id": "103",
+      "away_team_id": "115",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-baedb00a850d49718ebafd5fcf2b91d1",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.687175+00:00",
+      "raw_body_sha256": "d047aabc8073d965d63d6899faa94eb41ad6c27c3b7ab01eb5414e65d7cd1b07",
+      "receipt_sha256": "25e23ba7e10377299b623c7023a33e36f3848d1073a2b55462d7a2053ef9cc32",
+      "extracted_decimal_prices": {
+        "home": 1.606060606060606,
+        "away": 2.2
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/3/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "a65ef72eb9c488259c4e9b91fa38642d804498eb313c9fd5953b0225579d720e"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874995",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-06T19:45:00Z",
+      "home_team_id": "103",
+      "away_team_id": "115",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-baedb00a850d49718ebafd5fcf2b91d1",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.687175+00:00",
+      "raw_body_sha256": "d047aabc8073d965d63d6899faa94eb41ad6c27c3b7ab01eb5414e65d7cd1b07",
+      "receipt_sha256": "25e23ba7e10377299b623c7023a33e36f3848d1073a2b55462d7a2053ef9cc32",
+      "extracted_decimal_prices": {
+        "over": 2.35,
+        "under": 1.5714285714285714
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/3/competitions/0/odds/0/total/over/close",
+        "under": "/events/3/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "574df66045a88c5e46e41447ba4eada142bc8f786a4ba86a559535efd1b0fcd1"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875006",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-06T17:00:00Z",
+      "home_team_id": "111",
+      "away_team_id": "118",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-baedb00a850d49718ebafd5fcf2b91d1",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.687175+00:00",
+      "raw_body_sha256": "d047aabc8073d965d63d6899faa94eb41ad6c27c3b7ab01eb5414e65d7cd1b07",
+      "receipt_sha256": "25e23ba7e10377299b623c7023a33e36f3848d1073a2b55462d7a2053ef9cc32",
+      "extracted_decimal_prices": {
+        "home": 1.4166666666666667,
+        "draw": 4.4,
+        "away": 7.0
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "579f79ddf24a7e96b030f3b853f5b520c0dd6bf173efd4f98add795970f6f624"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875006",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-06T17:00:00Z",
+      "home_team_id": "111",
+      "away_team_id": "118",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-baedb00a850d49718ebafd5fcf2b91d1",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.687175+00:00",
+      "raw_body_sha256": "d047aabc8073d965d63d6899faa94eb41ad6c27c3b7ab01eb5414e65d7cd1b07",
+      "receipt_sha256": "25e23ba7e10377299b623c7023a33e36f3848d1073a2b55462d7a2053ef9cc32",
+      "extracted_decimal_prices": {
+        "home": 2.2,
+        "away": 1.606060606060606
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "f20d8ca4f11ca3cb5c3f8dd30f2848040481d8f3a9d8a11fd79d05db9284786a"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875006",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-06T17:00:00Z",
+      "home_team_id": "111",
+      "away_team_id": "118",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-baedb00a850d49718ebafd5fcf2b91d1",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.687175+00:00",
+      "raw_body_sha256": "d047aabc8073d965d63d6899faa94eb41ad6c27c3b7ab01eb5414e65d7cd1b07",
+      "receipt_sha256": "25e23ba7e10377299b623c7023a33e36f3848d1073a2b55462d7a2053ef9cc32",
+      "extracted_decimal_prices": {
+        "over": 1.8,
+        "under": 2.0
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "e991ae748c20bb6721982e1c33dc04cce315255184fc470508b4a66b680598ba"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875017",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-06T11:30:00Z",
+      "home_team_id": "3263",
+      "away_team_id": "239",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-baedb00a850d49718ebafd5fcf2b91d1",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.687175+00:00",
+      "raw_body_sha256": "d047aabc8073d965d63d6899faa94eb41ad6c27c3b7ab01eb5414e65d7cd1b07",
+      "receipt_sha256": "25e23ba7e10377299b623c7023a33e36f3848d1073a2b55462d7a2053ef9cc32",
+      "extracted_decimal_prices": {
+        "home": 2.2,
+        "draw": 3.05,
+        "away": 3.3
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "d2c7ed798646b5b64684b52db122a6508f5ded3bc21d098a022e2ec691813fee"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875017",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-06T11:30:00Z",
+      "home_team_id": "3263",
+      "away_team_id": "239",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-baedb00a850d49718ebafd5fcf2b91d1",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.687175+00:00",
+      "raw_body_sha256": "d047aabc8073d965d63d6899faa94eb41ad6c27c3b7ab01eb5414e65d7cd1b07",
+      "receipt_sha256": "25e23ba7e10377299b623c7023a33e36f3848d1073a2b55462d7a2053ef9cc32",
+      "extracted_decimal_prices": {
+        "home": 2.15,
+        "away": 1.625
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "63e0f311c7a80e0b1fc6564198a43c2dec0b9562270c7d7fab08056b8705dd33"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875017",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-06T11:30:00Z",
+      "home_team_id": "3263",
+      "away_team_id": "239",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-baedb00a850d49718ebafd5fcf2b91d1",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.687175+00:00",
+      "raw_body_sha256": "d047aabc8073d965d63d6899faa94eb41ad6c27c3b7ab01eb5414e65d7cd1b07",
+      "receipt_sha256": "25e23ba7e10377299b623c7023a33e36f3848d1073a2b55462d7a2053ef9cc32",
+      "extracted_decimal_prices": {
+        "over": 2.25,
+        "under": 1.6451612903225805
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "836b7cb262fdd655de3a1d9f1d3e5855f2e6042e5d61a653f49daf6104fa6643"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875029",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "home_team_id": "112",
+      "away_team_id": "105",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-baedb00a850d49718ebafd5fcf2b91d1",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.687175+00:00",
+      "raw_body_sha256": "d047aabc8073d965d63d6899faa94eb41ad6c27c3b7ab01eb5414e65d7cd1b07",
+      "receipt_sha256": "25e23ba7e10377299b623c7023a33e36f3848d1073a2b55462d7a2053ef9cc32",
+      "extracted_decimal_prices": {
+        "home": 2.0,
+        "draw": 3.8,
+        "away": 3.15
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "a673925c15ba9df084305267236f1bee731ae8cef0f0104ca51d44eb3a823699"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875029",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "home_team_id": "112",
+      "away_team_id": "105",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-baedb00a850d49718ebafd5fcf2b91d1",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.687175+00:00",
+      "raw_body_sha256": "d047aabc8073d965d63d6899faa94eb41ad6c27c3b7ab01eb5414e65d7cd1b07",
+      "receipt_sha256": "25e23ba7e10377299b623c7023a33e36f3848d1073a2b55462d7a2053ef9cc32",
+      "extracted_decimal_prices": {
+        "home": 1.9090909090909092,
+        "away": 1.7692307692307692
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "ffc6dbaf48a195672863a9c91c9d877ec43367c2139c0a4f43457732c145a9dc"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875029",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "home_team_id": "112",
+      "away_team_id": "105",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-baedb00a850d49718ebafd5fcf2b91d1",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:01.687175+00:00",
+      "raw_body_sha256": "d047aabc8073d965d63d6899faa94eb41ad6c27c3b7ab01eb5414e65d7cd1b07",
+      "receipt_sha256": "25e23ba7e10377299b623c7023a33e36f3848d1073a2b55462d7a2053ef9cc32",
+      "extracted_decimal_prices": {
+        "over": 2.2,
+        "under": 1.6666666666666665
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "e5760c9b1543044ad2d3c30ac20bd25b745e100e07f48b701cf8b71920418e9b"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876379",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "180",
+      "away_team_id": "273",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-6dd7724c34284e86bbf3fbe4c1bceb21",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.140446+00:00",
+      "raw_body_sha256": "05b3ae5662d619394c293bb005c9b2f26941970ae7e0112d65546f6fdaeca0aa",
+      "receipt_sha256": "e1fc496fd696bebda37ed91f02129eddae703544dd40da3ff87c0fdebd91a841",
+      "extracted_decimal_prices": {
+        "home": 2.2,
+        "draw": 3.4,
+        "away": 3.35
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/4/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/4/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/4/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "e410f3617a8ce7805e45611466f3fa5c4f0808a075637bc201a88d08aa5017c5"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876379",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "180",
+      "away_team_id": "273",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-6dd7724c34284e86bbf3fbe4c1bceb21",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.140446+00:00",
+      "raw_body_sha256": "05b3ae5662d619394c293bb005c9b2f26941970ae7e0112d65546f6fdaeca0aa",
+      "receipt_sha256": "e1fc496fd696bebda37ed91f02129eddae703544dd40da3ff87c0fdebd91a841",
+      "extracted_decimal_prices": {
+        "home": 2.1,
+        "away": 1.6451612903225805
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/4/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/4/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "ac8c8174907f14586d99a407dc771ef2eeacae09b18141f12a8986328537116f"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876379",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "180",
+      "away_team_id": "273",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-6dd7724c34284e86bbf3fbe4c1bceb21",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.140446+00:00",
+      "raw_body_sha256": "05b3ae5662d619394c293bb005c9b2f26941970ae7e0112d65546f6fdaeca0aa",
+      "receipt_sha256": "e1fc496fd696bebda37ed91f02129eddae703544dd40da3ff87c0fdebd91a841",
+      "extracted_decimal_prices": {
+        "over": 2.0,
+        "under": 1.7692307692307692
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/4/competitions/0/odds/0/total/over/close",
+        "under": "/events/4/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "4e5c0eb8f4b52ad9c43dc5cffe6901a61cfaeedcd50bf42c4fe20dacb95273ef"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876381",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "6851",
+      "away_team_id": "2697",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-6dd7724c34284e86bbf3fbe4c1bceb21",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.140446+00:00",
+      "raw_body_sha256": "05b3ae5662d619394c293bb005c9b2f26941970ae7e0112d65546f6fdaeca0aa",
+      "receipt_sha256": "e1fc496fd696bebda37ed91f02129eddae703544dd40da3ff87c0fdebd91a841",
+      "extracted_decimal_prices": {
+        "home": 1.4651162790697674,
+        "draw": 4.7,
+        "away": 6.5
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/3/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/3/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "52c54fed1a4b78c0bc2ad7c36daade5d973e9dde61ab8edd772b6d92bf5bba3c"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876381",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "6851",
+      "away_team_id": "2697",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-6dd7724c34284e86bbf3fbe4c1bceb21",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.140446+00:00",
+      "raw_body_sha256": "05b3ae5662d619394c293bb005c9b2f26941970ae7e0112d65546f6fdaeca0aa",
+      "receipt_sha256": "e1fc496fd696bebda37ed91f02129eddae703544dd40da3ff87c0fdebd91a841",
+      "extracted_decimal_prices": {
+        "home": 2.15,
+        "away": 1.625
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/3/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "baa8ae90c091e552883d43bdee76cfd2b53b529ad57d0fcb62d3ac06910f03e2"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876381",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "6851",
+      "away_team_id": "2697",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-6dd7724c34284e86bbf3fbe4c1bceb21",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.140446+00:00",
+      "raw_body_sha256": "05b3ae5662d619394c293bb005c9b2f26941970ae7e0112d65546f6fdaeca0aa",
+      "receipt_sha256": "e1fc496fd696bebda37ed91f02129eddae703544dd40da3ff87c0fdebd91a841",
+      "extracted_decimal_prices": {
+        "over": 1.6451612903225805,
+        "under": 2.25
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/3/competitions/0/odds/0/total/over/close",
+        "under": "/events/3/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "bbeeb2830dcdfc57c1f69f6e27a3bf0ce88c5e3a182bb8d759fd2c1bba5229d4"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876382",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "174",
+      "away_team_id": "7868",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-6dd7724c34284e86bbf3fbe4c1bceb21",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.140446+00:00",
+      "raw_body_sha256": "05b3ae5662d619394c293bb005c9b2f26941970ae7e0112d65546f6fdaeca0aa",
+      "receipt_sha256": "e1fc496fd696bebda37ed91f02129eddae703544dd40da3ff87c0fdebd91a841",
+      "extracted_decimal_prices": {
+        "home": 1.2702702702702702,
+        "draw": 6.0,
+        "away": 11.0
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "dcba7a8738953782884fea4041ee603110b7096b8b5d9134a270ef7f55fd6da8"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876382",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "174",
+      "away_team_id": "7868",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-6dd7724c34284e86bbf3fbe4c1bceb21",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.140446+00:00",
+      "raw_body_sha256": "05b3ae5662d619394c293bb005c9b2f26941970ae7e0112d65546f6fdaeca0aa",
+      "receipt_sha256": "e1fc496fd696bebda37ed91f02129eddae703544dd40da3ff87c0fdebd91a841",
+      "extracted_decimal_prices": {
+        "home": 1.6896551724137931,
+        "away": 2.05
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "e832ae331a26bb6904f0a100c99d25fdeddf8a4d39f17dfa75097c1105dcba78"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876382",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "174",
+      "away_team_id": "7868",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-6dd7724c34284e86bbf3fbe4c1bceb21",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.140446+00:00",
+      "raw_body_sha256": "05b3ae5662d619394c293bb005c9b2f26941970ae7e0112d65546f6fdaeca0aa",
+      "receipt_sha256": "e1fc496fd696bebda37ed91f02129eddae703544dd40da3ff87c0fdebd91a841",
+      "extracted_decimal_prices": {
+        "over": 1.5555555555555556,
+        "under": 2.4
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "43e7e839d19852b887635722887794438175984c68aa5ff4bf4c828e98fbb333"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876385",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "175",
+      "away_team_id": "3236",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-6dd7724c34284e86bbf3fbe4c1bceb21",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.140446+00:00",
+      "raw_body_sha256": "05b3ae5662d619394c293bb005c9b2f26941970ae7e0112d65546f6fdaeca0aa",
+      "receipt_sha256": "e1fc496fd696bebda37ed91f02129eddae703544dd40da3ff87c0fdebd91a841",
+      "extracted_decimal_prices": {
+        "home": 1.3389830508474576,
+        "draw": 5.5,
+        "away": 8.5
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "ae84f1c7603df9b518e8b32a5c2461a5fe13b888af0965d031b91b460e891d61"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876385",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "175",
+      "away_team_id": "3236",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-6dd7724c34284e86bbf3fbe4c1bceb21",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.140446+00:00",
+      "raw_body_sha256": "05b3ae5662d619394c293bb005c9b2f26941970ae7e0112d65546f6fdaeca0aa",
+      "receipt_sha256": "e1fc496fd696bebda37ed91f02129eddae703544dd40da3ff87c0fdebd91a841",
+      "extracted_decimal_prices": {
+        "home": 1.8333333333333335,
+        "away": 1.8695652173913042
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "f1708e9dc084586d8cde37ff95a8d563ac6a10c6aa9301c75d7c98ecd873b303"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876385",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "home_team_id": "175",
+      "away_team_id": "3236",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-6dd7724c34284e86bbf3fbe4c1bceb21",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.140446+00:00",
+      "raw_body_sha256": "05b3ae5662d619394c293bb005c9b2f26941970ae7e0112d65546f6fdaeca0aa",
+      "receipt_sha256": "e1fc496fd696bebda37ed91f02129eddae703544dd40da3ff87c0fdebd91a841",
+      "extracted_decimal_prices": {
+        "over": 2.25,
+        "under": 1.625
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "90423e02800283756b5584e3974840f6ae10ba9020839623d6d5daab962f0b1f"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876377",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "home_team_id": "170",
+      "away_team_id": "167",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-b697e005fae64ddf83a8e952d1fbff90",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.230458+00:00",
+      "raw_body_sha256": "cc5a3731746caba5e12dda86fcd2a1b5c281f000567c4208a56143bbec37094f",
+      "receipt_sha256": "1f02347474e3a9b873ecfa3e7ca1381851d0f7fc73b735428cd72309cadbd1bf",
+      "extracted_decimal_prices": {
+        "home": 3.75,
+        "draw": 3.65,
+        "away": 1.9523809523809523
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "948e3eeb4b281f371a4a178f9249a343bc21a384b0b79bec5908706c227113ae"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876377",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "home_team_id": "170",
+      "away_team_id": "167",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-b697e005fae64ddf83a8e952d1fbff90",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.230458+00:00",
+      "raw_body_sha256": "cc5a3731746caba5e12dda86fcd2a1b5c281f000567c4208a56143bbec37094f",
+      "receipt_sha256": "1f02347474e3a9b873ecfa3e7ca1381851d0f7fc73b735428cd72309cadbd1bf",
+      "extracted_decimal_prices": {
+        "home": 1.8,
+        "away": 1.8695652173913042
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "6c0d2e9ec0bc536c5bdfa87644315a2fe48cdb938d22586dc57338e85d6f3b59"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876377",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
+      "home_team_id": "170",
+      "away_team_id": "167",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-b697e005fae64ddf83a8e952d1fbff90",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.230458+00:00",
+      "raw_body_sha256": "cc5a3731746caba5e12dda86fcd2a1b5c281f000567c4208a56143bbec37094f",
+      "receipt_sha256": "1f02347474e3a9b873ecfa3e7ca1381851d0f7fc73b735428cd72309cadbd1bf",
+      "extracted_decimal_prices": {
+        "over": 1.8333333333333335,
+        "under": 1.9523809523809523
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "a71f96372b45293f638580823d7711868017495c312e2861ff23ead39c19b5c5"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876380",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-06T16:15:00Z",
+      "home_team_id": "169",
+      "away_team_id": "6997",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-b697e005fae64ddf83a8e952d1fbff90",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.230458+00:00",
+      "raw_body_sha256": "cc5a3731746caba5e12dda86fcd2a1b5c281f000567c4208a56143bbec37094f",
+      "receipt_sha256": "1f02347474e3a9b873ecfa3e7ca1381851d0f7fc73b735428cd72309cadbd1bf",
+      "extracted_decimal_prices": {
+        "home": 2.0,
+        "draw": 3.75,
+        "away": 3.5
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "edff1984f2a5a737ea8a1204b0992a2df6219039fd3bbf507e62695140066619"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876380",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-06T16:15:00Z",
+      "home_team_id": "169",
+      "away_team_id": "6997",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-b697e005fae64ddf83a8e952d1fbff90",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.230458+00:00",
+      "raw_body_sha256": "cc5a3731746caba5e12dda86fcd2a1b5c281f000567c4208a56143bbec37094f",
+      "receipt_sha256": "1f02347474e3a9b873ecfa3e7ca1381851d0f7fc73b735428cd72309cadbd1bf",
+      "extracted_decimal_prices": {
+        "home": 1.9523809523809523,
+        "away": 1.7692307692307692
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "005f8c59df8b949ac638770aa94f4ac47f85c4150680d7f899cfbd79eb316fce"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876380",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-06T16:15:00Z",
+      "home_team_id": "169",
+      "away_team_id": "6997",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-b697e005fae64ddf83a8e952d1fbff90",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.230458+00:00",
+      "raw_body_sha256": "cc5a3731746caba5e12dda86fcd2a1b5c281f000567c4208a56143bbec37094f",
+      "receipt_sha256": "1f02347474e3a9b873ecfa3e7ca1381851d0f7fc73b735428cd72309cadbd1bf",
+      "extracted_decimal_prices": {
+        "over": 1.625,
+        "under": 2.25
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "370b6588daf95d6a1e2d5f5b8b4fa11928208311350538e5d54d1a2a353be324"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876383",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-06T19:45:00Z",
+      "home_team_id": "176",
+      "away_team_id": "2502",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-b697e005fae64ddf83a8e952d1fbff90",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.230458+00:00",
+      "raw_body_sha256": "cc5a3731746caba5e12dda86fcd2a1b5c281f000567c4208a56143bbec37094f",
+      "receipt_sha256": "1f02347474e3a9b873ecfa3e7ca1381851d0f7fc73b735428cd72309cadbd1bf",
+      "extracted_decimal_prices": {
+        "home": 2.0,
+        "draw": 3.9,
+        "away": 3.45
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "5bbe9055da83c62a329019c15a682f81117468604a82bad381c3f34f80858a44"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876383",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-06T19:45:00Z",
+      "home_team_id": "176",
+      "away_team_id": "2502",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-b697e005fae64ddf83a8e952d1fbff90",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.230458+00:00",
+      "raw_body_sha256": "cc5a3731746caba5e12dda86fcd2a1b5c281f000567c4208a56143bbec37094f",
+      "receipt_sha256": "1f02347474e3a9b873ecfa3e7ca1381851d0f7fc73b735428cd72309cadbd1bf",
+      "extracted_decimal_prices": {
+        "home": 1.9090909090909092,
+        "away": 1.7692307692307692
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "852ca662482dad7f4ee77cd8b5ef48c752f9e6c54c643c3b19197455db688466"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876383",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2026-12-06T19:45:00Z",
+      "home_team_id": "176",
+      "away_team_id": "2502",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-b697e005fae64ddf83a8e952d1fbff90",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.230458+00:00",
+      "raw_body_sha256": "cc5a3731746caba5e12dda86fcd2a1b5c281f000567c4208a56143bbec37094f",
+      "receipt_sha256": "1f02347474e3a9b873ecfa3e7ca1381851d0f7fc73b735428cd72309cadbd1bf",
+      "extracted_decimal_prices": {
+        "over": 2.3,
+        "under": 1.625
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "ab24e32c35c1a92696559053f636ef2e4e710b8d52b22471987ce1bf1dcd9385"
+    },
+    {
+      "fixture_id": "espn:por.1:401885377",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-05T18:00:00Z",
+      "home_team_id": "12215",
+      "away_team_id": "437",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-69c70998231f4c1f91e5833dd3a70183",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.451956+00:00",
+      "raw_body_sha256": "76e1d8c0784131731f2d86094d9734cc84d85f228039bd44e8290a792964974d",
+      "receipt_sha256": "d3a24a95f8890f6f46169218a232284832c84c07b8a032f61106d3ed077e4b10",
+      "extracted_decimal_prices": {
+        "home": 7.5,
+        "draw": 4.0,
+        "away": 1.4761904761904763
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "4987d56aaf6389aea28028cf6ea55e9645ef0b15153012807ff1f76036c8ac28"
+    },
+    {
+      "fixture_id": "espn:por.1:401885377",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-05T18:00:00Z",
+      "home_team_id": "12215",
+      "away_team_id": "437",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-69c70998231f4c1f91e5833dd3a70183",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.451956+00:00",
+      "raw_body_sha256": "76e1d8c0784131731f2d86094d9734cc84d85f228039bd44e8290a792964974d",
+      "receipt_sha256": "d3a24a95f8890f6f46169218a232284832c84c07b8a032f61106d3ed077e4b10",
+      "extracted_decimal_prices": {
+        "home": 1.4878048780487805,
+        "away": 2.45
+      },
+      "extracted_side_lines": {
+        "home": 1.5,
+        "away": -1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "52e529865fafd744eb93612a20dfd65b1804a037c9cc40aaa3ac1748a7079a3a"
+    },
+    {
+      "fixture_id": "espn:por.1:401885377",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-05T18:00:00Z",
+      "home_team_id": "12215",
+      "away_team_id": "437",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-69c70998231f4c1f91e5833dd3a70183",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.451956+00:00",
+      "raw_body_sha256": "76e1d8c0784131731f2d86094d9734cc84d85f228039bd44e8290a792964974d",
+      "receipt_sha256": "d3a24a95f8890f6f46169218a232284832c84c07b8a032f61106d3ed077e4b10",
+      "extracted_decimal_prices": {
+        "over": 2.1,
+        "under": 1.6666666666666665
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "b6c4a2dbdea18faf32e3efa2064257b09e63859401fb4d1b69f30f67034a8f7a"
+    },
+    {
+      "fixture_id": "espn:por.1:401885382",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-05T20:30:00Z",
+      "home_team_id": "2994",
+      "away_team_id": "15784",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-69c70998231f4c1f91e5833dd3a70183",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.451956+00:00",
+      "raw_body_sha256": "76e1d8c0784131731f2d86094d9734cc84d85f228039bd44e8290a792964974d",
+      "receipt_sha256": "d3a24a95f8890f6f46169218a232284832c84c07b8a032f61106d3ed077e4b10",
+      "extracted_decimal_prices": {
+        "home": 1.5128205128205128,
+        "draw": 4.2,
+        "away": 6.5
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "ae5aaa3b395bc86e1ce4854e8d34817c59d8fb0e4fc2cb817d77f491790cbc92"
+    },
+    {
+      "fixture_id": "espn:por.1:401885382",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-05T20:30:00Z",
+      "home_team_id": "2994",
+      "away_team_id": "15784",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-69c70998231f4c1f91e5833dd3a70183",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.451956+00:00",
+      "raw_body_sha256": "76e1d8c0784131731f2d86094d9734cc84d85f228039bd44e8290a792964974d",
+      "receipt_sha256": "d3a24a95f8890f6f46169218a232284832c84c07b8a032f61106d3ed077e4b10",
+      "extracted_decimal_prices": {
+        "home": 2.45,
+        "away": 1.4878048780487805
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "34932abeb44416ac9e630eb472f990e81c877b4e52e76f2e1f2e31237854f001"
+    },
+    {
+      "fixture_id": "espn:por.1:401885382",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-05T20:30:00Z",
+      "home_team_id": "2994",
+      "away_team_id": "15784",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-69c70998231f4c1f91e5833dd3a70183",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.451956+00:00",
+      "raw_body_sha256": "76e1d8c0784131731f2d86094d9734cc84d85f228039bd44e8290a792964974d",
+      "receipt_sha256": "d3a24a95f8890f6f46169218a232284832c84c07b8a032f61106d3ed077e4b10",
+      "extracted_decimal_prices": {
+        "over": 1.8695652173913042,
+        "under": 1.8695652173913042
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "ebad156f4aa429392373b3929bf722066e71f38b116e8eb9122c1fb178f378df"
+    },
+    {
+      "fixture_id": "espn:por.1:401885378",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-06T15:30:00Z",
+      "home_team_id": "3822",
+      "away_team_id": "21581",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-b8dc2cdc702844a591f147582dfdab71",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.547978+00:00",
+      "raw_body_sha256": "8d2775cca3a1a730e7e4c9db0fac21025900df29fb3a757dcc58cb57c7aa888e",
+      "receipt_sha256": "730667e2fbfaa3d2b42d57dbb47361751c254c3b84df500c8c562801d07dc28f",
+      "extracted_decimal_prices": {
+        "home": 2.25,
+        "draw": 3.3,
+        "away": 3.25
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "1d0411dcbbb549c8ffa3e53b6ba5adc745fac131b1d4f87cf2a8c59eec5fb343"
+    },
+    {
+      "fixture_id": "espn:por.1:401885378",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-06T15:30:00Z",
+      "home_team_id": "3822",
+      "away_team_id": "21581",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-b8dc2cdc702844a591f147582dfdab71",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.547978+00:00",
+      "raw_body_sha256": "8d2775cca3a1a730e7e4c9db0fac21025900df29fb3a757dcc58cb57c7aa888e",
+      "receipt_sha256": "730667e2fbfaa3d2b42d57dbb47361751c254c3b84df500c8c562801d07dc28f",
+      "extracted_decimal_prices": {
+        "home": 2.15,
+        "away": 1.625
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "b85680d491623434ff8651d95d5d27f4dae84b5241c98da4ebca1aaccaa23525"
+    },
+    {
+      "fixture_id": "espn:por.1:401885378",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-06T15:30:00Z",
+      "home_team_id": "3822",
+      "away_team_id": "21581",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-b8dc2cdc702844a591f147582dfdab71",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.547978+00:00",
+      "raw_body_sha256": "8d2775cca3a1a730e7e4c9db0fac21025900df29fb3a757dcc58cb57c7aa888e",
+      "receipt_sha256": "730667e2fbfaa3d2b42d57dbb47361751c254c3b84df500c8c562801d07dc28f",
+      "extracted_decimal_prices": {
+        "over": 2.0,
+        "under": 1.7692307692307692
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "5e7bf5effa5dc09e32393df651a777085347a6dec4490262b40f53361b1f0ddd"
+    },
+    {
+      "fixture_id": "espn:por.1:401885380",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-06T20:30:00Z",
+      "home_team_id": "12698",
+      "away_team_id": "21607",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-b8dc2cdc702844a591f147582dfdab71",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.547978+00:00",
+      "raw_body_sha256": "8d2775cca3a1a730e7e4c9db0fac21025900df29fb3a757dcc58cb57c7aa888e",
+      "receipt_sha256": "730667e2fbfaa3d2b42d57dbb47361751c254c3b84df500c8c562801d07dc28f",
+      "extracted_decimal_prices": {
+        "home": 1.9523809523809523,
+        "draw": 3.25,
+        "away": 3.95
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/3/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/3/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "e204b24286d014459eaa57f827cc69411a79edd2d378249514706b78c7baccbe"
+    },
+    {
+      "fixture_id": "espn:por.1:401885380",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-06T20:30:00Z",
+      "home_team_id": "12698",
+      "away_team_id": "21607",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-b8dc2cdc702844a591f147582dfdab71",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.547978+00:00",
+      "raw_body_sha256": "8d2775cca3a1a730e7e4c9db0fac21025900df29fb3a757dcc58cb57c7aa888e",
+      "receipt_sha256": "730667e2fbfaa3d2b42d57dbb47361751c254c3b84df500c8c562801d07dc28f",
+      "extracted_decimal_prices": {
+        "home": 1.9090909090909092,
+        "away": 1.7692307692307692
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/3/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "6dcb4b21418fe638fcd37518fd3dd3be20b89a34c08d6029b89e6edd83781d72"
+    },
+    {
+      "fixture_id": "espn:por.1:401885380",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-06T20:30:00Z",
+      "home_team_id": "12698",
+      "away_team_id": "21607",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-b8dc2cdc702844a591f147582dfdab71",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.547978+00:00",
+      "raw_body_sha256": "8d2775cca3a1a730e7e4c9db0fac21025900df29fb3a757dcc58cb57c7aa888e",
+      "receipt_sha256": "730667e2fbfaa3d2b42d57dbb47361751c254c3b84df500c8c562801d07dc28f",
+      "extracted_decimal_prices": {
+        "over": 1.9523809523809523,
+        "under": 1.7692307692307692
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/3/competitions/0/odds/0/total/over/close",
+        "under": "/events/3/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "0d159071fc262fb0864e15ab09443d4a76085d456c55cd00c2c6a912a95a3e26"
+    },
+    {
+      "fixture_id": "espn:por.1:401885381",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-06T18:00:00Z",
+      "home_team_id": "12216",
+      "away_team_id": "5309",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-b8dc2cdc702844a591f147582dfdab71",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.547978+00:00",
+      "raw_body_sha256": "8d2775cca3a1a730e7e4c9db0fac21025900df29fb3a757dcc58cb57c7aa888e",
+      "receipt_sha256": "730667e2fbfaa3d2b42d57dbb47361751c254c3b84df500c8c562801d07dc28f",
+      "extracted_decimal_prices": {
+        "home": 3.25,
+        "draw": 3.4,
+        "away": 2.15
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "9cec8ce7c52c01008fd0d4fc836d82e4e5f71467f58ac13d0c427b8b10884988"
+    },
+    {
+      "fixture_id": "espn:por.1:401885381",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-06T18:00:00Z",
+      "home_team_id": "12216",
+      "away_team_id": "5309",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-b8dc2cdc702844a591f147582dfdab71",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.547978+00:00",
+      "raw_body_sha256": "8d2775cca3a1a730e7e4c9db0fac21025900df29fb3a757dcc58cb57c7aa888e",
+      "receipt_sha256": "730667e2fbfaa3d2b42d57dbb47361751c254c3b84df500c8c562801d07dc28f",
+      "extracted_decimal_prices": {
+        "home": 1.6666666666666665,
+        "away": 2.05
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "74c55e062823bf72ed022d2beb259001afed86708cb327bec93d2b8ea1fafc6c"
+    },
+    {
+      "fixture_id": "espn:por.1:401885381",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-06T18:00:00Z",
+      "home_team_id": "12216",
+      "away_team_id": "5309",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-b8dc2cdc702844a591f147582dfdab71",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.547978+00:00",
+      "raw_body_sha256": "8d2775cca3a1a730e7e4c9db0fac21025900df29fb3a757dcc58cb57c7aa888e",
+      "receipt_sha256": "730667e2fbfaa3d2b42d57dbb47361751c254c3b84df500c8c562801d07dc28f",
+      "extracted_decimal_prices": {
+        "over": 1.7142857142857144,
+        "under": 2.0
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "7534e1d40f23ae71d45c6b051c65d58086197fa5d2e0e633a1c8ae370d8dc29b"
+    },
+    {
+      "fixture_id": "espn:por.1:401885383",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-06T15:30:00Z",
+      "home_team_id": "21610",
+      "away_team_id": "3699",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-b8dc2cdc702844a591f147582dfdab71",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.547978+00:00",
+      "raw_body_sha256": "8d2775cca3a1a730e7e4c9db0fac21025900df29fb3a757dcc58cb57c7aa888e",
+      "receipt_sha256": "730667e2fbfaa3d2b42d57dbb47361751c254c3b84df500c8c562801d07dc28f",
+      "extracted_decimal_prices": {
+        "home": 2.85,
+        "draw": 3.25,
+        "away": 2.5
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "5114327b65afba0d8cc973a37495e3e5a1c0bd91af9e8713cb29c02492d9ed9f"
+    },
+    {
+      "fixture_id": "espn:por.1:401885383",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-06T15:30:00Z",
+      "home_team_id": "21610",
+      "away_team_id": "3699",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-b8dc2cdc702844a591f147582dfdab71",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.547978+00:00",
+      "raw_body_sha256": "8d2775cca3a1a730e7e4c9db0fac21025900df29fb3a757dcc58cb57c7aa888e",
+      "receipt_sha256": "730667e2fbfaa3d2b42d57dbb47361751c254c3b84df500c8c562801d07dc28f",
+      "extracted_decimal_prices": {
+        "home": 1.5128205128205128,
+        "away": 2.35
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "7373f198ac794e3c9a0648ba33a484cd0e14944a31f08317619c4aaf03419194"
+    },
+    {
+      "fixture_id": "espn:por.1:401885383",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2026-12-06T15:30:00Z",
+      "home_team_id": "21610",
+      "away_team_id": "3699",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-b8dc2cdc702844a591f147582dfdab71",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.547978+00:00",
+      "raw_body_sha256": "8d2775cca3a1a730e7e4c9db0fac21025900df29fb3a757dcc58cb57c7aa888e",
+      "receipt_sha256": "730667e2fbfaa3d2b42d57dbb47361751c254c3b84df500c8c562801d07dc28f",
+      "extracted_decimal_prices": {
+        "over": 2.0,
+        "under": 1.7407407407407407
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "bd3256a5b5ae0281c4e80d1fd6ceeadf2531242f6930859ef40d5ea2d1c89342"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875523",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-05T17:45:00Z",
+      "home_team_id": "151",
+      "away_team_id": "147",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f40d4acd55164f678204433a1693ecbf",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.763091+00:00",
+      "raw_body_sha256": "40afa18e3a7eefe96cb784df105c63afb621f99459d25c02e4b5f8b5ccd56520",
+      "receipt_sha256": "3b39cb9a3a1514bed547f3949ae12cbd212ef935ee218fba4441eb08532f7f93",
+      "extracted_decimal_prices": {
+        "home": 2.9,
+        "draw": 3.95,
+        "away": 2.2
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "c8124ac48c35fe29784dd0fa385f85fafc13f447a104616a72d8b00a073af6b1"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875523",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-05T17:45:00Z",
+      "home_team_id": "151",
+      "away_team_id": "147",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f40d4acd55164f678204433a1693ecbf",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.763091+00:00",
+      "raw_body_sha256": "40afa18e3a7eefe96cb784df105c63afb621f99459d25c02e4b5f8b5ccd56520",
+      "receipt_sha256": "3b39cb9a3a1514bed547f3949ae12cbd212ef935ee218fba4441eb08532f7f93",
+      "extracted_decimal_prices": {
+        "home": 1.6666666666666665,
+        "away": 2.1
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "0ccb3a87e6b9ba1a7508f1de8dab5c168f40f9b8be0f4d891e30fe35f56a9f87"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875523",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-05T17:45:00Z",
+      "home_team_id": "151",
+      "away_team_id": "147",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f40d4acd55164f678204433a1693ecbf",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.763091+00:00",
+      "raw_body_sha256": "40afa18e3a7eefe96cb784df105c63afb621f99459d25c02e4b5f8b5ccd56520",
+      "receipt_sha256": "3b39cb9a3a1514bed547f3949ae12cbd212ef935ee218fba4441eb08532f7f93",
+      "extracted_decimal_prices": {
+        "over": 1.8695652173913042,
+        "under": 1.8695652173913042
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "ee67fc296e69f8c511dff098669297e5dc3602c47dc0758c20b25803504eaa7b"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875526",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-05T20:00:00Z",
+      "home_team_id": "143",
+      "away_team_id": "2565",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f40d4acd55164f678204433a1693ecbf",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.763091+00:00",
+      "raw_body_sha256": "40afa18e3a7eefe96cb784df105c63afb621f99459d25c02e4b5f8b5ccd56520",
+      "receipt_sha256": "3b39cb9a3a1514bed547f3949ae12cbd212ef935ee218fba4441eb08532f7f93",
+      "extracted_decimal_prices": {
+        "home": 2.35,
+        "draw": 3.5,
+        "away": 2.9
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/3/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/3/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "aebeace17f748979369b7667b842703d03b7c304547bef1bf4e190bf2f883495"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875526",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-05T20:00:00Z",
+      "home_team_id": "143",
+      "away_team_id": "2565",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f40d4acd55164f678204433a1693ecbf",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.763091+00:00",
+      "raw_body_sha256": "40afa18e3a7eefe96cb784df105c63afb621f99459d25c02e4b5f8b5ccd56520",
+      "receipt_sha256": "3b39cb9a3a1514bed547f3949ae12cbd212ef935ee218fba4441eb08532f7f93",
+      "extracted_decimal_prices": {
+        "home": 2.25,
+        "away": 1.5714285714285714
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/3/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "781f620e40c399721d864bed32bd7478d4573e18d9a583e8fc806670f7e363d7"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875526",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-05T20:00:00Z",
+      "home_team_id": "143",
+      "away_team_id": "2565",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f40d4acd55164f678204433a1693ecbf",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.763091+00:00",
+      "raw_body_sha256": "40afa18e3a7eefe96cb784df105c63afb621f99459d25c02e4b5f8b5ccd56520",
+      "receipt_sha256": "3b39cb9a3a1514bed547f3949ae12cbd212ef935ee218fba4441eb08532f7f93",
+      "extracted_decimal_prices": {
+        "over": 1.6896551724137931,
+        "under": 2.1
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/3/competitions/0/odds/0/total/over/close",
+        "under": "/events/3/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "11c83fc8b0a713808926e733f01dee8f69289fd33c0b7dc934ede6c1c3d87153"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875527",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-05T19:00:00Z",
+      "home_team_id": "140",
+      "away_team_id": "148",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f40d4acd55164f678204433a1693ecbf",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.763091+00:00",
+      "raw_body_sha256": "40afa18e3a7eefe96cb784df105c63afb621f99459d25c02e4b5f8b5ccd56520",
+      "receipt_sha256": "3b39cb9a3a1514bed547f3949ae12cbd212ef935ee218fba4441eb08532f7f93",
+      "extracted_decimal_prices": {
+        "home": 2.95,
+        "draw": 4.0,
+        "away": 2.15
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "c4c050d081be91a5c07f9ae4508df148356af6f49d0b2fb13e3c31298e8fcb6f"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875527",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-05T19:00:00Z",
+      "home_team_id": "140",
+      "away_team_id": "148",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f40d4acd55164f678204433a1693ecbf",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.763091+00:00",
+      "raw_body_sha256": "40afa18e3a7eefe96cb784df105c63afb621f99459d25c02e4b5f8b5ccd56520",
+      "receipt_sha256": "3b39cb9a3a1514bed547f3949ae12cbd212ef935ee218fba4441eb08532f7f93",
+      "extracted_decimal_prices": {
+        "home": 1.6896551724137931,
+        "away": 2.05
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "d5697c4896e3a3761ca381e771c08f767050facc810db0f62b0962efed23ae96"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875527",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-05T19:00:00Z",
+      "home_team_id": "140",
+      "away_team_id": "148",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f40d4acd55164f678204433a1693ecbf",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.763091+00:00",
+      "raw_body_sha256": "40afa18e3a7eefe96cb784df105c63afb621f99459d25c02e4b5f8b5ccd56520",
+      "receipt_sha256": "3b39cb9a3a1514bed547f3949ae12cbd212ef935ee218fba4441eb08532f7f93",
+      "extracted_decimal_prices": {
+        "over": 1.9090909090909092,
+        "under": 1.8333333333333335
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "dfb774d9e42bf5eec589b442eb6b4b926243ad428e9b248dd2000b0781a96509"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875524",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-06T11:15:00Z",
+      "home_team_id": "146",
+      "away_team_id": "3736",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f5dd3dfcf52142cebf65821e58bf6ad7",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.822771+00:00",
+      "raw_body_sha256": "9c7d73a1467a5310922010feb737d8bb2832a84254348d5384bd580b9013b483",
+      "receipt_sha256": "e141c38bfb44fa916b05ede3563fb58fbb75a3b34a8edda0dcf822853b1ef226",
+      "extracted_decimal_prices": {
+        "home": 1.5714285714285714,
+        "draw": 4.7,
+        "away": 4.9
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "a240acdfd29c06de7be6551bf9ab07581e40879fbd3398887955a0f56300a523"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875524",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-06T11:15:00Z",
+      "home_team_id": "146",
+      "away_team_id": "3736",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f5dd3dfcf52142cebf65821e58bf6ad7",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.822771+00:00",
+      "raw_body_sha256": "9c7d73a1467a5310922010feb737d8bb2832a84254348d5384bd580b9013b483",
+      "receipt_sha256": "e141c38bfb44fa916b05ede3563fb58fbb75a3b34a8edda0dcf822853b1ef226",
+      "extracted_decimal_prices": {
+        "home": 2.3,
+        "away": 1.5555555555555556
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "33c638d9ac289ebf76815c45fec4009a327c7444aa303d300225e58b191655f7"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875524",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-06T11:15:00Z",
+      "home_team_id": "146",
+      "away_team_id": "3736",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f5dd3dfcf52142cebf65821e58bf6ad7",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.822771+00:00",
+      "raw_body_sha256": "9c7d73a1467a5310922010feb737d8bb2832a84254348d5384bd580b9013b483",
+      "receipt_sha256": "e141c38bfb44fa916b05ede3563fb58fbb75a3b34a8edda0dcf822853b1ef226",
+      "extracted_decimal_prices": {
+        "over": 1.8333333333333335,
+        "under": 1.8695652173913042
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "7933a720267972b658b86011054ea573bef6f695e66db6ce66355daf8ac6b548"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875525",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-06T13:30:00Z",
+      "home_team_id": "3706",
+      "away_team_id": "152",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f5dd3dfcf52142cebf65821e58bf6ad7",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.822771+00:00",
+      "raw_body_sha256": "9c7d73a1467a5310922010feb737d8bb2832a84254348d5384bd580b9013b483",
+      "receipt_sha256": "e141c38bfb44fa916b05ede3563fb58fbb75a3b34a8edda0dcf822853b1ef226",
+      "extracted_decimal_prices": {
+        "home": 4.9,
+        "draw": 4.4,
+        "away": 1.5882352941176472
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "3a0182f3cdfb40637cfecf628d46cd7e82a02d4804f1b1b6965c7ce732d23bf8"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875525",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-06T13:30:00Z",
+      "home_team_id": "3706",
+      "away_team_id": "152",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f5dd3dfcf52142cebf65821e58bf6ad7",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.822771+00:00",
+      "raw_body_sha256": "9c7d73a1467a5310922010feb737d8bb2832a84254348d5384bd580b9013b483",
+      "receipt_sha256": "e141c38bfb44fa916b05ede3563fb58fbb75a3b34a8edda0dcf822853b1ef226",
+      "extracted_decimal_prices": {
+        "home": 2.3,
+        "away": 1.5555555555555556
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "f57351fb15b3fa16a61ac4f3d39d53f8c564aafb7332fc20eb4e1912696c5a5e"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875525",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-06T13:30:00Z",
+      "home_team_id": "3706",
+      "away_team_id": "152",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f5dd3dfcf52142cebf65821e58bf6ad7",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.822771+00:00",
+      "raw_body_sha256": "9c7d73a1467a5310922010feb737d8bb2832a84254348d5384bd580b9013b483",
+      "receipt_sha256": "e141c38bfb44fa916b05ede3563fb58fbb75a3b34a8edda0dcf822853b1ef226",
+      "extracted_decimal_prices": {
+        "over": 1.9523809523809523,
+        "under": 1.7692307692307692
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "8388d2bf648cf9d645e61e50523e45a84294a84e0c655e9aa46b94c869c24122"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875528",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-06T13:30:00Z",
+      "home_team_id": "139",
+      "away_team_id": "153",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f5dd3dfcf52142cebf65821e58bf6ad7",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.822771+00:00",
+      "raw_body_sha256": "9c7d73a1467a5310922010feb737d8bb2832a84254348d5384bd580b9013b483",
+      "receipt_sha256": "e141c38bfb44fa916b05ede3563fb58fbb75a3b34a8edda0dcf822853b1ef226",
+      "extracted_decimal_prices": {
+        "home": 1.3333333333333333,
+        "draw": 6.0,
+        "away": 7.0
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "66ec1c4e57cace4d9d3e356ab05233e40cca15557e8315f0db111e4405d66353"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875528",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-06T13:30:00Z",
+      "home_team_id": "139",
+      "away_team_id": "153",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f5dd3dfcf52142cebf65821e58bf6ad7",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.822771+00:00",
+      "raw_body_sha256": "9c7d73a1467a5310922010feb737d8bb2832a84254348d5384bd580b9013b483",
+      "receipt_sha256": "e141c38bfb44fa916b05ede3563fb58fbb75a3b34a8edda0dcf822853b1ef226",
+      "extracted_decimal_prices": {
+        "home": 1.8,
+        "away": 1.9090909090909092
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "d838f1803561b9dcbee6aae63ac7ec0f7bd90bc1927e70d6054595fa9657ab31"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875528",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-06T13:30:00Z",
+      "home_team_id": "139",
+      "away_team_id": "153",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f5dd3dfcf52142cebf65821e58bf6ad7",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.822771+00:00",
+      "raw_body_sha256": "9c7d73a1467a5310922010feb737d8bb2832a84254348d5384bd580b9013b483",
+      "receipt_sha256": "e141c38bfb44fa916b05ede3563fb58fbb75a3b34a8edda0dcf822853b1ef226",
+      "extracted_decimal_prices": {
+        "over": 1.7692307692307692,
+        "under": 1.9523809523809523
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "1e05c991b4b2fcc517887481d8fd7001d72af245b92db999a07a05267b95dc42"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875529",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-06T15:45:00Z",
+      "home_team_id": "2726",
+      "away_team_id": "2566",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f5dd3dfcf52142cebf65821e58bf6ad7",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.822771+00:00",
+      "raw_body_sha256": "9c7d73a1467a5310922010feb737d8bb2832a84254348d5384bd580b9013b483",
+      "receipt_sha256": "e141c38bfb44fa916b05ede3563fb58fbb75a3b34a8edda0dcf822853b1ef226",
+      "extracted_decimal_prices": {
+        "home": 2.4,
+        "draw": 3.55,
+        "away": 2.8
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/3/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/3/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "7bdca9b9028d06d3bbe6e3eb4e109a64133af337ebe7a4fcc5c625a9fca720f5"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875529",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-06T15:45:00Z",
+      "home_team_id": "2726",
+      "away_team_id": "2566",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f5dd3dfcf52142cebf65821e58bf6ad7",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.822771+00:00",
+      "raw_body_sha256": "9c7d73a1467a5310922010feb737d8bb2832a84254348d5384bd580b9013b483",
+      "receipt_sha256": "e141c38bfb44fa916b05ede3563fb58fbb75a3b34a8edda0dcf822853b1ef226",
+      "extracted_decimal_prices": {
+        "home": 2.25,
+        "away": 1.5714285714285714
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/3/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "7e95dab2244f9637a964268f2c7ef63f93004f2c0c29f27d48188fd8f17f9766"
+    },
+    {
+      "fixture_id": "espn:ned.1:401875529",
+      "competition": "Dutch Eredivisie",
+      "kickoff_utc": "2026-12-06T15:45:00Z",
+      "home_team_id": "2726",
+      "away_team_id": "2566",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ned.1-f5dd3dfcf52142cebf65821e58bf6ad7",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:02.822771+00:00",
+      "raw_body_sha256": "9c7d73a1467a5310922010feb737d8bb2832a84254348d5384bd580b9013b483",
+      "receipt_sha256": "e141c38bfb44fa916b05ede3563fb58fbb75a3b34a8edda0dcf822853b1ef226",
+      "extracted_decimal_prices": {
+        "over": 1.6451612903225805,
+        "under": 2.15
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/3/competitions/0/odds/0/total/over/close",
+        "under": "/events/3/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "af07393fd3759d61760c9f1b6bbb0e614b8c6bfa693b27aa409c6d903b61a83c"
+    },
+    {
+      "fixture_id": "espn:aus.1:401892131",
+      "competition": "Australian A-League Men",
+      "kickoff_utc": "2026-12-06T02:00:00Z",
+      "home_team_id": "8352",
+      "away_team_id": "5321",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-aus.1-f0d56b6fa6b74922bf64faecc0d64724",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:03.072920+00:00",
+      "raw_body_sha256": "5622a935500a9acb05340fc1aaa8044047c8e55cd5f8403e5dec3d3e5a768b74",
+      "receipt_sha256": "361eef27b7e73a824791db0051b45db60c072077474fb15a65216935d8a21327",
+      "extracted_decimal_prices": {
+        "home": 1.9090909090909092,
+        "draw": 4.0,
+        "away": 3.45
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "96f3b01652734e361afc7f88766178abee2ee5b4520917fb3189f52d0a49739d"
+    },
+    {
+      "fixture_id": "espn:aus.1:401892131",
+      "competition": "Australian A-League Men",
+      "kickoff_utc": "2026-12-06T02:00:00Z",
+      "home_team_id": "8352",
+      "away_team_id": "5321",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-aus.1-f0d56b6fa6b74922bf64faecc0d64724",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:03.072920+00:00",
+      "raw_body_sha256": "5622a935500a9acb05340fc1aaa8044047c8e55cd5f8403e5dec3d3e5a768b74",
+      "receipt_sha256": "361eef27b7e73a824791db0051b45db60c072077474fb15a65216935d8a21327",
+      "extracted_decimal_prices": {
+        "home": 1.8695652173913042,
+        "away": 1.8333333333333335
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "8c9b781c06ce7cc0c206a0bfa1eadfe696309c5a0bc4ea667eda6b9d9019955d"
+    },
+    {
+      "fixture_id": "espn:aus.1:401892131",
+      "competition": "Australian A-League Men",
+      "kickoff_utc": "2026-12-06T02:00:00Z",
+      "home_team_id": "8352",
+      "away_team_id": "5321",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-aus.1-f0d56b6fa6b74922bf64faecc0d64724",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:03.072920+00:00",
+      "raw_body_sha256": "5622a935500a9acb05340fc1aaa8044047c8e55cd5f8403e5dec3d3e5a768b74",
+      "receipt_sha256": "361eef27b7e73a824791db0051b45db60c072077474fb15a65216935d8a21327",
+      "extracted_decimal_prices": {
+        "over": 2.25,
+        "under": 1.5882352941176472
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "e6a1f1c75b3ebe1c6f92b78b12d5cd05fe5c85c2768ceadb3c53c3296185ea30"
+    },
+    {
+      "fixture_id": "espn:aus.1:401892129",
+      "competition": "Australian A-League Men",
+      "kickoff_utc": "2026-12-06T06:00:00Z",
+      "home_team_id": "5327",
+      "away_team_id": "5328",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-aus.1-3bf7e403e50e43ae84d1c52c1fe5fa60",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:03.149901+00:00",
+      "raw_body_sha256": "5944e32a1a3b6dad4bbcf5c4adfcb3e11c3a111f8e33237a2330bebb63f1de33",
+      "receipt_sha256": "ec76dd2967f90cdc3315d8c184aa2d60b72ed010e78923796ae752fd1876b715",
+      "extracted_decimal_prices": {
+        "home": 2.35,
+        "draw": 3.45,
+        "away": 2.9
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "477fbf43889e64ea2bd7e41be8f6cd23f391bac41ef5f06a310c5c3771f1c730"
+    },
+    {
+      "fixture_id": "espn:aus.1:401892129",
+      "competition": "Australian A-League Men",
+      "kickoff_utc": "2026-12-06T06:00:00Z",
+      "home_team_id": "5327",
+      "away_team_id": "5328",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-aus.1-3bf7e403e50e43ae84d1c52c1fe5fa60",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:03.149901+00:00",
+      "raw_body_sha256": "5944e32a1a3b6dad4bbcf5c4adfcb3e11c3a111f8e33237a2330bebb63f1de33",
+      "receipt_sha256": "ec76dd2967f90cdc3315d8c184aa2d60b72ed010e78923796ae752fd1876b715",
+      "extracted_decimal_prices": {
+        "home": 2.25,
+        "away": 1.5714285714285714
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "82f1dd1fbaddb946cb295f9eb0236b31b33dae81f42ba0193d9ea9fab7bbe791"
+    },
+    {
+      "fixture_id": "espn:aus.1:401892129",
+      "competition": "Australian A-League Men",
+      "kickoff_utc": "2026-12-06T06:00:00Z",
+      "home_team_id": "5327",
+      "away_team_id": "5328",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-aus.1-3bf7e403e50e43ae84d1c52c1fe5fa60",
+      "capture_retrieved_at_utc": "2026-12-05T17:14:03.149901+00:00",
+      "raw_body_sha256": "5944e32a1a3b6dad4bbcf5c4adfcb3e11c3a111f8e33237a2330bebb63f1de33",
+      "receipt_sha256": "ec76dd2967f90cdc3315d8c184aa2d60b72ed010e78923796ae752fd1876b715",
+      "extracted_decimal_prices": {
+        "over": 1.7407407407407407,
+        "under": 2.0
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "abf9b23329c2e5eba6defe9e17eab1bdfd4672fc34195a87bf384c0efca6811d"
     }
   ],
   "source_timestamp_semantics": "LOCAL_CAPTURE_TIME_NOT_BOOKMAKER_QUOTE_TIME",
