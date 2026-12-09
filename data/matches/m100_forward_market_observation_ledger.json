@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "status": "CAPTURED_MARKET_OBSERVATIONS_UNAUTHENTICATED",
-  "current_forward_index_sha256": "01c5491b34ab99e16cf9257beb959929909775fa3220393d9ce3569ba110b99e",
+  "current_forward_index_sha256": "cb6437f96f2ccc1e5894e8d05282cca9bb31a26ed1a8b21bc3b128a3e139172f",
   "source_byte_audit_status": "LOCAL_RAW_BYTES_VERIFIED_SOURCE_UNAUTHENTICATED",
-  "observations_added_this_capture": 39,
-  "observations_total": 1230,
+  "observations_added_this_capture": 15,
+  "observations_total": 1245,
   "fixtures_with_observations": 181,
   "observations_by_market": {
-    "moneyline": 410,
-    "pointSpread": 410,
-    "total": 410
+    "moneyline": 415,
+    "pointSpread": 415,
+    "total": 415
   },
   "observations": [
     {
@@ -41421,6 +41421,511 @@
       "independent_bookmaker_source_verified": false,
       "production_eligible": false,
       "observation_sha256": "7a2752be3ed87de50c2155ee5966925389ccef4bcd931ee40b724a160edcce87"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880101",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-09T20:00:00Z",
+      "home_team_id": "376",
+      "away_team_id": "379",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-7c60cc1946c24959bd5d0542e8231227",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:42.489020+00:00",
+      "raw_body_sha256": "f955a13a07463b92685ff30abf0d84742974add6d4017723a94eeed692f695a5",
+      "receipt_sha256": "355db1e3a0a43817db800f700a2b05dd1163c0d03e4ebc29b0d3c3bcd30fa035",
+      "extracted_decimal_prices": {
+        "home": 1.606060606060606,
+        "draw": 4.4,
+        "away": 5.0
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/3/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/3/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "451b15792697290e65b33287e3d75285ecfaa7ab44045d8c2ac86afe9c007787"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880101",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-09T20:00:00Z",
+      "home_team_id": "376",
+      "away_team_id": "379",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-7c60cc1946c24959bd5d0542e8231227",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:42.489020+00:00",
+      "raw_body_sha256": "f955a13a07463b92685ff30abf0d84742974add6d4017723a94eeed692f695a5",
+      "receipt_sha256": "355db1e3a0a43817db800f700a2b05dd1163c0d03e4ebc29b0d3c3bcd30fa035",
+      "extracted_decimal_prices": {
+        "home": 1.5555555555555556,
+        "away": 2.3
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/3/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "83442580346522cfe2cf59d93e15a36ed10853fe3f415b222c9068140d1912e7"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880101",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-09T20:00:00Z",
+      "home_team_id": "376",
+      "away_team_id": "379",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-7c60cc1946c24959bd5d0542e8231227",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:42.489020+00:00",
+      "raw_body_sha256": "f955a13a07463b92685ff30abf0d84742974add6d4017723a94eeed692f695a5",
+      "receipt_sha256": "355db1e3a0a43817db800f700a2b05dd1163c0d03e4ebc29b0d3c3bcd30fa035",
+      "extracted_decimal_prices": {
+        "over": 2.35,
+        "under": 1.5714285714285714
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/3/competitions/0/odds/0/total/over/close",
+        "under": "/events/3/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "2249d252aadc50fefa7c9eadd97ad8bc8b3d82dc3868a63e616d766f7e213b14"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880102",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-09T19:45:00Z",
+      "home_team_id": "394",
+      "away_team_id": "385",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-7c60cc1946c24959bd5d0542e8231227",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:42.489020+00:00",
+      "raw_body_sha256": "f955a13a07463b92685ff30abf0d84742974add6d4017723a94eeed692f695a5",
+      "receipt_sha256": "355db1e3a0a43817db800f700a2b05dd1163c0d03e4ebc29b0d3c3bcd30fa035",
+      "extracted_decimal_prices": {
+        "home": 3.1,
+        "draw": 3.35,
+        "away": 2.35
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "d2e090c6bc4122952f03f6e7fe3a71568f173789eb74eee55d82e43c613c71d6"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880102",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-09T19:45:00Z",
+      "home_team_id": "394",
+      "away_team_id": "385",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-7c60cc1946c24959bd5d0542e8231227",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:42.489020+00:00",
+      "raw_body_sha256": "f955a13a07463b92685ff30abf0d84742974add6d4017723a94eeed692f695a5",
+      "receipt_sha256": "355db1e3a0a43817db800f700a2b05dd1163c0d03e4ebc29b0d3c3bcd30fa035",
+      "extracted_decimal_prices": {
+        "home": 1.606060606060606,
+        "away": 2.2
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "a01a43a03e7896fe65a3b2fd5f8fa130fad6dcd169839994f6d095e5ce89df76"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880102",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-09T19:45:00Z",
+      "home_team_id": "394",
+      "away_team_id": "385",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-7c60cc1946c24959bd5d0542e8231227",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:42.489020+00:00",
+      "raw_body_sha256": "f955a13a07463b92685ff30abf0d84742974add6d4017723a94eeed692f695a5",
+      "receipt_sha256": "355db1e3a0a43817db800f700a2b05dd1163c0d03e4ebc29b0d3c3bcd30fa035",
+      "extracted_decimal_prices": {
+        "over": 2.1,
+        "under": 1.7142857142857144
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "3823f13553cb395cbe05f557b68f0066f26f802f67d7fcee872a3c8feda331f2"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880103",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-09T19:45:00Z",
+      "home_team_id": "314",
+      "away_team_id": "336",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-7c60cc1946c24959bd5d0542e8231227",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:42.489020+00:00",
+      "raw_body_sha256": "f955a13a07463b92685ff30abf0d84742974add6d4017723a94eeed692f695a5",
+      "receipt_sha256": "355db1e3a0a43817db800f700a2b05dd1163c0d03e4ebc29b0d3c3bcd30fa035",
+      "extracted_decimal_prices": {
+        "home": 3.15,
+        "draw": 3.35,
+        "away": 2.3
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "6235b6ee384064aea8ac0460536702071d1c910e337a627c113c483c788cff83"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880103",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-09T19:45:00Z",
+      "home_team_id": "314",
+      "away_team_id": "336",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-7c60cc1946c24959bd5d0542e8231227",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:42.489020+00:00",
+      "raw_body_sha256": "f955a13a07463b92685ff30abf0d84742974add6d4017723a94eeed692f695a5",
+      "receipt_sha256": "355db1e3a0a43817db800f700a2b05dd1163c0d03e4ebc29b0d3c3bcd30fa035",
+      "extracted_decimal_prices": {
+        "home": 1.606060606060606,
+        "away": 2.2
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "9c0f272f4405726c0251b3bb9df7c0d904ffeb905a17b6132b9e0009f3d4eee8"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880103",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-09T19:45:00Z",
+      "home_team_id": "314",
+      "away_team_id": "336",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-7c60cc1946c24959bd5d0542e8231227",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:42.489020+00:00",
+      "raw_body_sha256": "f955a13a07463b92685ff30abf0d84742974add6d4017723a94eeed692f695a5",
+      "receipt_sha256": "355db1e3a0a43817db800f700a2b05dd1163c0d03e4ebc29b0d3c3bcd30fa035",
+      "extracted_decimal_prices": {
+        "over": 2.05,
+        "under": 1.7407407407407407
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "30ebd9fd8bc9269527bff90f1879af3ba21901d2a11b07f52ad0e37f0ea6780c"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880104",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-09T19:45:00Z",
+      "home_team_id": "374",
+      "away_team_id": "333",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-7c60cc1946c24959bd5d0542e8231227",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:42.489020+00:00",
+      "raw_body_sha256": "f955a13a07463b92685ff30abf0d84742974add6d4017723a94eeed692f695a5",
+      "receipt_sha256": "355db1e3a0a43817db800f700a2b05dd1163c0d03e4ebc29b0d3c3bcd30fa035",
+      "extracted_decimal_prices": {
+        "home": 2.6,
+        "draw": 3.4,
+        "away": 2.7
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "31c716a22631ce0f66d2d23fa0a8df9f932bc395f7d124fc9b112cbba14e76ad"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880104",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-09T19:45:00Z",
+      "home_team_id": "374",
+      "away_team_id": "333",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-7c60cc1946c24959bd5d0542e8231227",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:42.489020+00:00",
+      "raw_body_sha256": "f955a13a07463b92685ff30abf0d84742974add6d4017723a94eeed692f695a5",
+      "receipt_sha256": "355db1e3a0a43817db800f700a2b05dd1163c0d03e4ebc29b0d3c3bcd30fa035",
+      "extracted_decimal_prices": {
+        "home": 2.45,
+        "away": 1.4878048780487805
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "3daf917550ed735bfc9aaced6c453b3797eab54333fa7ef21740b5b63d111c52"
+    },
+    {
+      "fixture_id": "espn:eng.2:401880104",
+      "competition": "English League Championship",
+      "kickoff_utc": "2026-12-09T19:45:00Z",
+      "home_team_id": "374",
+      "away_team_id": "333",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.2-7c60cc1946c24959bd5d0542e8231227",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:42.489020+00:00",
+      "raw_body_sha256": "f955a13a07463b92685ff30abf0d84742974add6d4017723a94eeed692f695a5",
+      "receipt_sha256": "355db1e3a0a43817db800f700a2b05dd1163c0d03e4ebc29b0d3c3bcd30fa035",
+      "extracted_decimal_prices": {
+        "over": 1.9523809523809523,
+        "under": 1.8333333333333335
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "d2e0dcfebb201c4e1f5ac620a1641095256260bfad405b5901e016b4790dde31"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882849",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-09T19:00:00Z",
+      "home_team_id": "101",
+      "away_team_id": "93",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-488aed186f2345f4b37ada123399e6e5",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:44.440236+00:00",
+      "raw_body_sha256": "064caf1ccde3e8205ed95e266f1868adbc6b102d09f0eaa5081e0e23a0d2ca8e",
+      "receipt_sha256": "aff4e3baef7a8a8b4894656cf375b08d33c9c9a5725b5774c7b8c1801859b04f",
+      "extracted_decimal_prices": {
+        "home": 3.05,
+        "draw": 3.25,
+        "away": 2.4
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "e1161839ce0a3b370bfd824eb47a2064493afc1db130af90a76baa6f36b9669a"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882849",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-09T19:00:00Z",
+      "home_team_id": "101",
+      "away_team_id": "93",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-488aed186f2345f4b37ada123399e6e5",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:44.440236+00:00",
+      "raw_body_sha256": "064caf1ccde3e8205ed95e266f1868adbc6b102d09f0eaa5081e0e23a0d2ca8e",
+      "receipt_sha256": "aff4e3baef7a8a8b4894656cf375b08d33c9c9a5725b5774c7b8c1801859b04f",
+      "extracted_decimal_prices": {
+        "home": 1.5405405405405406,
+        "away": 2.3
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "402e876f7316f7db4fe0151d8d236bbba5caa53bfd4f0496ee1957bfda449d62"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882849",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2026-12-09T19:00:00Z",
+      "home_team_id": "101",
+      "away_team_id": "93",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-488aed186f2345f4b37ada123399e6e5",
+      "capture_retrieved_at_utc": "2026-12-09T01:51:44.440236+00:00",
+      "raw_body_sha256": "064caf1ccde3e8205ed95e266f1868adbc6b102d09f0eaa5081e0e23a0d2ca8e",
+      "receipt_sha256": "aff4e3baef7a8a8b4894656cf375b08d33c9c9a5725b5774c7b8c1801859b04f",
+      "extracted_decimal_prices": {
+        "over": 2.1,
+        "under": 1.7407407407407407
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "7557d293d21aa190140eda5427972f2f9eb5a9038e81e6560758e423900d749f"
     }
   ],
   "source_timestamp_semantics": "LOCAL_CAPTURE_TIME_NOT_BOOKMAKER_QUOTE_TIME",
