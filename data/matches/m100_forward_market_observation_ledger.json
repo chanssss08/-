@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "status": "CAPTURED_MARKET_OBSERVATIONS_UNAUTHENTICATED",
-  "current_forward_index_sha256": "266feaebcac87503dc49d3550df5c769df33af23b5daf65f578d44fa58a4ed97",
+  "current_forward_index_sha256": "590722ea0ae90658726b4de26ffa65b0e8e3488d7cc315564e5ae41af5a1ec5c",
   "source_byte_audit_status": "LOCAL_RAW_BYTES_VERIFIED_SOURCE_UNAUTHENTICATED",
-  "observations_added_this_capture": 0,
-  "observations_total": 1896,
-  "fixtures_with_observations": 265,
+  "observations_added_this_capture": 6,
+  "observations_total": 1902,
+  "fixtures_with_observations": 267,
   "observations_by_market": {
-    "moneyline": 632,
-    "pointSpread": 632,
-    "total": 632
+    "moneyline": 634,
+    "pointSpread": 634,
+    "total": 634
   },
   "observations": [
     {
@@ -63843,6 +63843,208 @@
       "independent_bookmaker_source_verified": false,
       "production_eligible": false,
       "observation_sha256": "fe7a02e01b872d20d09277c8ca7310276c2a726c0d42f88f3f425d4fe83278d9"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875016",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-18T17:30:00Z",
+      "home_team_id": "4057",
+      "away_team_id": "112",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-f0fa16e8d64248758ee12a733d73e5ab",
+      "capture_retrieved_at_utc": "2026-12-16T18:56:58.476889+00:00",
+      "raw_body_sha256": "640e627d00145b1195963cf2815e1f4b5bcc5b02d054e4b69a5ad7f1cfebad64",
+      "receipt_sha256": "ab0e7f3f46413cc61b7225f76b5bd69e6fa1c644185150a272d884e8f17f1c69",
+      "extracted_decimal_prices": {
+        "home": 2.85,
+        "draw": 3.75,
+        "away": 2.15
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "13f686cb300f9a0a2c09c4aaf6dcb496902e8df7175c27a22f4f39268583301a"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875016",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-18T17:30:00Z",
+      "home_team_id": "4057",
+      "away_team_id": "112",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-f0fa16e8d64248758ee12a733d73e5ab",
+      "capture_retrieved_at_utc": "2026-12-16T18:56:58.476889+00:00",
+      "raw_body_sha256": "640e627d00145b1195963cf2815e1f4b5bcc5b02d054e4b69a5ad7f1cfebad64",
+      "receipt_sha256": "ab0e7f3f46413cc61b7225f76b5bd69e6fa1c644185150a272d884e8f17f1c69",
+      "extracted_decimal_prices": {
+        "home": 1.6666666666666665,
+        "away": 2.1
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "f748787b76a311a215c4c9b14331ab6a1bd8b3ecb29025b8c96ee1e681e956e1"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875016",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2026-12-18T17:30:00Z",
+      "home_team_id": "4057",
+      "away_team_id": "112",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-f0fa16e8d64248758ee12a733d73e5ab",
+      "capture_retrieved_at_utc": "2026-12-16T18:56:58.476889+00:00",
+      "raw_body_sha256": "640e627d00145b1195963cf2815e1f4b5bcc5b02d054e4b69a5ad7f1cfebad64",
+      "receipt_sha256": "ab0e7f3f46413cc61b7225f76b5bd69e6fa1c644185150a272d884e8f17f1c69",
+      "extracted_decimal_prices": {
+        "over": 1.8695652173913042,
+        "under": 1.9090909090909092
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "a5fa6bfd8f6283120b4c0dfedf5cfe5a20620c0548302e9bee051f8f306b4454"
+    },
+    {
+      "fixture_id": "espn:aus.1:401892122",
+      "competition": "Australian A-League Men",
+      "kickoff_utc": "2026-12-18T08:40:00Z",
+      "home_team_id": "5327",
+      "away_team_id": "5322",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-aus.1-bcd3868245624170bf3bfdb2856f865c",
+      "capture_retrieved_at_utc": "2026-12-16T18:56:59.688290+00:00",
+      "raw_body_sha256": "b38f327a0981e49eb95a81a887633fd32810705e791977f8502246622980e554",
+      "receipt_sha256": "8e4d8c2e45f9922ae440209b7ba0233fb504fe79086ecf44403b2f02725b451d",
+      "extracted_decimal_prices": {
+        "home": 1.6896551724137931,
+        "draw": 3.95,
+        "away": 4.5
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "72606e0428c6ef10450a0fb5f9626d3949d29c8b032831b9bac97a7ac6ff3f3f"
+    },
+    {
+      "fixture_id": "espn:aus.1:401892122",
+      "competition": "Australian A-League Men",
+      "kickoff_utc": "2026-12-18T08:40:00Z",
+      "home_team_id": "5327",
+      "away_team_id": "5322",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-aus.1-bcd3868245624170bf3bfdb2856f865c",
+      "capture_retrieved_at_utc": "2026-12-16T18:56:59.688290+00:00",
+      "raw_body_sha256": "b38f327a0981e49eb95a81a887633fd32810705e791977f8502246622980e554",
+      "receipt_sha256": "8e4d8c2e45f9922ae440209b7ba0233fb504fe79086ecf44403b2f02725b451d",
+      "extracted_decimal_prices": {
+        "home": 1.625,
+        "away": 2.1
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "1bc6a8e75a217f15ab9da474853b14f57548d58181df334ed7462c9b2a430d4c"
+    },
+    {
+      "fixture_id": "espn:aus.1:401892122",
+      "competition": "Australian A-League Men",
+      "kickoff_utc": "2026-12-18T08:40:00Z",
+      "home_team_id": "5327",
+      "away_team_id": "5322",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-aus.1-bcd3868245624170bf3bfdb2856f865c",
+      "capture_retrieved_at_utc": "2026-12-16T18:56:59.688290+00:00",
+      "raw_body_sha256": "b38f327a0981e49eb95a81a887633fd32810705e791977f8502246622980e554",
+      "receipt_sha256": "8e4d8c2e45f9922ae440209b7ba0233fb504fe79086ecf44403b2f02725b451d",
+      "extracted_decimal_prices": {
+        "over": 1.6896551724137931,
+        "under": 2.05
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "dc2b54671ff4c261859c5f310e3126b0af2f1a15a2e3f20dc4695151bac652ec"
     }
   ],
   "source_timestamp_semantics": "LOCAL_CAPTURE_TIME_NOT_BOOKMAKER_QUOTE_TIME",
