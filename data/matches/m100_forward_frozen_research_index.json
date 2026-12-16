@@ -1,13 +1,36 @@
 {
   "status": "REAL_FORWARD_RESEARCH_FREEZES_NOT_PRODUCTION",
-  "source_index_collection_started_utc": "2026-12-16T03:44:01.025537+00:00",
-  "analysis_run_started_at_utc": "2026-12-16T03:44:30.502475+00:00",
-  "model_commit_sha_declared": "eda0c55f2125f9383bc2815f9d21f58b237d56b0",
-  "planned_fixtures_observed": 0,
+  "source_index_collection_started_utc": "2026-12-16T18:56:56.689064+00:00",
+  "analysis_run_started_at_utc": "2026-12-16T18:57:35.686540+00:00",
+  "model_commit_sha_declared": "c40c1bdb6a4e9dd006255d4af8b328b0547ae87e",
+  "planned_fixtures_observed": 2,
   "frozen_research_forecasts": 0,
-  "not_frozen_count": 0,
-  "reason_counts": {},
-  "fixtures": [],
+  "not_frozen_count": 2,
+  "reason_counts": {
+    "INSUFFICIENT_OR_INVALID_MEASURED_XG": 1,
+    "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE": 1
+  },
+  "fixtures": [
+    {
+      "match_id": "espn:aus.1:401892122",
+      "espn_kickoff_utc": "2026-12-18T08:40:00Z",
+      "status": "NOT_FROZEN",
+      "direction": "NO_CALL",
+      "production_ready": false,
+      "reason": "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE"
+    },
+    {
+      "match_id": "espn:ita.1:401875016",
+      "espn_kickoff_utc": "2026-12-18T17:30:00Z",
+      "status": "NOT_FROZEN",
+      "direction": "NO_CALL",
+      "production_ready": false,
+      "reason": "INSUFFICIENT_OR_INVALID_MEASURED_XG",
+      "model_issues": [
+        "insufficient_prior_history"
+      ]
+    }
+  ],
   "research_model_scope": "m100_historical_xg_research",
   "source_dataset": "real_understat_measured_xg_declared_archive",
   "historical_source_original_raw_bytes_archived": true,
@@ -33,7 +56,7 @@
   "m100_release_gate_remains_closed": true,
   "note": "Research freezes are real code executions on real historical xG observations before future kickoff. Archived response-body bytes, when complete, are checked against the imported rows; this still does NOT authenticate the publisher, source clock, historical availability or untouched OOS. Missing top-flight xG coverage is reported rather than filled with league means or invented team xG; starting lineups are excluded.",
   "historical_xg_archive_jsonl_sha256": "76aa01611b4e368c81e775c90bdb631345d51f9ff962e56dd7cbee14c1e0a2d9",
-  "fixture_index_sha256": "266feaebcac87503dc49d3550df5c769df33af23b5daf65f578d44fa58a4ed97",
+  "fixture_index_sha256": "590722ea0ae90658726b4de26ffa65b0e8e3488d7cc315564e5ae41af5a1ec5c",
   "manifest_sha256": "fb7a2c1823a107389f1e9400bdc87fb90e7ac1c5f0c56f68ceff5c8eafd4ed3a",
-  "github_run_id": "49712462865"
+  "github_run_id": "49878186379"
 }
