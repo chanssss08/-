@@ -1,71 +1,17 @@
 {
   "schema_version": 1,
-  "status": "INJURY_SOURCE_RAW_CAPTURED_NOT_VALIDATED",
-  "forward_fixture_index_sha256": "bc3060db3bcc3a8d90fb4020eff66a44253f458bfbd1eae87aebe4e5bf60ebbb",
-  "requested_teams": 2,
-  "captured_raw_responses": 2,
+  "status": "NO_VERIFIED_INJURY_SOURCE_CAPTURE",
+  "forward_fixture_index_sha256": "266feaebcac87503dc49d3550df5c769df33af23b5daf65f578d44fa58a4ed97",
+  "requested_teams": 0,
+  "captured_raw_responses": 0,
   "payload_state_counts": {
-    "EMPTY_RESPONSE": 2,
+    "EMPTY_RESPONSE": 0,
     "DECLARED_EMPTY_INJURIES_UNVERIFIED": 0,
     "NONEMPTY_UNREVIEWED_PAYLOAD": 0
   },
-  "teams_requiring_additional_evidence": [
-    {
-      "league": "aus.1",
-      "team_id": "5321",
-      "team_name": "Adelaide United FC",
-      "fixture_id": "espn:aus.1:401892157",
-      "kickoff_utc": "2026-12-15T08:30:00Z",
-      "side": "home"
-    },
-    {
-      "league": "aus.1",
-      "team_id": "5326",
-      "team_name": "Brisbane Roar FC",
-      "fixture_id": "espn:aus.1:401892157",
-      "kickoff_utc": "2026-12-15T08:30:00Z",
-      "side": "away"
-    }
-  ],
+  "teams_requiring_additional_evidence": [],
   "capture_errors": [],
-  "sources": [
-    {
-      "team_name": "Adelaide United FC",
-      "fixture_id": "espn:aus.1:401892157",
-      "kickoff_utc": "2026-12-15T08:30:00Z",
-      "side": "home",
-      "league": "aus.1",
-      "team_id": "5321",
-      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/teams/5321/injuries",
-      "retrieved_at_utc": "2026-12-15T05:06:49.874397Z",
-      "raw_capture_dir": "espn-injuries-aus.1-39476e4006a248ac8a1d3b8d65f84332",
-      "body_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-      "receipt_sha256": "37c68785606807471ce2c47fb2c0bfa2f6eee8cd3ad605994e2e3b06ddb989ec",
-      "source_semantics_authenticated": false,
-      "payload_state": "EMPTY_RESPONSE",
-      "additional_source_required": true,
-      "absence_of_injuries_established": false,
-      "verified_player_injury_records": 0
-    },
-    {
-      "team_name": "Brisbane Roar FC",
-      "fixture_id": "espn:aus.1:401892157",
-      "kickoff_utc": "2026-12-15T08:30:00Z",
-      "side": "away",
-      "league": "aus.1",
-      "team_id": "5326",
-      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/teams/5326/injuries",
-      "retrieved_at_utc": "2026-12-15T05:06:50.022499Z",
-      "raw_capture_dir": "espn-injuries-aus.1-c6a272a1e80f4463b7adfdbc22882fb5",
-      "body_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-      "receipt_sha256": "8e60e06469b36e0cdb9574924ffeeeac9c5b5829f1ecaee470fd47fd9944cfbc",
-      "source_semantics_authenticated": false,
-      "payload_state": "EMPTY_RESPONSE",
-      "additional_source_required": true,
-      "absence_of_injuries_established": false,
-      "verified_player_injury_records": 0
-    }
-  ],
+  "sources": [],
   "roster_player_id_binding_verified": false,
   "injury_assertion_semantics_verified": false,
   "verified_injury_records_for_model": 0,
