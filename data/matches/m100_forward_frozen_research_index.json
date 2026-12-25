@@ -1,16 +1,16 @@
 {
   "status": "REAL_FORWARD_RESEARCH_FREEZES_NOT_PRODUCTION",
-  "source_index_collection_started_utc": "2026-12-25T05:58:54.148125+00:00",
-  "analysis_run_started_at_utc": "2026-12-25T05:59:49.233370+00:00",
-  "model_commit_sha_declared": "8aa8ae4cf69f430f43579eed201bc3b9f372ed59",
-  "planned_fixtures_observed": 20,
+  "source_index_collection_started_utc": "2026-12-25T15:44:09.090266+00:00",
+  "analysis_run_started_at_utc": "2026-12-25T15:44:58.486565+00:00",
+  "model_commit_sha_declared": "91f84c3627ba33985b3b102c12f67171f051878e",
+  "planned_fixtures_observed": 24,
   "frozen_research_forecasts": 5,
-  "not_frozen_count": 15,
+  "not_frozen_count": 19,
   "reason_counts": {
     "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY": 5,
-    "INSUFFICIENT_DATA_CURRENT_SEASON_CLUB_IDENTITY": 1,
+    "INSUFFICIENT_DATA_CURRENT_SEASON_CLUB_IDENTITY": 2,
     "INSUFFICIENT_OR_INVALID_MEASURED_XG": 1,
-    "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE": 13
+    "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE": 16
   },
   "fixtures": [
     {
@@ -27,8 +27,8 @@
       "status": "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY",
       "direction": "NO_CALL",
       "production_ready": false,
-      "research_archive": "m100-b06df0b9e28d4a2bb57430871e777c13",
-      "manifest_sha256": "1985f71e779edb243ecd874581287367c3d878649c5f08f076bb634df028bef2",
+      "research_archive": "m100-9e0ecdb1754543978f8ccb94cb099a77",
+      "manifest_sha256": "9c6cb907eeeb548ebc46183f75c5ecec16135ff8e5b360fde054fed702ef62bb",
       "historical_measured_xg_rows": 451,
       "latest_history_date": "2026-10-23",
       "historical_xg_original_bytes_verified": true,
@@ -57,8 +57,8 @@
       "status": "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY",
       "direction": "NO_CALL",
       "production_ready": false,
-      "research_archive": "m100-c335ee18f8044429b11d5d618c46e188",
-      "manifest_sha256": "f2416deed4bb157f170f0718b108f7b4790d6701fadb66abd8296f2ccc829bcd",
+      "research_archive": "m100-05ca2d3516e048f091f6f3b40029cfa5",
+      "manifest_sha256": "10d232c804ed8e81044194b0143f8c6ad0e044c9e01521d6ac8d9b339bcd1348",
       "historical_measured_xg_rows": 451,
       "latest_history_date": "2026-10-23",
       "historical_xg_original_bytes_verified": true,
@@ -71,8 +71,8 @@
       "status": "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY",
       "direction": "NO_CALL",
       "production_ready": false,
-      "research_archive": "m100-e08506e629b84c4bb83ff035a91a1980",
-      "manifest_sha256": "996cd9794bc481316fd2d7f5fc0e4833cad1c433259280269d098529d1529064",
+      "research_archive": "m100-a0d01c1e0ee34f31be4469618e2d15c0",
+      "manifest_sha256": "9bf1b8c2fc18c376c3502732e2560c66a35f54c6c5785a61d907c462669e7f31",
       "historical_measured_xg_rows": 451,
       "latest_history_date": "2026-10-23",
       "historical_xg_original_bytes_verified": true,
@@ -96,8 +96,8 @@
       "status": "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY",
       "direction": "NO_CALL",
       "production_ready": false,
-      "research_archive": "m100-e0af367ce4c843ae88892510949677d7",
-      "manifest_sha256": "e9b0733f47bbc2fcf7a801e937b7350dbb2cd4048c1fb61573a0d3414e87215d",
+      "research_archive": "m100-69170ad8c7dd41f590405191766191f7",
+      "manifest_sha256": "152de4fe06855ec6191a583e70e5965a2176348ccc6b9b3faeea57ef1949c352",
       "historical_measured_xg_rows": 451,
       "latest_history_date": "2026-10-23",
       "historical_xg_original_bytes_verified": true,
@@ -198,13 +198,45 @@
       "status": "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY",
       "direction": "NO_CALL",
       "production_ready": false,
-      "research_archive": "m100-8332f1b5dfe5475fbfa9213188e0037a",
-      "manifest_sha256": "4920463918c802cd5ea8a6d4f39963d75b94f5c9dcdf0897584ebbe49fd4aa35",
+      "research_archive": "m100-812171778d824bf6879e66cd90477c61",
+      "manifest_sha256": "f958559e6d3313e226e49601debce9f744cba773d8e5a1521e8d8d68a800675d",
       "historical_measured_xg_rows": 451,
       "latest_history_date": "2026-10-23",
       "historical_xg_original_bytes_verified": true,
       "real_forecast_frozen": true,
       "reason": null
+    },
+    {
+      "match_id": "espn:aus.1:401892115",
+      "espn_kickoff_utc": "2026-12-27T07:00:00Z",
+      "status": "NOT_FROZEN",
+      "direction": "NO_CALL",
+      "production_ready": false,
+      "reason": "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE"
+    },
+    {
+      "match_id": "espn:aus.1:401892114",
+      "espn_kickoff_utc": "2026-12-27T09:00:00Z",
+      "status": "NOT_FROZEN",
+      "direction": "NO_CALL",
+      "production_ready": false,
+      "reason": "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE"
+    },
+    {
+      "match_id": "espn:eng.1:401878736",
+      "espn_kickoff_utc": "2026-12-27T14:00:00Z",
+      "status": "NOT_FROZEN",
+      "direction": "NO_CALL",
+      "production_ready": false,
+      "reason": "INSUFFICIENT_DATA_CURRENT_SEASON_CLUB_IDENTITY"
+    },
+    {
+      "match_id": "espn:por.1:401885351",
+      "espn_kickoff_utc": "2026-12-27T15:30:00Z",
+      "status": "NOT_FROZEN",
+      "direction": "NO_CALL",
+      "production_ready": false,
+      "reason": "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE"
     }
   ],
   "research_model_scope": "m100_historical_xg_research",
@@ -232,7 +264,7 @@
   "m100_release_gate_remains_closed": true,
   "note": "Research freezes are real code executions on real historical xG observations before future kickoff. Archived response-body bytes, when complete, are checked against the imported rows; this still does NOT authenticate the publisher, source clock, historical availability or untouched OOS. Missing top-flight xG coverage is reported rather than filled with league means or invented team xG; starting lineups are excluded.",
   "historical_xg_archive_jsonl_sha256": "76aa01611b4e368c81e775c90bdb631345d51f9ff962e56dd7cbee14c1e0a2d9",
-  "fixture_index_sha256": "1926c53a89180d5f775b6ab068ee07e6bbc303ef1211d95ddc8b8205b4e08e08",
+  "fixture_index_sha256": "aca884a8dcdaf8677447050d50ec27253b74452fe761276ac833b08daf81b9b3",
   "manifest_sha256": "fb7a2c1823a107389f1e9400bdc87fb90e7ac1c5f0c56f68ceff5c8eafd4ed3a",
-  "github_run_id": "51735873696"
+  "github_run_id": "51809137640"
 }
