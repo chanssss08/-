@@ -1,41 +1,16 @@
 {
   "status": "REAL_FORWARD_RESEARCH_FREEZES_NOT_PRODUCTION",
-  "source_index_collection_started_utc": "2026-12-27T05:43:55.095209+00:00",
-  "analysis_run_started_at_utc": "2026-12-27T05:44:34.601387+00:00",
-  "model_commit_sha_declared": "e82ea45d047bf9df73ebef7e4cbb23594f43b220",
-  "planned_fixtures_observed": 10,
+  "source_index_collection_started_utc": "2026-12-27T15:21:09.213479+00:00",
+  "analysis_run_started_at_utc": "2026-12-27T15:21:50.776360+00:00",
+  "model_commit_sha_declared": "84c8236866998c5ae008a77f5a0f2e2da961b248",
+  "planned_fixtures_observed": 8,
   "frozen_research_forecasts": 2,
-  "not_frozen_count": 8,
+  "not_frozen_count": 6,
   "reason_counts": {
     "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY": 2,
-    "INSUFFICIENT_DATA_CURRENT_SEASON_CLUB_IDENTITY": 1,
-    "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE": 7
+    "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE": 6
   },
   "fixtures": [
-    {
-      "match_id": "espn:aus.1:401892115",
-      "espn_kickoff_utc": "2026-12-27T07:00:00Z",
-      "status": "NOT_FROZEN",
-      "direction": "NO_CALL",
-      "production_ready": false,
-      "reason": "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE"
-    },
-    {
-      "match_id": "espn:aus.1:401892114",
-      "espn_kickoff_utc": "2026-12-27T09:00:00Z",
-      "status": "NOT_FROZEN",
-      "direction": "NO_CALL",
-      "production_ready": false,
-      "reason": "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE"
-    },
-    {
-      "match_id": "espn:eng.1:401878736",
-      "espn_kickoff_utc": "2026-12-27T14:00:00Z",
-      "status": "NOT_FROZEN",
-      "direction": "NO_CALL",
-      "production_ready": false,
-      "reason": "INSUFFICIENT_DATA_CURRENT_SEASON_CLUB_IDENTITY"
-    },
     {
       "match_id": "espn:por.1:401885351",
       "espn_kickoff_utc": "2026-12-27T15:30:00Z",
@@ -50,8 +25,8 @@
       "status": "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY",
       "direction": "NO_CALL",
       "production_ready": false,
-      "research_archive": "m100-4eccac650ffe480fbcf636f1ea8d5ad3",
-      "manifest_sha256": "2da4a0d9a21d8d1c08eea72461f28705b3c8b3593a870283f34fa4c4762616c3",
+      "research_archive": "m100-a26d802812c7482d822eb994f5b88cec",
+      "manifest_sha256": "6bb787e816432e84a6717141f08a44a436f93f89be7e38c5aee0755b993b3a9e",
       "historical_measured_xg_rows": 451,
       "latest_history_date": "2026-10-23",
       "historical_xg_original_bytes_verified": true,
@@ -64,8 +39,8 @@
       "status": "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY",
       "direction": "NO_CALL",
       "production_ready": false,
-      "research_archive": "m100-a4edad3370364dc3af78457d8988f19b",
-      "manifest_sha256": "257e45928831e891d5a0e8b1226a2cd618a9f4944c3d8b6ed0718e13a0290879",
+      "research_archive": "m100-78b8b2e32aa64c3e9d30a4627f879163",
+      "manifest_sha256": "e51b5ffc5359866a3d5e9bdf38de10ee4a532149fcbc8b97bc373c01dc50d99b",
       "historical_measured_xg_rows": 451,
       "latest_history_date": "2026-10-23",
       "historical_xg_original_bytes_verified": true,
@@ -103,6 +78,14 @@
       "direction": "NO_CALL",
       "production_ready": false,
       "reason": "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE"
+    },
+    {
+      "match_id": "espn:aus.1:401892112",
+      "espn_kickoff_utc": "2026-12-29T08:45:00Z",
+      "status": "NOT_FROZEN",
+      "direction": "NO_CALL",
+      "production_ready": false,
+      "reason": "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE"
     }
   ],
   "research_model_scope": "m100_historical_xg_research",
@@ -130,7 +113,7 @@
   "m100_release_gate_remains_closed": true,
   "note": "Research freezes are real code executions on real historical xG observations before future kickoff. Archived response-body bytes, when complete, are checked against the imported rows; this still does NOT authenticate the publisher, source clock, historical availability or untouched OOS. Missing top-flight xG coverage is reported rather than filled with league means or invented team xG; starting lineups are excluded.",
   "historical_xg_archive_jsonl_sha256": "76aa01611b4e368c81e775c90bdb631345d51f9ff962e56dd7cbee14c1e0a2d9",
-  "fixture_index_sha256": "62e8f146a0de70bfc2b230f146122f21ec2b0d44d4b468d9ed83a1bd38ecaaf2",
+  "fixture_index_sha256": "ee0e731b22795c8f09f3cdda24dab4e1cd5749b30f8a2c59b5b0c850329e91ca",
   "manifest_sha256": "fb7a2c1823a107389f1e9400bdc87fb90e7ac1c5f0c56f68ceff5c8eafd4ed3a",
-  "github_run_id": "52064434535"
+  "github_run_id": "52129365112"
 }
