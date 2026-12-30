@@ -1,33 +1,33 @@
 {
   "status": "LOCAL_CAPTURE_DELTAS_RESEARCH_UNAUTHENTICATED",
   "schema_version": 1,
-  "observations_checked": 4200,
-  "fixtures_checked": 399,
-  "capture_directories_checked": 477,
-  "fixture_provider_market_groups": 1197,
-  "groups_with_two_or_more_captures": 1155,
-  "groups_with_single_capture": 42,
-  "groups_with_locally_observed_change": 947,
-  "groups_without_locally_observed_change": 208,
+  "observations_checked": 4266,
+  "fixtures_checked": 411,
+  "capture_directories_checked": 482,
+  "fixture_provider_market_groups": 1233,
+  "groups_with_two_or_more_captures": 1158,
+  "groups_with_single_capture": 75,
+  "groups_with_locally_observed_change": 948,
+  "groups_without_locally_observed_change": 210,
   "movement_samples_truncated": true,
   "movement_samples": [
     {
-      "fixture_id": "espn:aus.1:401892110",
+      "fixture_id": "espn:aus.1:401892109",
       "market_type": "moneyline",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
       "capture_count": 2,
-      "first_local_capture_utc": "2026-12-29T16:32:14.046038+00:00",
-      "last_local_capture_utc": "2026-12-30T06:25:01.054717+00:00",
+      "first_local_capture_utc": "2026-12-30T06:25:01.054717+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:53.817126+00:00",
       "first_local_prices": {
-        "home": 4.8,
-        "draw": 4.1,
-        "away": 1.625
+        "home": 2.05,
+        "draw": 3.85,
+        "away": 3.15
       },
       "last_local_prices": {
-        "home": 4.8,
-        "draw": 4.1,
-        "away": 1.625
+        "home": 2.05,
+        "draw": 3.85,
+        "away": 3.15
       },
       "price_delta_last_minus_first": {
         "home": 0.0,
@@ -38,8 +38,98 @@
       "last_recorded_line": null,
       "line_delta": null,
       "locally_observed_change": false,
+      "first_observation_sha256": "801b95fcb11c8999c83c19da8ab3239b8314c803f7e277943eabada02899ea02",
+      "last_observation_sha256": "f7b83758c6efc1619b1fb77bfeb1d4c41ede84ffcff661e1c0c84e45d1e5ed10",
+      "actual_bookmaker_quote_time_verified": false,
+      "official_opening_or_closing_verified": false
+    },
+    {
+      "fixture_id": "espn:aus.1:401892109",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_count": 2,
+      "first_local_capture_utc": "2026-12-30T06:25:01.054717+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:53.817126+00:00",
+      "first_local_prices": {
+        "home": 1.9523809523809523,
+        "away": 1.7407407407407407
+      },
+      "last_local_prices": {
+        "home": 1.9523809523809523,
+        "away": 1.7407407407407407
+      },
+      "price_delta_last_minus_first": {
+        "home": 0.0,
+        "away": 0.0
+      },
+      "first_recorded_line": -0.5,
+      "last_recorded_line": -0.5,
+      "line_delta": 0.0,
+      "locally_observed_change": false,
+      "first_observation_sha256": "7d8c7fcadd684e962f7b78c961e3afc8a931de0d1ab1c9e984a003f80dd250fe",
+      "last_observation_sha256": "9c3ba87fadd5dc977a6cb8fcaf3ddd239e61a3c1f2f75140274f392fc50c0afd",
+      "actual_bookmaker_quote_time_verified": false,
+      "official_opening_or_closing_verified": false
+    },
+    {
+      "fixture_id": "espn:aus.1:401892109",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_count": 2,
+      "first_local_capture_utc": "2026-12-30T06:25:01.054717+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:53.817126+00:00",
+      "first_local_prices": {
+        "over": 2.25,
+        "under": 1.5882352941176472
+      },
+      "last_local_prices": {
+        "over": 2.25,
+        "under": 1.5882352941176472
+      },
+      "price_delta_last_minus_first": {
+        "over": 0.0,
+        "under": 0.0
+      },
+      "first_recorded_line": 3.5,
+      "last_recorded_line": 3.5,
+      "line_delta": 0.0,
+      "locally_observed_change": false,
+      "first_observation_sha256": "2d6de0b7f64a5ab7e3261c20c843090e059a90f5bc38e00716fd30344d2b05c0",
+      "last_observation_sha256": "00f8de83b637c1c7b1496c2f08befd1b31ce0408c16b282674589c24bf492651",
+      "actual_bookmaker_quote_time_verified": false,
+      "official_opening_or_closing_verified": false
+    },
+    {
+      "fixture_id": "espn:aus.1:401892110",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_count": 3,
+      "first_local_capture_utc": "2026-12-29T16:32:14.046038+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:53.817126+00:00",
+      "first_local_prices": {
+        "home": 4.8,
+        "draw": 4.1,
+        "away": 1.625
+      },
+      "last_local_prices": {
+        "home": 4.9,
+        "draw": 4.1,
+        "away": 1.6451612903225805
+      },
+      "price_delta_last_minus_first": {
+        "home": 0.1,
+        "draw": 0.0,
+        "away": 0.02016129
+      },
+      "first_recorded_line": null,
+      "last_recorded_line": null,
+      "line_delta": null,
+      "locally_observed_change": true,
       "first_observation_sha256": "c3e3fd2cda0e7b9f18a50cea18cf57dba4fc15b91542458462df74a0a034ce5d",
-      "last_observation_sha256": "389b6dca9b4aaa70ac4ac4194f6017a0e7c3a32a579732fce939eacdbfc99143",
+      "last_observation_sha256": "4ad34818d922d01ec68662b002e4ed07280ae3dc1da84365c6ed8591d1ee9a94",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -48,27 +138,27 @@
       "market_type": "pointSpread",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 2,
+      "capture_count": 3,
       "first_local_capture_utc": "2026-12-29T16:32:14.046038+00:00",
-      "last_local_capture_utc": "2026-12-30T06:25:01.054717+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:53.817126+00:00",
       "first_local_prices": {
         "home": 2.2,
         "away": 1.5714285714285714
       },
       "last_local_prices": {
         "home": 2.2,
-        "away": 1.5714285714285714
+        "away": 1.5882352941176472
       },
       "price_delta_last_minus_first": {
         "home": 0.0,
-        "away": 0.0
+        "away": 0.01680672
       },
       "first_recorded_line": 0.5,
       "last_recorded_line": 0.5,
       "line_delta": 0.0,
-      "locally_observed_change": false,
+      "locally_observed_change": true,
       "first_observation_sha256": "0410e58ba178cb1acd6e09bba948566a17bc96aeb20f13509b755046bd3a5ca3",
-      "last_observation_sha256": "28f8dcca9e0575b65b75e8b3e8b6e389a91e28062fc7adf4f101471c00110604",
+      "last_observation_sha256": "fa7ae2397de5fba7ca9fc15f9536d126d5c6225e868db033ccb252f5d90c77ae",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -77,19 +167,19 @@
       "market_type": "total",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 2,
+      "capture_count": 3,
       "first_local_capture_utc": "2026-12-29T16:32:14.046038+00:00",
-      "last_local_capture_utc": "2026-12-30T06:25:01.054717+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:53.817126+00:00",
       "first_local_prices": {
         "over": 1.6451612903225805,
         "under": 2.1
       },
       "last_local_prices": {
-        "over": 1.625,
+        "over": 1.6451612903225805,
         "under": 2.15
       },
       "price_delta_last_minus_first": {
-        "over": -0.02016129,
+        "over": 0.0,
         "under": 0.05
       },
       "first_recorded_line": 2.5,
@@ -97,7 +187,7 @@
       "line_delta": 0.0,
       "locally_observed_change": true,
       "first_observation_sha256": "e83f3b7f4073a89fef01b6f6ae4e09d880e411d8d128434cc9ef67e4cc72b4cb",
-      "last_observation_sha256": "4f59d1ced097d1a76d33a3eabf3929cb8bcce049967f8a9d2c4fbd3fb0df7608",
+      "last_observation_sha256": "e67d81bf5748ffd372e8340b225d732af09c3db8e59ba91b4ecf6c9123a14977",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -2266,30 +2356,30 @@
       "market_type": "moneyline",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "home": 4.1,
         "draw": 4.1,
         "away": 1.7692307692307692
       },
       "last_local_prices": {
-        "home": 4.4,
+        "home": 4.5,
         "draw": 4.1,
-        "away": 1.7407407407407407
+        "away": 1.7142857142857144
       },
       "price_delta_last_minus_first": {
-        "home": 0.3,
+        "home": 0.4,
         "draw": 0.0,
-        "away": -0.02849003
+        "away": -0.05494505
       },
       "first_recorded_line": null,
       "last_recorded_line": null,
       "line_delta": null,
       "locally_observed_change": true,
       "first_observation_sha256": "fb6af5f60f63bf6a4886c935f8c206cac01377d2ee324d7af1f3913128684267",
-      "last_observation_sha256": "a6c0a37511cbdb60e1c84c23d96f4b313716a16746db7b935987c7c664273550",
+      "last_observation_sha256": "46e8140946a1bb364c9fae8159ed5b52b40f1616f823a76b77708d0a16aca465",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -2298,9 +2388,9 @@
       "market_type": "pointSpread",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "home": 2.0,
         "away": 1.7142857142857144
@@ -2318,7 +2408,7 @@
       "line_delta": 0.0,
       "locally_observed_change": true,
       "first_observation_sha256": "d34da25dc7a1d43952f2031d828e7b5d610168d3d77a6989324161a7849e6e37",
-      "last_observation_sha256": "a3b74cca60c460f41bfa65b565dd34b93131667e743d500948d414b97006fb30",
+      "last_observation_sha256": "9000bf1495c9d37a001576c9fd2de4fddbaa3a758d02f0215bdef9b665313554",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -2327,27 +2417,27 @@
       "market_type": "total",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "over": 1.606060606060606,
         "under": 2.35
       },
       "last_local_prices": {
-        "over": 1.5882352941176472,
-        "under": 2.35
+        "over": 1.625,
+        "under": 2.3
       },
       "price_delta_last_minus_first": {
-        "over": -0.01782531,
-        "under": 0.0
+        "over": 0.01893939,
+        "under": -0.05
       },
       "first_recorded_line": 2.5,
       "last_recorded_line": 2.5,
       "line_delta": 0.0,
       "locally_observed_change": true,
       "first_observation_sha256": "896e004d4f1157b83ee09ad74d296926bcaa77136df27dc5f7318ae319418349",
-      "last_observation_sha256": "d3de87f16733ffadd34fc1d267a54fce5767295567b75713d5d5e0702c2750c6",
+      "last_observation_sha256": "0868168916dfb125333ca0c47215d3f5a5b4c6a7f07f487e8a6105946b015f3c",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -4696,30 +4786,30 @@
       "market_type": "moneyline",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "home": 2.1,
         "draw": 3.6,
         "away": 3.45
       },
       "last_local_prices": {
-        "home": 2.05,
-        "draw": 3.5,
-        "away": 3.55
+        "home": 2.0,
+        "draw": 3.6,
+        "away": 3.65
       },
       "price_delta_last_minus_first": {
-        "home": -0.05,
-        "draw": -0.1,
-        "away": 0.1
+        "home": -0.1,
+        "draw": 0.0,
+        "away": 0.2
       },
       "first_recorded_line": null,
       "last_recorded_line": null,
       "line_delta": null,
       "locally_observed_change": true,
       "first_observation_sha256": "1911b4a0f20a95aba2c984e587f5a6dbbb2f366b8fee6657d6e6a5b5a6174f6c",
-      "last_observation_sha256": "cea0b4c4051fd4f533acc21eb133838dbf45b7736abdc53938f00281cb0649b0",
+      "last_observation_sha256": "e699816873a2cf31f9a1c20526232822ed2b8037430d3dfd8cf566cdb62d3958",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -4728,27 +4818,27 @@
       "market_type": "pointSpread",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "home": 2.0,
         "away": 1.7142857142857144
       },
       "last_local_prices": {
-        "home": 1.9523809523809523,
-        "away": 1.7407407407407407
+        "home": 1.9090909090909092,
+        "away": 1.7692307692307692
       },
       "price_delta_last_minus_first": {
-        "home": -0.04761905,
-        "away": 0.02645503
+        "home": -0.09090909,
+        "away": 0.05494505
       },
       "first_recorded_line": -0.5,
       "last_recorded_line": -0.5,
       "line_delta": 0.0,
       "locally_observed_change": true,
       "first_observation_sha256": "3ff4995e2ba25b3a2ceb601921e997f94fc59e08c3c067af8255ebd557cf0bb0",
-      "last_observation_sha256": "fc6631449798c9cc58f3bd92e186a5b50a00e995bf1a79325a0c5d5fd800a5cc",
+      "last_observation_sha256": "1dd8ca82ca77fd0f1da4f823a6634791b437858ef0e6322d58b5f0ff20f6fa9c",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -4757,27 +4847,27 @@
       "market_type": "total",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "over": 1.8333333333333335,
         "under": 1.9523809523809523
       },
       "last_local_prices": {
-        "over": 1.8695652173913042,
-        "under": 1.9523809523809523
+        "over": 1.7692307692307692,
+        "under": 2.05
       },
       "price_delta_last_minus_first": {
-        "over": 0.03623188,
-        "under": 0.0
+        "over": -0.06410256,
+        "under": 0.09761905
       },
       "first_recorded_line": 2.5,
       "last_recorded_line": 2.5,
       "line_delta": 0.0,
       "locally_observed_change": true,
       "first_observation_sha256": "248b931a72776fa1b470e08fe2efb258bca7443ced404dbb79cc0d33ae3c4322",
-      "last_observation_sha256": "22f6fa79edae0785ee5804ffefc683b81821492f5c4424c35a7be2b9c32d7c02",
+      "last_observation_sha256": "2227ee24175c8777c7a0bd400f18d901f4ea80c8a8dd99d80100d2e3a16fc243",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -4786,30 +4876,30 @@
       "market_type": "moneyline",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "home": 1.5714285714285714,
         "draw": 4.5,
         "away": 5.25
       },
       "last_local_prices": {
-        "home": 1.5882352941176472,
-        "draw": 4.3,
-        "away": 5.25
+        "home": 1.5405405405405406,
+        "draw": 4.4,
+        "away": 6.0
       },
       "price_delta_last_minus_first": {
-        "home": 0.01680672,
-        "draw": -0.2,
-        "away": 0.0
+        "home": -0.03088803,
+        "draw": -0.1,
+        "away": 0.75
       },
       "first_recorded_line": null,
       "last_recorded_line": null,
       "line_delta": null,
       "locally_observed_change": true,
       "first_observation_sha256": "0ba741be81e491ac9e642dfa18a2080ceab786ee5e16dd96fb775f643f30e0ed",
-      "last_observation_sha256": "3f559aa185370989ad6a0d51d50196c2440f9ee380e0f586d4a0bb7b12ff88a4",
+      "last_observation_sha256": "310f5bc1089a1a6e93292062895d5c156dbe5ec8ac3d89b1576c0ba4d5c633ad",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -4818,27 +4908,27 @@
       "market_type": "pointSpread",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "home": 1.526315789473684,
         "away": 2.35
       },
       "last_local_prices": {
-        "home": 1.5405405405405406,
-        "away": 2.3
+        "home": 2.4,
+        "away": 1.5128205128205128
       },
       "price_delta_last_minus_first": {
-        "home": 0.01422475,
-        "away": -0.05
+        "home": 0.87368421,
+        "away": -0.83717949
       },
       "first_recorded_line": -0.5,
-      "last_recorded_line": -0.5,
-      "line_delta": 0.0,
+      "last_recorded_line": -1.5,
+      "line_delta": -1.0,
       "locally_observed_change": true,
       "first_observation_sha256": "7f756bd2a19332ba5c354ca628231bc04816f88227b11263c44f0cbaba02259f",
-      "last_observation_sha256": "04949f318d4c23845d4d0807a435cfdf8b0becc133ef7b1579d3562488d2481a",
+      "last_observation_sha256": "2fa97b69599562b18b52e98cac5c8a80adba208b31176a0b103be323a54f0ed6",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -4847,27 +4937,27 @@
       "market_type": "total",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "over": 1.6666666666666665,
         "under": 2.2
       },
       "last_local_prices": {
-        "over": 1.6451612903225805,
-        "under": 2.25
+        "over": 1.7407407407407407,
+        "under": 2.1
       },
       "price_delta_last_minus_first": {
-        "over": -0.02150538,
-        "under": 0.05
+        "over": 0.07407407,
+        "under": -0.1
       },
       "first_recorded_line": 2.5,
       "last_recorded_line": 2.5,
       "line_delta": 0.0,
       "locally_observed_change": true,
       "first_observation_sha256": "f8703f8e6ba95a694721ba886bd1370b14677d9241c0b17061135a5f3489ffb0",
-      "last_observation_sha256": "5e4ee9b7b2371f10360cbb9024de1c7116e5f026fd4eda83df69ab545e0e898d",
+      "last_observation_sha256": "2f1273d7bfaf2ebc8d8dd626def4803722fcbbcac3650ab34fe0f454e3c8ca84",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -4876,30 +4966,30 @@
       "market_type": "moneyline",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "home": 4.9,
         "draw": 4.3,
         "away": 1.625
       },
       "last_local_prices": {
-        "home": 4.9,
-        "draw": 4.1,
-        "away": 1.6666666666666665
+        "home": 5.0,
+        "draw": 3.95,
+        "away": 1.6896551724137931
       },
       "price_delta_last_minus_first": {
-        "home": 0.0,
-        "draw": -0.2,
-        "away": 0.04166667
+        "home": 0.1,
+        "draw": -0.35,
+        "away": 0.06465517
       },
       "first_recorded_line": null,
       "last_recorded_line": null,
       "line_delta": null,
       "locally_observed_change": true,
       "first_observation_sha256": "418d290647304c480672297486496a07b316c2e944e6b8287fe4af2ae5d81c85",
-      "last_observation_sha256": "5c9560cc3ca0048a6264ffb21f71708f5b5545755b678b635daf17a134d4e840",
+      "last_observation_sha256": "794bbda272de6426ca1bedf4a6deb2adcd172cbadc09b05016811f3f85201dbf",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -4908,9 +4998,9 @@
       "market_type": "pointSpread",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "home": 2.25,
         "away": 1.5714285714285714
@@ -4928,7 +5018,7 @@
       "line_delta": 0.0,
       "locally_observed_change": true,
       "first_observation_sha256": "f306d4817e2f0c224a15ffb2b1842928489dfe477e59dbfb7eb7ddc3e2f891ea",
-      "last_observation_sha256": "8eba58754a8edf31f37096f4a37ccfe9e884ae2e65fe182fbc38b5ea6f952c47",
+      "last_observation_sha256": "b7bc0601f5a9d1250d0c08e18214c29e4b69416f5d1a2a4e72ee22b55d760205",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -4937,27 +5027,27 @@
       "market_type": "total",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "over": 1.6451612903225805,
         "under": 2.25
       },
       "last_local_prices": {
-        "over": 1.7692307692307692,
-        "under": 2.05
+        "over": 1.8,
+        "under": 2.0
       },
       "price_delta_last_minus_first": {
-        "over": 0.12406948,
-        "under": -0.2
+        "over": 0.15483871,
+        "under": -0.25
       },
       "first_recorded_line": 2.5,
       "last_recorded_line": 2.5,
       "line_delta": 0.0,
       "locally_observed_change": true,
       "first_observation_sha256": "d750978fe6cc83b01bc5ad72f0367c6647de0a28d914a3f99a3b9f89ff602ca1",
-      "last_observation_sha256": "dd7fb631a993b9e85fe9da6a80298d77a4599bb5c649e56342d87ced6b840d9c",
+      "last_observation_sha256": "b14acfe1b86d990840bd76d0caa0e55c3ac907a43dd38e580dc9ecfdb355f113",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -5056,9 +5146,9 @@
       "market_type": "moneyline",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "home": 6.5,
         "draw": 4.5,
@@ -5079,7 +5169,7 @@
       "line_delta": null,
       "locally_observed_change": true,
       "first_observation_sha256": "c3a686ecdf76766e48d6dd4cc887ca1af700e84daf534bc8cc1e31993740e1f6",
-      "last_observation_sha256": "629f915e856ed0420522ab8ad1bf65b2dd1fa5539828050f16d50a5e4508bcf1",
+      "last_observation_sha256": "2924e8840702612b22690fb05cc05399c2f9e42be9219f4925010fda25d84b07",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -5088,27 +5178,27 @@
       "market_type": "pointSpread",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "home": 1.5405405405405406,
         "away": 2.3
       },
       "last_local_prices": {
-        "home": 1.5,
-        "away": 2.4
+        "home": 1.4878048780487805,
+        "away": 2.45
       },
       "price_delta_last_minus_first": {
-        "home": -0.04054054,
-        "away": 0.1
+        "home": -0.05273566,
+        "away": 0.15
       },
       "first_recorded_line": 1.5,
       "last_recorded_line": 1.5,
       "line_delta": 0.0,
       "locally_observed_change": true,
       "first_observation_sha256": "a2d647eeb36ecdb4cd6cdb04aff4261932432ac23dc480fb7a2ffcbc106f4534",
-      "last_observation_sha256": "d8cebba4f68d7472590c508c8f247bef976dcaf05c798e3afbbee5f28205f682",
+      "last_observation_sha256": "ee2255f317599f01172d0b07ca429c17650edeb172efefaae6097686e7b8bb33",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -5117,27 +5207,27 @@
       "market_type": "total",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "over": 1.7692307692307692,
         "under": 2.05
       },
       "last_local_prices": {
         "over": 1.9090909090909092,
-        "under": 1.9090909090909092
+        "under": 1.8695652173913042
       },
       "price_delta_last_minus_first": {
         "over": 0.13986014,
-        "under": -0.14090909
+        "under": -0.18043478
       },
       "first_recorded_line": 2.5,
       "last_recorded_line": 2.5,
       "line_delta": 0.0,
       "locally_observed_change": true,
       "first_observation_sha256": "3b2ca808be999f35c2a9c8676c88c5af8cf90e02ee5e4b757d50b7c02a10b820",
-      "last_observation_sha256": "e8dfb8243c19b7a9c51d4f5b105bb3c5c9c3d32c73860e07a051c9adb655676c",
+      "last_observation_sha256": "d23b15b7607e62166be15e3934ee5cd66f13412e4e94c2b2053476e7ce769859",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -5236,22 +5326,22 @@
       "market_type": "moneyline",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "home": 3.45,
         "draw": 3.8,
         "away": 2.0
       },
       "last_local_prices": {
-        "home": 3.65,
-        "draw": 3.7,
+        "home": 3.6,
+        "draw": 3.65,
         "away": 2.0
       },
       "price_delta_last_minus_first": {
-        "home": 0.2,
-        "draw": -0.1,
+        "home": 0.15,
+        "draw": -0.15,
         "away": 0.0
       },
       "first_recorded_line": null,
@@ -5259,7 +5349,7 @@
       "line_delta": null,
       "locally_observed_change": true,
       "first_observation_sha256": "ba0f38e67632897c5b898c2d25669189ce32288d3c9e26c888a93c4dfb23e021",
-      "last_observation_sha256": "ff5be43e87910ad3322f9875542fb96e6ee06ccc4ac59f59a2325a48c4e285b4",
+      "last_observation_sha256": "396aa25a9d0bbbede992fbabfb02fb6436fd7dbc9020bc73e84605d8edf65044",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -5268,27 +5358,27 @@
       "market_type": "pointSpread",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "home": 1.7692307692307692,
         "away": 1.9523809523809523
       },
       "last_local_prices": {
-        "home": 1.8,
-        "away": 1.9090909090909092
+        "home": 1.7692307692307692,
+        "away": 1.9523809523809523
       },
       "price_delta_last_minus_first": {
-        "home": 0.03076923,
-        "away": -0.04329004
+        "home": 0.0,
+        "away": 0.0
       },
       "first_recorded_line": 0.5,
       "last_recorded_line": 0.5,
       "line_delta": 0.0,
-      "locally_observed_change": true,
+      "locally_observed_change": false,
       "first_observation_sha256": "9718515a11677a962ee0c214baadedcb7540b317061f2302cbb70cbaecbfda2d",
-      "last_observation_sha256": "7617234f2ae2638cac8f498a71a214a3ac812e1bdb2425523e96764a7f905414",
+      "last_observation_sha256": "96641aad7943177acaa405cdd187595ed795de8e31e81196a44f9b0085fd6efa",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -5297,27 +5387,27 @@
       "market_type": "total",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "over": 1.6666666666666665,
         "under": 2.2
       },
       "last_local_prices": {
-        "over": 1.7407407407407407,
-        "under": 2.1
+        "over": 1.8,
+        "under": 2.0
       },
       "price_delta_last_minus_first": {
-        "over": 0.07407407,
-        "under": -0.1
+        "over": 0.13333333,
+        "under": -0.2
       },
       "first_recorded_line": 2.5,
       "last_recorded_line": 2.5,
       "line_delta": 0.0,
       "locally_observed_change": true,
       "first_observation_sha256": "25b8b6a2919e2d064367e9802dab3ff1332b244069f83a9b8ea862cb4738a2b3",
-      "last_observation_sha256": "f055398a85e709282ddd3850a63ddf022c366002a2ae601ae386295748d84873",
+      "last_observation_sha256": "ad922c099d2d9c147716d9d48157143bc59d9f51663179e90494603781f10f81",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -5326,9 +5416,9 @@
       "market_type": "moneyline",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "home": 2.55,
         "draw": 3.9,
@@ -5336,12 +5426,12 @@
       },
       "last_local_prices": {
         "home": 2.5,
-        "draw": 3.9,
+        "draw": 3.85,
         "away": 2.55
       },
       "price_delta_last_minus_first": {
         "home": -0.05,
-        "draw": 0.0,
+        "draw": -0.05,
         "away": 0.05
       },
       "first_recorded_line": null,
@@ -5349,7 +5439,7 @@
       "line_delta": null,
       "locally_observed_change": true,
       "first_observation_sha256": "21e33a0d118e675d023247eb01cfa68208c97493139436059a362227a5ad9afd",
-      "last_observation_sha256": "4c611f1c23d434c61a28eedafd08b7d6a401ecf7200a918c98e4d071ec8717cf",
+      "last_observation_sha256": "526714c6c03b02c31338f0f5a0b7d3c8cbb6d7c53bf048b4db177dc4c669c162",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -5358,9 +5448,9 @@
       "market_type": "pointSpread",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "home": 1.526315789473684,
         "away": 2.35
@@ -5378,7 +5468,7 @@
       "line_delta": -1.0,
       "locally_observed_change": true,
       "first_observation_sha256": "72571bdac20cae04046a5a7299695fa4a3d5983f2b3a2cc862392efd9598e19f",
-      "last_observation_sha256": "743c9d0522a4b2deda1be8ddedd21ba7902b04aefcada2707f08b3783b105f06",
+      "last_observation_sha256": "a8af7769b86cb7269d5370a4986a59610e5aa05fbabb9de29d909b0746de727d",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -5387,27 +5477,27 @@
       "market_type": "total",
       "bookmaker_provider_id": "100",
       "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 3,
+      "capture_count": 4,
       "first_local_capture_utc": "2026-12-29T07:05:54.067443+00:00",
-      "last_local_capture_utc": "2026-12-30T06:24:58.213950+00:00",
+      "last_local_capture_utc": "2026-12-30T16:05:49.954349+00:00",
       "first_local_prices": {
         "over": 2.1,
         "under": 1.7142857142857144
       },
       "last_local_prices": {
-        "over": 2.05,
-        "under": 1.7407407407407407
+        "over": 2.0,
+        "under": 1.8
       },
       "price_delta_last_minus_first": {
-        "over": -0.05,
-        "under": 0.02645503
+        "over": -0.1,
+        "under": 0.08571429
       },
       "first_recorded_line": 3.5,
       "last_recorded_line": 3.5,
       "line_delta": 0.0,
       "locally_observed_change": true,
       "first_observation_sha256": "896a5110ecce4e6654b96a76ccdd1fd2d82871636e276947d0ccebde06cfe5cd",
-      "last_observation_sha256": "a935b131402ea400f653e6bae8ec6b30553905103ab99fd57778b03acb89a8c4",
+      "last_observation_sha256": "53eb4d114b2d7a7d51e050c881a203cb7d6321de07446334f9cc5d56bde1d72c",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
     },
@@ -8920,96 +9010,6 @@
       "last_observation_sha256": "740940b9781e34ec5f0bcaf25f2e614cb4baaed56268053640f6a50fc9ead079",
       "actual_bookmaker_quote_time_verified": false,
       "official_opening_or_closing_verified": false
-    },
-    {
-      "fixture_id": "espn:eng.2:401879674",
-      "market_type": "moneyline",
-      "bookmaker_provider_id": "100",
-      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 5,
-      "first_local_capture_utc": "2026-12-27T20:40:16.601475+00:00",
-      "last_local_capture_utc": "2026-12-29T16:32:12.718567+00:00",
-      "first_local_prices": {
-        "home": 3.3,
-        "draw": 3.4,
-        "away": 2.25
-      },
-      "last_local_prices": {
-        "home": 3.4,
-        "draw": 3.35,
-        "away": 2.2
-      },
-      "price_delta_last_minus_first": {
-        "home": 0.1,
-        "draw": -0.05,
-        "away": -0.05
-      },
-      "first_recorded_line": null,
-      "last_recorded_line": null,
-      "line_delta": null,
-      "locally_observed_change": true,
-      "first_observation_sha256": "055df34411ccda240b054ccd41e27966724bfa144ad9d5ca14b032c2e5963f88",
-      "last_observation_sha256": "77cd62145b28569b9991e05baec02dc6d0df6ea5cd07623308ffff40f84f2f71",
-      "actual_bookmaker_quote_time_verified": false,
-      "official_opening_or_closing_verified": false
-    },
-    {
-      "fixture_id": "espn:eng.2:401879674",
-      "market_type": "pointSpread",
-      "bookmaker_provider_id": "100",
-      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 5,
-      "first_local_capture_utc": "2026-12-27T20:40:16.601475+00:00",
-      "last_local_capture_utc": "2026-12-29T16:32:12.718567+00:00",
-      "first_local_prices": {
-        "home": 1.6451612903225805,
-        "away": 2.1
-      },
-      "last_local_prices": {
-        "home": 1.6666666666666665,
-        "away": 2.1
-      },
-      "price_delta_last_minus_first": {
-        "home": 0.02150538,
-        "away": 0.0
-      },
-      "first_recorded_line": 0.5,
-      "last_recorded_line": 0.5,
-      "line_delta": 0.0,
-      "locally_observed_change": true,
-      "first_observation_sha256": "0890ffd8b37bb90b2235f8c1d3e4d4754a0d359936f1afdbb2e4968a24458032",
-      "last_observation_sha256": "5712e132cdd504fe337b9600fe7a119876f5e8376680cc5ec7680098321e5252",
-      "actual_bookmaker_quote_time_verified": false,
-      "official_opening_or_closing_verified": false
-    },
-    {
-      "fixture_id": "espn:eng.2:401879674",
-      "market_type": "total",
-      "bookmaker_provider_id": "100",
-      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
-      "capture_count": 5,
-      "first_local_capture_utc": "2026-12-27T20:40:16.601475+00:00",
-      "last_local_capture_utc": "2026-12-29T16:32:12.718567+00:00",
-      "first_local_prices": {
-        "over": 2.0,
-        "under": 1.8
-      },
-      "last_local_prices": {
-        "over": 2.05,
-        "under": 1.7407407407407407
-      },
-      "price_delta_last_minus_first": {
-        "over": 0.05,
-        "under": -0.05925926
-      },
-      "first_recorded_line": 2.5,
-      "last_recorded_line": 2.5,
-      "line_delta": 0.0,
-      "locally_observed_change": true,
-      "first_observation_sha256": "d7cfb92d17f1f24ba4395b9109a6154cf5deb0e73efbbf615a2cb05ef740bbd2",
-      "last_observation_sha256": "0cd88ce2577abe6458553b6382e143e9301d56ac6b1a953dab806d62a204a4f7",
-      "actual_bookmaker_quote_time_verified": false,
-      "official_opening_or_closing_verified": false
     }
   ],
   "local_ledger_hashes_recomputed": true,
@@ -9021,5 +9021,5 @@
   "historical_clv_eligible": false,
   "production_ready": false,
   "interpretation": "Local ESPN aggregator snapshots at different receipt times show only observed numeric changes, not independently authenticated bookmaker odds movement, opening/closing prices, CLV, ROI or model value.",
-  "ledger_file_sha256": "bf685e5853d2ca4ca58d75f5f48ead44bdb4df490980e87866f2792262d823b8"
+  "ledger_file_sha256": "8afe8f207ccc6f2b91eac43be9340d27990ce904c71f256ea9727d79d84f64e1"
 }
