@@ -1,115 +1,16 @@
 {
   "status": "REAL_FORWARD_RESEARCH_FREEZES_NOT_PRODUCTION",
-  "source_index_collection_started_utc": "2026-12-30T16:05:49.752230+00:00",
-  "analysis_run_started_at_utc": "2026-12-30T16:06:40.416592+00:00",
-  "model_commit_sha_declared": "c3028778f08c95e6225917d02dc01f6fabeb78d1",
-  "planned_fixtures_observed": 22,
-  "frozen_research_forecasts": 5,
-  "not_frozen_count": 17,
+  "source_index_collection_started_utc": "2026-12-30T22:05:39.080576+00:00",
+  "analysis_run_started_at_utc": "2026-12-30T22:06:43.644611+00:00",
+  "model_commit_sha_declared": "7990de9cd3625c0e139868b1eb92717158f6fc2c",
+  "planned_fixtures_observed": 16,
+  "frozen_research_forecasts": 1,
+  "not_frozen_count": 15,
   "reason_counts": {
-    "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY": 5,
-    "INSUFFICIENT_DATA_CURRENT_SEASON_CLUB_IDENTITY": 1,
-    "INSUFFICIENT_OR_INVALID_MEASURED_XG": 1,
+    "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY": 1,
     "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE": 15
   },
   "fixtures": [
-    {
-      "match_id": "espn:eng.1:401878730",
-      "espn_kickoff_utc": "2026-12-30T19:30:00Z",
-      "status": "NOT_FROZEN",
-      "direction": "NO_CALL",
-      "production_ready": false,
-      "reason": "INSUFFICIENT_DATA_CURRENT_SEASON_CLUB_IDENTITY"
-    },
-    {
-      "match_id": "espn:eng.1:401879187",
-      "espn_kickoff_utc": "2026-12-30T19:30:00Z",
-      "status": "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY",
-      "direction": "NO_CALL",
-      "production_ready": false,
-      "research_archive": "m100-6b4ffa87531a47db891a0115d393129b",
-      "manifest_sha256": "5c8a23209e53e68776d2a65d644e430c77c1b4953344a0da6be9e3bcc327e217",
-      "historical_measured_xg_rows": 451,
-      "latest_history_date": "2026-10-23",
-      "historical_xg_original_bytes_verified": true,
-      "real_forecast_frozen": true,
-      "reason": null
-    },
-    {
-      "match_id": "espn:eng.1:401879188",
-      "espn_kickoff_utc": "2026-12-30T19:30:00Z",
-      "status": "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY",
-      "direction": "NO_CALL",
-      "production_ready": false,
-      "research_archive": "m100-fe016ce1fb2e427d9982e831ac403b1e",
-      "manifest_sha256": "d413a4faa49557d15cd5cb3e9a326b2887024ae12837b2b9b5b61e84e0221857",
-      "historical_measured_xg_rows": 451,
-      "latest_history_date": "2026-10-23",
-      "historical_xg_original_bytes_verified": true,
-      "real_forecast_frozen": true,
-      "reason": null
-    },
-    {
-      "match_id": "espn:eng.1:401879191",
-      "espn_kickoff_utc": "2026-12-30T19:30:00Z",
-      "status": "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY",
-      "direction": "NO_CALL",
-      "production_ready": false,
-      "research_archive": "m100-4be4c60243274dcbbceeaf5d735050ce",
-      "manifest_sha256": "dcf1f29a7b4d479d9d209332f7beadc2b0d654a107f33265917cb283bd4edff2",
-      "historical_measured_xg_rows": 451,
-      "latest_history_date": "2026-10-23",
-      "historical_xg_original_bytes_verified": true,
-      "real_forecast_frozen": true,
-      "reason": null
-    },
-    {
-      "match_id": "espn:eng.1:401879193",
-      "espn_kickoff_utc": "2026-12-30T19:30:00Z",
-      "status": "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY",
-      "direction": "NO_CALL",
-      "production_ready": false,
-      "research_archive": "m100-a376a7171b10454781d5e31bee23c1b0",
-      "manifest_sha256": "a5e7065d52c740bc424e1166b0ad6f4b2becbc988140b9d53502ddb901cf171c",
-      "historical_measured_xg_rows": 451,
-      "latest_history_date": "2026-10-23",
-      "historical_xg_original_bytes_verified": true,
-      "real_forecast_frozen": true,
-      "reason": null
-    },
-    {
-      "match_id": "espn:eng.1:401879189",
-      "espn_kickoff_utc": "2026-12-30T20:15:00Z",
-      "status": "NOT_FROZEN",
-      "direction": "NO_CALL",
-      "production_ready": false,
-      "reason": "INSUFFICIENT_OR_INVALID_MEASURED_XG",
-      "model_issues": [
-        "insufficient_prior_history"
-      ]
-    },
-    {
-      "match_id": "espn:eng.1:401879194",
-      "espn_kickoff_utc": "2026-12-30T20:15:00Z",
-      "status": "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY",
-      "direction": "NO_CALL",
-      "production_ready": false,
-      "research_archive": "m100-39f7af231aee4fd9a80790ba9399fad2",
-      "manifest_sha256": "e4746e93d3a8cd4485a274755e3c3e8d18ee75146aeb4f33e268c89a02500a92",
-      "historical_measured_xg_rows": 451,
-      "latest_history_date": "2026-10-23",
-      "historical_xg_original_bytes_verified": true,
-      "real_forecast_frozen": true,
-      "reason": null
-    },
-    {
-      "match_id": "espn:por.1:401885356",
-      "espn_kickoff_utc": "2026-12-30T20:15:00Z",
-      "status": "NOT_FROZEN",
-      "direction": "NO_CALL",
-      "production_ready": false,
-      "reason": "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE"
-    },
     {
       "match_id": "espn:aus.1:401892110",
       "espn_kickoff_utc": "2026-12-31T08:00:00Z",
@@ -221,6 +122,28 @@
       "direction": "NO_CALL",
       "production_ready": false,
       "reason": "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE"
+    },
+    {
+      "match_id": "espn:eng.2:401879663",
+      "espn_kickoff_utc": "2027-01-01T17:30:00Z",
+      "status": "NOT_FROZEN",
+      "direction": "NO_CALL",
+      "production_ready": false,
+      "reason": "LEAGUE_NOT_COVERED_BY_XG_ARCHIVE"
+    },
+    {
+      "match_id": "espn:eng.1:401879182",
+      "espn_kickoff_utc": "2027-01-01T20:00:00Z",
+      "status": "FROZEN_UNAUTHENTICATED_RESEARCH_ONLY",
+      "direction": "NO_CALL",
+      "production_ready": false,
+      "research_archive": "m100-11fa097439d640bdb5d62b9a1b3e63fb",
+      "manifest_sha256": "febec0e3c2e1009e02ae81dea37a71e2acaf4be9e6a20b9bfbe56ea3c4346688",
+      "historical_measured_xg_rows": 451,
+      "latest_history_date": "2026-10-23",
+      "historical_xg_original_bytes_verified": true,
+      "real_forecast_frozen": true,
+      "reason": null
     }
   ],
   "research_model_scope": "m100_historical_xg_research",
@@ -248,7 +171,7 @@
   "m100_release_gate_remains_closed": true,
   "note": "Research freezes are real code executions on real historical xG observations before future kickoff. Archived response-body bytes, when complete, are checked against the imported rows; this still does NOT authenticate the publisher, source clock, historical availability or untouched OOS. Missing top-flight xG coverage is reported rather than filled with league means or invented team xG; starting lineups are excluded.",
   "historical_xg_archive_jsonl_sha256": "76aa01611b4e368c81e775c90bdb631345d51f9ff962e56dd7cbee14c1e0a2d9",
-  "fixture_index_sha256": "bc27f9b8ed8531b5da441ed25f4109bb1cee472f5abd6cfd04a375b0f7c21160",
+  "fixture_index_sha256": "31deb3fc35f0f8a63d3fce20029f9fb01b94cbecbfc06c39722c4006c9c947a3",
   "manifest_sha256": "fb7a2c1823a107389f1e9400bdc87fb90e7ac1c5f0c56f68ceff5c8eafd4ed3a",
-  "github_run_id": "52787715975"
+  "github_run_id": "52849551887"
 }
