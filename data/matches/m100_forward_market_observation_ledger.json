@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "status": "CAPTURED_MARKET_OBSERVATIONS_UNAUTHENTICATED",
-  "current_forward_index_sha256": "e3a5986e42c5a8f033a83f63c558dfe50458e6128e3de474f471f28ad63df952",
+  "current_forward_index_sha256": "2c301cbead04f800204d7f5827e5d445cda348a23508b4114bf67f404ac343dc",
   "source_byte_audit_status": "LOCAL_RAW_BYTES_VERIFIED_SOURCE_UNAUTHENTICATED",
-  "observations_added_this_capture": 126,
-  "observations_total": 4809,
+  "observations_added_this_capture": 90,
+  "observations_total": 4899,
   "fixtures_with_observations": 456,
   "observations_by_market": {
-    "moneyline": 1603,
-    "pointSpread": 1603,
-    "total": 1603
+    "moneyline": 1633,
+    "pointSpread": 1633,
+    "total": 1633
   },
   "observations": [
     {
@@ -161914,6 +161914,3036 @@
       "independent_bookmaker_source_verified": false,
       "production_eligible": false,
       "observation_sha256": "1ea1f4e807ada6c164de68e933033f75368d5f4e471d57bd31694bc2b0af7e23"
+    },
+    {
+      "fixture_id": "espn:eng.1:401878729",
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-01-02T17:30:00Z",
+      "home_team_id": "349",
+      "away_team_id": "362",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-9f2fffd16a4e478ea158bb180635a5c1",
+      "capture_retrieved_at_utc": "2027-01-02T15:19:59.446638+00:00",
+      "raw_body_sha256": "e98f67f2056111e42db1a21f6461f77a2bd264f300235cfe86e740b8278b9e2d",
+      "receipt_sha256": "3f875a269312eeac667bef37b7b4b6448e4fd6f44003ab0906e5c9fb8f81e113",
+      "extracted_decimal_prices": {
+        "home": 2.2,
+        "draw": 3.65,
+        "away": 3.2
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/6/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/6/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/6/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "b1c0b6deaef6ba51653cf55c7b7b77a9120b7f03aad6405f727792d44d0b06bd"
+    },
+    {
+      "fixture_id": "espn:eng.1:401878729",
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-01-02T17:30:00Z",
+      "home_team_id": "349",
+      "away_team_id": "362",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-9f2fffd16a4e478ea158bb180635a5c1",
+      "capture_retrieved_at_utc": "2027-01-02T15:19:59.446638+00:00",
+      "raw_body_sha256": "e98f67f2056111e42db1a21f6461f77a2bd264f300235cfe86e740b8278b9e2d",
+      "receipt_sha256": "3f875a269312eeac667bef37b7b4b6448e4fd6f44003ab0906e5c9fb8f81e113",
+      "extracted_decimal_prices": {
+        "home": 2.05,
+        "away": 1.6896551724137931
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/6/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/6/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "1471044c677c13dba3ae412591b449831f8e9d205acdb0cf88a9c0e3f909e949"
+    },
+    {
+      "fixture_id": "espn:eng.1:401878729",
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-01-02T17:30:00Z",
+      "home_team_id": "349",
+      "away_team_id": "362",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-9f2fffd16a4e478ea158bb180635a5c1",
+      "capture_retrieved_at_utc": "2027-01-02T15:19:59.446638+00:00",
+      "raw_body_sha256": "e98f67f2056111e42db1a21f6461f77a2bd264f300235cfe86e740b8278b9e2d",
+      "receipt_sha256": "3f875a269312eeac667bef37b7b4b6448e4fd6f44003ab0906e5c9fb8f81e113",
+      "extracted_decimal_prices": {
+        "over": 1.6451612903225805,
+        "under": 2.25
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/6/competitions/0/odds/0/total/over/close",
+        "under": "/events/6/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "68d28e5c0fb29b96cca48ed9c4e9ba66fb4864f7c8bba646c691c2b21f54d4c3"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879180",
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-01-03T16:30:00Z",
+      "home_team_id": "382",
+      "away_team_id": "367",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-5c5ff348413e4a5d9d763723654b2c8b",
+      "capture_retrieved_at_utc": "2027-01-02T15:19:59.562384+00:00",
+      "raw_body_sha256": "564b23bd068f898ee0efbe725b2b8355cd8b76da3eb6dc157ff7472324ab4555",
+      "receipt_sha256": "b335232948ef20cf641ed0037b58d49686a144821aecf9f845a6d3e2647a0211",
+      "extracted_decimal_prices": {
+        "home": 1.6896551724137931,
+        "draw": 4.1,
+        "away": 4.6
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "eb6aed2bf52727d4f25d63e881c39b0afd995b41b593345d5914639cd3eb56a6"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879180",
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-01-03T16:30:00Z",
+      "home_team_id": "382",
+      "away_team_id": "367",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-5c5ff348413e4a5d9d763723654b2c8b",
+      "capture_retrieved_at_utc": "2027-01-02T15:19:59.562384+00:00",
+      "raw_body_sha256": "564b23bd068f898ee0efbe725b2b8355cd8b76da3eb6dc157ff7472324ab4555",
+      "receipt_sha256": "b335232948ef20cf641ed0037b58d49686a144821aecf9f845a6d3e2647a0211",
+      "extracted_decimal_prices": {
+        "home": 1.6451612903225805,
+        "away": 2.15
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "8ade4363cc66a042a0f311c39d9c3f797fbf412646b291c48e9375549cb01679"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879180",
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-01-03T16:30:00Z",
+      "home_team_id": "382",
+      "away_team_id": "367",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-5c5ff348413e4a5d9d763723654b2c8b",
+      "capture_retrieved_at_utc": "2027-01-02T15:19:59.562384+00:00",
+      "raw_body_sha256": "564b23bd068f898ee0efbe725b2b8355cd8b76da3eb6dc157ff7472324ab4555",
+      "receipt_sha256": "b335232948ef20cf641ed0037b58d49686a144821aecf9f845a6d3e2647a0211",
+      "extracted_decimal_prices": {
+        "over": 1.625,
+        "under": 2.3
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "34c60a4db31570284e6bc4784471b3ee22aa07a5d79b11e90106034807cb7cd8"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879183",
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "home_team_id": "363",
+      "away_team_id": "361",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-5c5ff348413e4a5d9d763723654b2c8b",
+      "capture_retrieved_at_utc": "2027-01-02T15:19:59.562384+00:00",
+      "raw_body_sha256": "564b23bd068f898ee0efbe725b2b8355cd8b76da3eb6dc157ff7472324ab4555",
+      "receipt_sha256": "b335232948ef20cf641ed0037b58d49686a144821aecf9f845a6d3e2647a0211",
+      "extracted_decimal_prices": {
+        "home": 1.8,
+        "draw": 4.0,
+        "away": 4.2
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "61562fb1c1d320c15ef5cf7e888c7040117365e42eaeed29c5e3f8c0af29672f"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879183",
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "home_team_id": "363",
+      "away_team_id": "361",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-5c5ff348413e4a5d9d763723654b2c8b",
+      "capture_retrieved_at_utc": "2027-01-02T15:19:59.562384+00:00",
+      "raw_body_sha256": "564b23bd068f898ee0efbe725b2b8355cd8b76da3eb6dc157ff7472324ab4555",
+      "receipt_sha256": "b335232948ef20cf641ed0037b58d49686a144821aecf9f845a6d3e2647a0211",
+      "extracted_decimal_prices": {
+        "home": 1.7142857142857144,
+        "away": 2.0
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "357004389eff5247030c69eb6cfdbbbd6fca59e9c3de62fa53888bb3635bcebe"
+    },
+    {
+      "fixture_id": "espn:eng.1:401879183",
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "home_team_id": "363",
+      "away_team_id": "361",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-eng.1-5c5ff348413e4a5d9d763723654b2c8b",
+      "capture_retrieved_at_utc": "2027-01-02T15:19:59.562384+00:00",
+      "raw_body_sha256": "564b23bd068f898ee0efbe725b2b8355cd8b76da3eb6dc157ff7472324ab4555",
+      "receipt_sha256": "b335232948ef20cf641ed0037b58d49686a144821aecf9f845a6d3e2647a0211",
+      "extracted_decimal_prices": {
+        "over": 2.4,
+        "under": 1.5882352941176472
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "9c032a88443098f83e8a1af98f5cf91c00cb9ca0ac2d6acfe925b6d834503154"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882748",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-02T17:30:00Z",
+      "home_team_id": "89",
+      "away_team_id": "97",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-c9361775e6ab49b4aafe2a63bfd3884c",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:00.860030+00:00",
+      "raw_body_sha256": "e817671bbe808ec5a82441aea69f996f0bf0e3cdfaed5fbe3d2990914f820b5c",
+      "receipt_sha256": "df49b76fbb6737c9987df966e09c2b69900bc8ec003eb83e71a13f1b704cce26",
+      "extracted_decimal_prices": {
+        "home": 1.6451612903225805,
+        "draw": 4.2,
+        "away": 4.9
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "7a0d48b72d2b4494ec0c2970b95c5292109229378061f13792c5b5d7193c1728"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882748",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-02T17:30:00Z",
+      "home_team_id": "89",
+      "away_team_id": "97",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-c9361775e6ab49b4aafe2a63bfd3884c",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:00.860030+00:00",
+      "raw_body_sha256": "e817671bbe808ec5a82441aea69f996f0bf0e3cdfaed5fbe3d2990914f820b5c",
+      "receipt_sha256": "df49b76fbb6737c9987df966e09c2b69900bc8ec003eb83e71a13f1b704cce26",
+      "extracted_decimal_prices": {
+        "home": 1.5882352941176472,
+        "away": 2.2
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "3e0a952798565b2334af5e2f74ef9c5c96e264ef4d766b365e737483cd92f8aa"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882748",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-02T17:30:00Z",
+      "home_team_id": "89",
+      "away_team_id": "97",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-c9361775e6ab49b4aafe2a63bfd3884c",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:00.860030+00:00",
+      "raw_body_sha256": "e817671bbe808ec5a82441aea69f996f0bf0e3cdfaed5fbe3d2990914f820b5c",
+      "receipt_sha256": "df49b76fbb6737c9987df966e09c2b69900bc8ec003eb83e71a13f1b704cce26",
+      "extracted_decimal_prices": {
+        "over": 1.606060606060606,
+        "under": 2.35
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "81127a384775c7e7c3c879a2b65590457f0fcd4d0e148a5b08130c8c9a8e71df"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882754",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "88",
+      "away_team_id": "83",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-c9361775e6ab49b4aafe2a63bfd3884c",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:00.860030+00:00",
+      "raw_body_sha256": "e817671bbe808ec5a82441aea69f996f0bf0e3cdfaed5fbe3d2990914f820b5c",
+      "receipt_sha256": "df49b76fbb6737c9987df966e09c2b69900bc8ec003eb83e71a13f1b704cce26",
+      "extracted_decimal_prices": {
+        "home": 12.0,
+        "draw": 8.0,
+        "away": 1.1904761904761905
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/3/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/3/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "3e2bd0a16e8b2e9a21074ba4d2d903c772247f6c8d43292e0a0ef4d0c406f157"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882754",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "88",
+      "away_team_id": "83",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-c9361775e6ab49b4aafe2a63bfd3884c",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:00.860030+00:00",
+      "raw_body_sha256": "e817671bbe808ec5a82441aea69f996f0bf0e3cdfaed5fbe3d2990914f820b5c",
+      "receipt_sha256": "df49b76fbb6737c9987df966e09c2b69900bc8ec003eb83e71a13f1b704cce26",
+      "extracted_decimal_prices": {
+        "home": 1.606060606060606,
+        "away": 2.2
+      },
+      "extracted_side_lines": {
+        "home": 2.5,
+        "away": -2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/3/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "ce875cc580bca0bb35c86669a7c330ddf164972be73495dd3874785a8c0719d5"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882754",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "88",
+      "away_team_id": "83",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-c9361775e6ab49b4aafe2a63bfd3884c",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:00.860030+00:00",
+      "raw_body_sha256": "e817671bbe808ec5a82441aea69f996f0bf0e3cdfaed5fbe3d2990914f820b5c",
+      "receipt_sha256": "df49b76fbb6737c9987df966e09c2b69900bc8ec003eb83e71a13f1b704cce26",
+      "extracted_decimal_prices": {
+        "over": 1.6666666666666665,
+        "under": 2.2
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/3/competitions/0/odds/0/total/over/close",
+        "under": "/events/3/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "3836ef9b58c6b90c43ca1e4e409867b101840024a5bbe325fb1e8e7eb387796c"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882747",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T13:00:00Z",
+      "home_team_id": "102",
+      "away_team_id": "243",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "home": 1.9090909090909092,
+        "draw": 3.95,
+        "away": 3.75
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "c3d7dc8f6814e77c777f0c41fe2a8d297d411020c7a67db471d4cf3a5aec3fb3"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882747",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T13:00:00Z",
+      "home_team_id": "102",
+      "away_team_id": "243",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "home": 1.8333333333333335,
+        "away": 1.8695652173913042
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "7ac31a9aa4dd92622dcfea5523deb0f422e0766669ed4ec527715c7572de93ef"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882747",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T13:00:00Z",
+      "home_team_id": "102",
+      "away_team_id": "243",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "over": 2.4,
+        "under": 1.5714285714285714
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "ca39513719f98877305b551a46100bc4de144db09bb7c7dcbcb4cead09bfa215"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882749",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T15:15:00Z",
+      "home_team_id": "86",
+      "away_team_id": "2922",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "home": 1.0833333333333333,
+        "draw": 12.0,
+        "away": 23.0
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "2257d8e741d694d6b7e0660591a69319b3cfb6901404fb0387c15c997b07ed05"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882749",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T15:15:00Z",
+      "home_team_id": "86",
+      "away_team_id": "2922",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "home": 1.7692307692307692,
+        "away": 1.9523809523809523
+      },
+      "extracted_side_lines": {
+        "home": -2.5,
+        "away": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "f9b88e4aed1d10db86d0054e369f7032097454fc11dc1e39793ea309af9ff4b0"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882749",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T15:15:00Z",
+      "home_team_id": "86",
+      "away_team_id": "2922",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "over": 1.8333333333333335,
+        "under": 1.9523809523809523
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "c3996016840dde75816f68f85ce1dcb5900b188c2a71d450125bd38f29e2fab1"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882751",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T17:30:00Z",
+      "home_team_id": "87",
+      "away_team_id": "93",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "home": 4.3,
+        "draw": 4.4,
+        "away": 1.7142857142857144
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/3/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/3/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "b35fa1c853309f97d1dd8dfe3cf18939b69a9a879aafeb057428cb8988f6c2e1"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882751",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T17:30:00Z",
+      "home_team_id": "87",
+      "away_team_id": "93",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "home": 2.1,
+        "away": 1.6451612903225805
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/3/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "761cc5b01f7e724fdf085f785d797f775939456bf1cb2d4c4abdeb42f670784b"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882751",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T17:30:00Z",
+      "home_team_id": "87",
+      "away_team_id": "93",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "over": 2.05,
+        "under": 1.7692307692307692
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/3/competitions/0/odds/0/total/over/close",
+        "under": "/events/3/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "c082c0ca1a334463abddd36490c30e4fab6a1c383339583408fb83124b1fa59c"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882752",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T17:30:00Z",
+      "home_team_id": "99",
+      "away_team_id": "3751",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "home": 2.5,
+        "draw": 3.6,
+        "away": 2.75
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "3417b992580c06485e6dc48bd91a0d9163ecd14df7bb6d2bdaea5e0351477f95"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882752",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T17:30:00Z",
+      "home_team_id": "99",
+      "away_team_id": "3751",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "home": 2.35,
+        "away": 1.526315789473684
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "281f124d07daea18ebeab0260a79a3469c1ebdecafa92f9db67f36bd890c350d"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882752",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T17:30:00Z",
+      "home_team_id": "99",
+      "away_team_id": "3751",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "over": 1.7142857142857144,
+        "under": 2.1
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "eb04d1a6d0231ad1546f1e123f54568e5d6570091d508e9e033a8a00fb120df7"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882755",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T20:00:00Z",
+      "home_team_id": "85",
+      "away_team_id": "90",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "home": 1.9523809523809523,
+        "draw": 3.5,
+        "away": 4.0
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/4/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/4/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/4/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "25ae566f3cc6b7b675faa620638170f65456e23557d084648a2887d5639e4fe5"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882755",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T20:00:00Z",
+      "home_team_id": "85",
+      "away_team_id": "90",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "home": 1.8333333333333335,
+        "away": 1.8333333333333335
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/4/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/4/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "11429854a6e344efaf130d87574e4175a68fd99836d47343695306d5cd24201d"
+    },
+    {
+      "fixture_id": "espn:esp.1:401882755",
+      "competition": "Spanish LALIGA",
+      "kickoff_utc": "2027-01-03T20:00:00Z",
+      "home_team_id": "85",
+      "away_team_id": "90",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-esp.1-59f41b5c32794c838c083125f9682002",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.041168+00:00",
+      "raw_body_sha256": "1e99ebad28843dd652e6d158c217432ada2ce6ab278ad7998809fcf36572d608",
+      "receipt_sha256": "d5db5e6b9c258832f35ec2d63e7f4808160ef52be32be812b3a93304772d3d19",
+      "extracted_decimal_prices": {
+        "over": 2.05,
+        "under": 1.7692307692307692
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/4/competitions/0/odds/0/total/over/close",
+        "under": "/events/4/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "c348a48831f140bd3681b30f4e618b75e81d49a64b91c4f24c1d2539b6e5a17e"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874986",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-02T19:45:00Z",
+      "home_team_id": "4007",
+      "away_team_id": "103",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-641e28d2236a431baa5ccc60b658a3e0",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.428160+00:00",
+      "raw_body_sha256": "56f4b84eae40e27877b136885f1d3d74b5853fefe09d7cfe9ef0175452cea7ba",
+      "receipt_sha256": "ac52cc6d604eed0a2e412e1228893ab876aac1c5a8eaf0bf886bb78594a9c9c2",
+      "extracted_decimal_prices": {
+        "home": 3.85,
+        "draw": 3.45,
+        "away": 1.8695652173913042
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/4/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/4/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/4/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "29a8a23393af168e12fbdf547807e2aaa40889594c0d174936dc78ced755fa0e"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874986",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-02T19:45:00Z",
+      "home_team_id": "4007",
+      "away_team_id": "103",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-641e28d2236a431baa5ccc60b658a3e0",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.428160+00:00",
+      "raw_body_sha256": "56f4b84eae40e27877b136885f1d3d74b5853fefe09d7cfe9ef0175452cea7ba",
+      "receipt_sha256": "ac52cc6d604eed0a2e412e1228893ab876aac1c5a8eaf0bf886bb78594a9c9c2",
+      "extracted_decimal_prices": {
+        "home": 1.8695652173913042,
+        "away": 1.8333333333333335
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/4/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/4/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "748b83d87a768410bd6724110a90eb7b3c0142b5a7f556e1fa4e16989cb2be9a"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874986",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-02T19:45:00Z",
+      "home_team_id": "4007",
+      "away_team_id": "103",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-641e28d2236a431baa5ccc60b658a3e0",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.428160+00:00",
+      "raw_body_sha256": "56f4b84eae40e27877b136885f1d3d74b5853fefe09d7cfe9ef0175452cea7ba",
+      "receipt_sha256": "ac52cc6d604eed0a2e412e1228893ab876aac1c5a8eaf0bf886bb78594a9c9c2",
+      "extracted_decimal_prices": {
+        "over": 1.8695652173913042,
+        "under": 1.9090909090909092
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/4/competitions/0/odds/0/total/over/close",
+        "under": "/events/4/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "9579fa1e19eab07b43da9c957a9729d9af1011d752dbc1e6b37e5d5ab2bab570"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875076",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-02T17:00:00Z",
+      "home_team_id": "104",
+      "away_team_id": "4057",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-641e28d2236a431baa5ccc60b658a3e0",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.428160+00:00",
+      "raw_body_sha256": "56f4b84eae40e27877b136885f1d3d74b5853fefe09d7cfe9ef0175452cea7ba",
+      "receipt_sha256": "ac52cc6d604eed0a2e412e1228893ab876aac1c5a8eaf0bf886bb78594a9c9c2",
+      "extracted_decimal_prices": {
+        "home": 1.3846153846153846,
+        "draw": 5.25,
+        "away": 5.75
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/3/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/3/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "42ca87e5731d2e3518c777e8a75953d7a0c3e8b218dd51d2e80c36bb8f22826b"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875076",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-02T17:00:00Z",
+      "home_team_id": "104",
+      "away_team_id": "4057",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-641e28d2236a431baa5ccc60b658a3e0",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.428160+00:00",
+      "raw_body_sha256": "56f4b84eae40e27877b136885f1d3d74b5853fefe09d7cfe9ef0175452cea7ba",
+      "receipt_sha256": "ac52cc6d604eed0a2e412e1228893ab876aac1c5a8eaf0bf886bb78594a9c9c2",
+      "extracted_decimal_prices": {
+        "home": 1.8695652173913042,
+        "away": 1.8333333333333335
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/3/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "4e49db245f5284c2735f4ece4f9e0081627ceedae5ea0b8409cdda10cf4b179b"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875076",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-02T17:00:00Z",
+      "home_team_id": "104",
+      "away_team_id": "4057",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-641e28d2236a431baa5ccc60b658a3e0",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.428160+00:00",
+      "raw_body_sha256": "56f4b84eae40e27877b136885f1d3d74b5853fefe09d7cfe9ef0175452cea7ba",
+      "receipt_sha256": "ac52cc6d604eed0a2e412e1228893ab876aac1c5a8eaf0bf886bb78594a9c9c2",
+      "extracted_decimal_prices": {
+        "over": 2.1,
+        "under": 1.7142857142857144
+      },
+      "extracted_side_lines": {
+        "over": 4.5,
+        "under": 4.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/3/competitions/0/odds/0/total/over/close",
+        "under": "/events/3/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "73d700ba048fbfeaea5486bd6dc24a7e04f791ef4eb35f0b897180ef3a3485d2"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874770",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "home_team_id": "118",
+      "away_team_id": "105",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "home": 3.25,
+        "draw": 3.55,
+        "away": 2.05
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "4354bc2b4e171c4b0b3b7dbe3297c758703035de601619e63821f8a1835b3cd5"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874770",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "home_team_id": "118",
+      "away_team_id": "105",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "home": 1.7407407407407407,
+        "away": 1.9523809523809523
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "7a6752687928c9ba90e99084738d925cc9c0dcf7edc1683fd61ab8ea64189874"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874770",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "home_team_id": "118",
+      "away_team_id": "105",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "over": 1.6451612903225805,
+        "under": 2.25
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "f889018ef9c9190411dc47ac1e77ed6b56a10638c2d863c6eccdc215616249fe"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874793",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T11:30:00Z",
+      "home_team_id": "110",
+      "away_team_id": "3997",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "home": 1.2222222222222223,
+        "draw": 6.5,
+        "away": 9.0
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "280320d89da27f0b35b188aaf86135ae4a4a759eb5d5848d99421bf50f91a240"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874793",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T11:30:00Z",
+      "home_team_id": "110",
+      "away_team_id": "3997",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "home": 1.606060606060606,
+        "away": 2.2
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "058a15a86454cd56a8d0307d36e4517dded00146c1b1f0e4118ff79c9682a638"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874793",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T11:30:00Z",
+      "home_team_id": "110",
+      "away_team_id": "3997",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "over": 1.8,
+        "under": 2.0
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "51fbaada720be62b7d7ddd07a2ad285e20bc16534ab7afea2a9c0ca54b5df4a7"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874830",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "home_team_id": "2572",
+      "away_team_id": "113",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "home": 1.2352941176470589,
+        "draw": 6.0,
+        "away": 9.5
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "dc7aaa143d383dd7e36f822e01b8defe14593e1d1f4e36ba4f5d64fa4c54a3d9"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874830",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "home_team_id": "2572",
+      "away_team_id": "113",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "home": 1.6896551724137931,
+        "away": 2.05
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "1e909d18a43d9b3a63490cb28cdbd85e76ab5b2528002384b5d62afe5d30af4b"
+    },
+    {
+      "fixture_id": "espn:ita.1:401874830",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "home_team_id": "2572",
+      "away_team_id": "113",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "over": 2.2,
+        "under": 1.6666666666666665
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "1fa5a81924be0a28b00924f19d92127bcfb3e37772e0d8abb3ae27adfa74009f"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875000",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T19:45:00Z",
+      "home_team_id": "107",
+      "away_team_id": "111",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "home": 3.85,
+        "draw": 3.3,
+        "away": 1.9523809523809523
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/4/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/4/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/4/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "ffd931209ff199fbc12e6a1e30c6f1be20fbfc6e3ba5a9144e04f1bbe3d161f4"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875000",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T19:45:00Z",
+      "home_team_id": "107",
+      "away_team_id": "111",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "home": 1.8,
+        "away": 1.9090909090909092
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/4/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/4/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "c257e3b7e6edc77d289710b3166391315d03b8f2cd5dbcb576c90ecfdb6f1c1a"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875000",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T19:45:00Z",
+      "home_team_id": "107",
+      "away_team_id": "111",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "over": 2.1,
+        "under": 1.7142857142857144
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/4/competitions/0/odds/0/total/over/close",
+        "under": "/events/4/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "a94a688d82f0c4131a207654939e5d321bfffe300bcb4b1c5be142a5a44212f7"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875020",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T17:00:00Z",
+      "home_team_id": "115",
+      "away_team_id": "114",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "home": 7.0,
+        "draw": 4.6,
+        "away": 1.392156862745098
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/3/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/3/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "0efe0a5a81f15de4922387c375b8df2acd6940aab76603598d86e47ec210d51a"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875020",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T17:00:00Z",
+      "home_team_id": "115",
+      "away_team_id": "114",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "home": 1.6666666666666665,
+        "away": 2.1
+      },
+      "extracted_side_lines": {
+        "home": 1.5,
+        "away": -1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/3/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "f200d774a29887204bad5654ed5c979f64556c6928a01f0d670c6a7445da6312"
+    },
+    {
+      "fixture_id": "espn:ita.1:401875020",
+      "competition": "Italian Serie A",
+      "kickoff_utc": "2027-01-03T17:00:00Z",
+      "home_team_id": "115",
+      "away_team_id": "114",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-ita.1-db355003d84247bbb641041be6d20114",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:01.573274+00:00",
+      "raw_body_sha256": "622466dc08f3acef318603068fb308861d2358a9027f5a74a9e1813a4405fc84",
+      "receipt_sha256": "432b2973032839dfe69e3e0fe978720a888f099fbb0b690a950bf50678990054",
+      "extracted_decimal_prices": {
+        "over": 1.6451612903225805,
+        "under": 2.2
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/3/competitions/0/odds/0/total/over/close",
+        "under": "/events/3/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "342be116625f7da8c6ed9ff72b27fbdffb61c356b4a50dc389398a9298516743"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876360",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "170",
+      "away_team_id": "169",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "home": 3.5,
+        "draw": 3.9,
+        "away": 1.9523809523809523
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/4/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/4/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/4/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "d455cc0073688039dc18be666b655361d30697833046f74cc0e30a050f12080f"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876360",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "170",
+      "away_team_id": "169",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "home": 1.8,
+        "away": 1.9090909090909092
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/4/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/4/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "962af5cdb1517b51115a9573c3b7e1be8ede95238e4d6acf913f002c06cc2bda"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876360",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "170",
+      "away_team_id": "169",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "over": 2.25,
+        "under": 1.625
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/4/competitions/0/odds/0/total/over/close",
+        "under": "/events/4/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "12568fb0962ad9f4a2f5dbd8be6a57f8bc9b14ad26c54e9eb47439084e7135c8"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876361",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "179",
+      "away_team_id": "7868",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "home": 1.5128205128205128,
+        "draw": 4.6,
+        "away": 6.0
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/3/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/3/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "54d715c4683957abf5cd7c1d90225bee7279d1397d954578f9047ae41c5e19f8"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876361",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "179",
+      "away_team_id": "7868",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "home": 2.25,
+        "away": 1.5714285714285714
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/3/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "5f95c86110d0f52216863d648ebb5b4a206e3909804ac0835761e2caf6f28bb8"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876361",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "179",
+      "away_team_id": "7868",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "over": 1.5882352941176472,
+        "under": 2.35
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/3/competitions/0/odds/0/total/over/close",
+        "under": "/events/3/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "294fa3f69165394446a86f582ab83fb75510989267f27fe92aebd30f7c951465"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876363",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "174",
+      "away_team_id": "2502",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "home": 2.05,
+        "draw": 3.6,
+        "away": 3.45
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "49a88c30a09c90364546e05e2723ebefabab7935decf7491a47f11e5b7484b25"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876363",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "174",
+      "away_team_id": "2502",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "home": 2.0,
+        "away": 1.7407407407407407
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "66b3340122ec2b6dad28a3924bfb32cf6d8c04f8c2192f571394ffe53382eae2"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876363",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "174",
+      "away_team_id": "2502",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "over": 1.7407407407407407,
+        "under": 2.05
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "0f6e394e9169da7f5952d99d8fe6de4b2bd49a4d73ad65a37236c2ea4d5f7e75"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876364",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "273",
+      "away_team_id": "172",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "home": 1.625,
+        "draw": 3.85,
+        "away": 5.75
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "48233225ee7b5927d1b328ac9b9386c125a44973cc47a8f37b33d22050e5a015"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876364",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "273",
+      "away_team_id": "172",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "home": 1.5882352941176472,
+        "away": 2.25
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "a9a8f67a79956d015d9cbf02967c48263a07c168f69eea11bf79f3c7559c2f33"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876364",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team_id": "273",
+      "away_team_id": "172",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "over": 2.0,
+        "under": 1.7692307692307692
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "5810f04031ffb794107a41ff8be3d3af11d5f9ce385e50637dee9609894f88c7"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876367",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T16:00:00Z",
+      "home_team_id": "6997",
+      "away_team_id": "176",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "home": 2.9,
+        "draw": 3.6,
+        "away": 2.35
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "b9c8848c5c4674660929289a14dcbe16f1a6dec59dede774dcf1ba72fbcd7e26"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876367",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T16:00:00Z",
+      "home_team_id": "6997",
+      "away_team_id": "176",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "home": 1.5714285714285714,
+        "away": 2.25
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "31a1fa41382208ee3bfed586cd57a8848d17ffbe36526b594cce6a6663c2168a"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876367",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-02T16:00:00Z",
+      "home_team_id": "6997",
+      "away_team_id": "176",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-67851a932a4947ff8f7374bbadbd8388",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.071947+00:00",
+      "raw_body_sha256": "6a113fcd549547d9d0e36fd72d8c13803333c235b62a0533777465ca4d4958bd",
+      "receipt_sha256": "62f9062d2fa53585190809679b6eaa97383395413e1e3e51b9befafd5f8e410d",
+      "extracted_decimal_prices": {
+        "over": 1.6666666666666665,
+        "under": 2.2
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "c482f8d94ab446bca33794b727191236c9ca79de69a7cf5c74150e24de7a8329"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876359",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-03T19:45:00Z",
+      "home_team_id": "175",
+      "away_team_id": "160",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-ee279b6e3a1747d1952a8e181c6226de",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.154249+00:00",
+      "raw_body_sha256": "893f521d72eb12d291bac3a0820049c39ee1736897ce39f4ee9d9d1fb20ac6ac",
+      "receipt_sha256": "a407abb8de554e1d7af4c57c555eab6325a4cb3ad11ae3da529c268d614d1fcd",
+      "extracted_decimal_prices": {
+        "home": 5.0,
+        "draw": 4.7,
+        "away": 1.5714285714285714
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/3/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/3/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "66489f10e507d31db21a952e34e2a48769ee70a0211767ea4a3b2fe673edc124"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876359",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-03T19:45:00Z",
+      "home_team_id": "175",
+      "away_team_id": "160",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-ee279b6e3a1747d1952a8e181c6226de",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.154249+00:00",
+      "raw_body_sha256": "893f521d72eb12d291bac3a0820049c39ee1736897ce39f4ee9d9d1fb20ac6ac",
+      "receipt_sha256": "a407abb8de554e1d7af4c57c555eab6325a4cb3ad11ae3da529c268d614d1fcd",
+      "extracted_decimal_prices": {
+        "home": 1.5405405405405406,
+        "away": 2.3
+      },
+      "extracted_side_lines": {
+        "home": 1.5,
+        "away": -1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/3/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/3/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "65dfee697c7e02fc33042cc5d4dd80d237ecf8cc7b433a2894cb01cbf6f991d8"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876359",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-03T19:45:00Z",
+      "home_team_id": "175",
+      "away_team_id": "160",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-ee279b6e3a1747d1952a8e181c6226de",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.154249+00:00",
+      "raw_body_sha256": "893f521d72eb12d291bac3a0820049c39ee1736897ce39f4ee9d9d1fb20ac6ac",
+      "receipt_sha256": "a407abb8de554e1d7af4c57c555eab6325a4cb3ad11ae3da529c268d614d1fcd",
+      "extracted_decimal_prices": {
+        "over": 1.9523809523809523,
+        "under": 1.8333333333333335
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/3/competitions/0/odds/0/total/over/close",
+        "under": "/events/3/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "536abe4cbb83b81e9ed8635f9447ae20d02d14228aa7a2aed018676d3c5ddb49"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876362",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-03T16:15:00Z",
+      "home_team_id": "6851",
+      "away_team_id": "3236",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-ee279b6e3a1747d1952a8e181c6226de",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.154249+00:00",
+      "raw_body_sha256": "893f521d72eb12d291bac3a0820049c39ee1736897ce39f4ee9d9d1fb20ac6ac",
+      "receipt_sha256": "a407abb8de554e1d7af4c57c555eab6325a4cb3ad11ae3da529c268d614d1fcd",
+      "extracted_decimal_prices": {
+        "home": 1.3448275862068966,
+        "draw": 5.5,
+        "away": 8.5
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/2/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/2/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "30da57ebcf3f5fcde184d8dbc6829cb64013d0793ab6c849a2d6364923b25712"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876362",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-03T16:15:00Z",
+      "home_team_id": "6851",
+      "away_team_id": "3236",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-ee279b6e3a1747d1952a8e181c6226de",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.154249+00:00",
+      "raw_body_sha256": "893f521d72eb12d291bac3a0820049c39ee1736897ce39f4ee9d9d1fb20ac6ac",
+      "receipt_sha256": "a407abb8de554e1d7af4c57c555eab6325a4cb3ad11ae3da529c268d614d1fcd",
+      "extracted_decimal_prices": {
+        "home": 1.9090909090909092,
+        "away": 1.8
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/2/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/2/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "e1fc190f722711d23ebc5b56718bee608d1173834e458c571e8fda37b6dae904"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876362",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-03T16:15:00Z",
+      "home_team_id": "6851",
+      "away_team_id": "3236",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-ee279b6e3a1747d1952a8e181c6226de",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.154249+00:00",
+      "raw_body_sha256": "893f521d72eb12d291bac3a0820049c39ee1736897ce39f4ee9d9d1fb20ac6ac",
+      "receipt_sha256": "a407abb8de554e1d7af4c57c555eab6325a4cb3ad11ae3da529c268d614d1fcd",
+      "extracted_decimal_prices": {
+        "over": 2.35,
+        "under": 1.5882352941176472
+      },
+      "extracted_side_lines": {
+        "over": 3.5,
+        "under": 3.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/2/competitions/0/odds/0/total/over/close",
+        "under": "/events/2/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "69e279800a6446b206de9eb049c702f4711061a3f8a2e4dd47efabfec3224851"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876365",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-03T16:15:00Z",
+      "home_team_id": "166",
+      "away_team_id": "180",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-ee279b6e3a1747d1952a8e181c6226de",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.154249+00:00",
+      "raw_body_sha256": "893f521d72eb12d291bac3a0820049c39ee1736897ce39f4ee9d9d1fb20ac6ac",
+      "receipt_sha256": "a407abb8de554e1d7af4c57c555eab6325a4cb3ad11ae3da529c268d614d1fcd",
+      "extracted_decimal_prices": {
+        "home": 1.9090909090909092,
+        "draw": 3.65,
+        "away": 4.0
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "c9f6433adb704bbc0b648fdcf5630cd8b8c7ad0a5222e420da8fc9a7483391b1"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876365",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-03T16:15:00Z",
+      "home_team_id": "166",
+      "away_team_id": "180",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-ee279b6e3a1747d1952a8e181c6226de",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.154249+00:00",
+      "raw_body_sha256": "893f521d72eb12d291bac3a0820049c39ee1736897ce39f4ee9d9d1fb20ac6ac",
+      "receipt_sha256": "a407abb8de554e1d7af4c57c555eab6325a4cb3ad11ae3da529c268d614d1fcd",
+      "extracted_decimal_prices": {
+        "home": 1.8333333333333335,
+        "away": 1.8695652173913042
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "990bc8825b6c18d109638f54621f88e0230613e062545084153a12960024ba96"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876365",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-03T16:15:00Z",
+      "home_team_id": "166",
+      "away_team_id": "180",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-ee279b6e3a1747d1952a8e181c6226de",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.154249+00:00",
+      "raw_body_sha256": "893f521d72eb12d291bac3a0820049c39ee1736897ce39f4ee9d9d1fb20ac6ac",
+      "receipt_sha256": "a407abb8de554e1d7af4c57c555eab6325a4cb3ad11ae3da529c268d614d1fcd",
+      "extracted_decimal_prices": {
+        "over": 1.8695652173913042,
+        "under": 1.9090909090909092
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "088240e38ace3f636b1d5b617455fc288fc61c021b8df73ed03f382a91d2138c"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876366",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "home_team_id": "2697",
+      "away_team_id": "167",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-ee279b6e3a1747d1952a8e181c6226de",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.154249+00:00",
+      "raw_body_sha256": "893f521d72eb12d291bac3a0820049c39ee1736897ce39f4ee9d9d1fb20ac6ac",
+      "receipt_sha256": "a407abb8de554e1d7af4c57c555eab6325a4cb3ad11ae3da529c268d614d1fcd",
+      "extracted_decimal_prices": {
+        "home": 3.8,
+        "draw": 3.55,
+        "away": 2.0
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "cf670ad9014bd0b031b80676e39211ca0c39261811f6d65118cba356d6e1e371"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876366",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "home_team_id": "2697",
+      "away_team_id": "167",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-ee279b6e3a1747d1952a8e181c6226de",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.154249+00:00",
+      "raw_body_sha256": "893f521d72eb12d291bac3a0820049c39ee1736897ce39f4ee9d9d1fb20ac6ac",
+      "receipt_sha256": "a407abb8de554e1d7af4c57c555eab6325a4cb3ad11ae3da529c268d614d1fcd",
+      "extracted_decimal_prices": {
+        "home": 1.8,
+        "away": 1.9090909090909092
+      },
+      "extracted_side_lines": {
+        "home": 0.5,
+        "away": -0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "1bbd8fe438725175c691488bcb6d48d2b7e8e385c353568c05acdaa8b36239ed"
+    },
+    {
+      "fixture_id": "espn:fra.1:401876366",
+      "competition": "French Ligue 1",
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "home_team_id": "2697",
+      "away_team_id": "167",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-fra.1-ee279b6e3a1747d1952a8e181c6226de",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.154249+00:00",
+      "raw_body_sha256": "893f521d72eb12d291bac3a0820049c39ee1736897ce39f4ee9d9d1fb20ac6ac",
+      "receipt_sha256": "a407abb8de554e1d7af4c57c555eab6325a4cb3ad11ae3da529c268d614d1fcd",
+      "extracted_decimal_prices": {
+        "over": 1.9090909090909092,
+        "under": 1.8695652173913042
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "dfd3f6009d8c0e469a1cddc5ab18b0c0380057d3bddb90d8af62716981881e86"
+    },
+    {
+      "fixture_id": "espn:por.1:401885340",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2027-01-02T20:30:00Z",
+      "home_team_id": "2250",
+      "away_team_id": "12215",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-6eec26f56d8a4a059aa5199fd3717743",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.593654+00:00",
+      "raw_body_sha256": "cb6b1a14ffeee992f5227a05bb26c4362629e3fcbccd47f48a64d1f2d8d1438f",
+      "receipt_sha256": "e239300db9ad404601e8b06fa91b6642242515b0dc16865f2db01a237c8ce05c",
+      "extracted_decimal_prices": {
+        "home": 1.3571428571428572,
+        "draw": 5.0,
+        "away": 8.0
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "7ac21a2679c3180c7db835f494b5bc500677d2a50efea392923d6f7caefadc7c"
+    },
+    {
+      "fixture_id": "espn:por.1:401885340",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2027-01-02T20:30:00Z",
+      "home_team_id": "2250",
+      "away_team_id": "12215",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-6eec26f56d8a4a059aa5199fd3717743",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.593654+00:00",
+      "raw_body_sha256": "cb6b1a14ffeee992f5227a05bb26c4362629e3fcbccd47f48a64d1f2d8d1438f",
+      "receipt_sha256": "e239300db9ad404601e8b06fa91b6642242515b0dc16865f2db01a237c8ce05c",
+      "extracted_decimal_prices": {
+        "home": 2.0,
+        "away": 1.7407407407407407
+      },
+      "extracted_side_lines": {
+        "home": -1.5,
+        "away": 1.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "89ebbafb20b905234e5d37b658a15edb74efb38fcf34fe0937d2d09a15483c8a"
+    },
+    {
+      "fixture_id": "espn:por.1:401885340",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2027-01-02T20:30:00Z",
+      "home_team_id": "2250",
+      "away_team_id": "12215",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-6eec26f56d8a4a059aa5199fd3717743",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.593654+00:00",
+      "raw_body_sha256": "cb6b1a14ffeee992f5227a05bb26c4362629e3fcbccd47f48a64d1f2d8d1438f",
+      "receipt_sha256": "e239300db9ad404601e8b06fa91b6642242515b0dc16865f2db01a237c8ce05c",
+      "extracted_decimal_prices": {
+        "over": 1.625,
+        "under": 2.2
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "38e92d4367a9a0f46408ee5423667cdcef7fe69e14ff6b9d523de49c9327aa66"
+    },
+    {
+      "fixture_id": "espn:por.1:401885349",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2027-01-03T20:30:00Z",
+      "home_team_id": "5309",
+      "away_team_id": "3822",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-20bb76dad8cc4e15b281f46d8df089f3",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.728988+00:00",
+      "raw_body_sha256": "5d94bfc02f1acf0c2f2f9ee88e0b6f31c2a7edbdeef50bc01444bbb0511de516",
+      "receipt_sha256": "c611a959906ec1779229e94bd9d3e90fa6ebf6df0aaa60241650884863cf469b",
+      "extracted_decimal_prices": {
+        "home": 1.5405405405405406,
+        "draw": 4.2,
+        "away": 5.5
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/1/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/1/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "6cc92832a844a6c6b18bba2093fc32ae4bdf584f7fa7dc3fb4ae2c597c328576"
+    },
+    {
+      "fixture_id": "espn:por.1:401885349",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2027-01-03T20:30:00Z",
+      "home_team_id": "5309",
+      "away_team_id": "3822",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-20bb76dad8cc4e15b281f46d8df089f3",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.728988+00:00",
+      "raw_body_sha256": "5d94bfc02f1acf0c2f2f9ee88e0b6f31c2a7edbdeef50bc01444bbb0511de516",
+      "receipt_sha256": "c611a959906ec1779229e94bd9d3e90fa6ebf6df0aaa60241650884863cf469b",
+      "extracted_decimal_prices": {
+        "home": 1.5,
+        "away": 2.35
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/1/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/1/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "082e36f01b84569d500869d0dcae88bbc3352aa780653ad722f3a3254d16e8d1"
+    },
+    {
+      "fixture_id": "espn:por.1:401885349",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2027-01-03T20:30:00Z",
+      "home_team_id": "5309",
+      "away_team_id": "3822",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-20bb76dad8cc4e15b281f46d8df089f3",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.728988+00:00",
+      "raw_body_sha256": "5d94bfc02f1acf0c2f2f9ee88e0b6f31c2a7edbdeef50bc01444bbb0511de516",
+      "receipt_sha256": "c611a959906ec1779229e94bd9d3e90fa6ebf6df0aaa60241650884863cf469b",
+      "extracted_decimal_prices": {
+        "over": 1.6666666666666665,
+        "under": 2.1
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/1/competitions/0/odds/0/total/over/close",
+        "under": "/events/1/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "60ea3f390f6788aab5579f603cf4d20a710bb3d6fbcc941ca042ff34d0d89f01"
+    },
+    {
+      "fixture_id": "espn:por.1:401885353",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2027-01-03T15:30:00Z",
+      "home_team_id": "3696",
+      "away_team_id": "21607",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-20bb76dad8cc4e15b281f46d8df089f3",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.728988+00:00",
+      "raw_body_sha256": "5d94bfc02f1acf0c2f2f9ee88e0b6f31c2a7edbdeef50bc01444bbb0511de516",
+      "receipt_sha256": "c611a959906ec1779229e94bd9d3e90fa6ebf6df0aaa60241650884863cf469b",
+      "extracted_decimal_prices": {
+        "home": 2.55,
+        "draw": 3.25,
+        "away": 2.7
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "198f11fae02e319b68fa160217019a864a02549b8c18b309351f3a4eb6533469"
+    },
+    {
+      "fixture_id": "espn:por.1:401885353",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2027-01-03T15:30:00Z",
+      "home_team_id": "3696",
+      "away_team_id": "21607",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-20bb76dad8cc4e15b281f46d8df089f3",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.728988+00:00",
+      "raw_body_sha256": "5d94bfc02f1acf0c2f2f9ee88e0b6f31c2a7edbdeef50bc01444bbb0511de516",
+      "receipt_sha256": "c611a959906ec1779229e94bd9d3e90fa6ebf6df0aaa60241650884863cf469b",
+      "extracted_decimal_prices": {
+        "home": 2.4,
+        "away": 1.4761904761904763
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "aeb80eb868421a6e04d334ee3ff58bf269c6754745baaa12aad0ead88b1f9f32"
+    },
+    {
+      "fixture_id": "espn:por.1:401885353",
+      "competition": "Portuguese Primeira Liga",
+      "kickoff_utc": "2027-01-03T15:30:00Z",
+      "home_team_id": "3696",
+      "away_team_id": "21607",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-por.1-20bb76dad8cc4e15b281f46d8df089f3",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:02.728988+00:00",
+      "raw_body_sha256": "5d94bfc02f1acf0c2f2f9ee88e0b6f31c2a7edbdeef50bc01444bbb0511de516",
+      "receipt_sha256": "c611a959906ec1779229e94bd9d3e90fa6ebf6df0aaa60241650884863cf469b",
+      "extracted_decimal_prices": {
+        "over": 2.0,
+        "under": 1.7142857142857144
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "10095cde8f081d9a80a078fa2b7003315bc1f82cae4870adcad79184eb7b214a"
+    },
+    {
+      "fixture_id": "espn:aus.1:401892105",
+      "competition": "Australian A-League Men",
+      "kickoff_utc": "2027-01-03T06:00:00Z",
+      "home_team_id": "5328",
+      "away_team_id": "5322",
+      "market_type": "moneyline",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-aus.1-46ed11bc8ed242328e1499456588850d",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:03.737877+00:00",
+      "raw_body_sha256": "d0232e24b1f2046cd3553f7819bb2d6d4a522a5e89ec7b603cdc20092c6d55c7",
+      "receipt_sha256": "0ecee0ac6b7e3241b03d730695d527b5db2cb358c073d1454bdeba398fe7a03f",
+      "extracted_decimal_prices": {
+        "home": 1.7407407407407407,
+        "draw": 3.95,
+        "away": 4.4
+      },
+      "extracted_side_lines": null,
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/moneyline/home/close",
+        "draw": "/events/0/competitions/0/odds/0/moneyline/draw/close",
+        "away": "/events/0/competitions/0/odds/0/moneyline/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "4920493dd259dd6dcbafbe7a595e255284c954c9b336a252d03faae5884ff8d8"
+    },
+    {
+      "fixture_id": "espn:aus.1:401892105",
+      "competition": "Australian A-League Men",
+      "kickoff_utc": "2027-01-03T06:00:00Z",
+      "home_team_id": "5328",
+      "away_team_id": "5322",
+      "market_type": "pointSpread",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-aus.1-46ed11bc8ed242328e1499456588850d",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:03.737877+00:00",
+      "raw_body_sha256": "d0232e24b1f2046cd3553f7819bb2d6d4a522a5e89ec7b603cdc20092c6d55c7",
+      "receipt_sha256": "0ecee0ac6b7e3241b03d730695d527b5db2cb358c073d1454bdeba398fe7a03f",
+      "extracted_decimal_prices": {
+        "home": 1.6896551724137931,
+        "away": 2.05
+      },
+      "extracted_side_lines": {
+        "home": -0.5,
+        "away": 0.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "home": "/events/0/competitions/0/odds/0/pointSpread/home/close",
+        "away": "/events/0/competitions/0/odds/0/pointSpread/away/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "eccb997fd04b0553859ffa042b7263d4ce9843759bc2caef9a4d15154e1aed2f"
+    },
+    {
+      "fixture_id": "espn:aus.1:401892105",
+      "competition": "Australian A-League Men",
+      "kickoff_utc": "2027-01-03T06:00:00Z",
+      "home_team_id": "5328",
+      "away_team_id": "5322",
+      "market_type": "total",
+      "bookmaker_provider_id": "100",
+      "bookmaker_provider_name": "DraftKings",
+      "provider_source": "ESPN_SCOREBOARD_SINGLE_AGGREGATOR",
+      "capture_dir": "captures/espn-aus.1-46ed11bc8ed242328e1499456588850d",
+      "capture_retrieved_at_utc": "2027-01-02T15:20:03.737877+00:00",
+      "raw_body_sha256": "d0232e24b1f2046cd3553f7819bb2d6d4a522a5e89ec7b603cdc20092c6d55c7",
+      "receipt_sha256": "0ecee0ac6b7e3241b03d730695d527b5db2cb358c073d1454bdeba398fe7a03f",
+      "extracted_decimal_prices": {
+        "over": 1.6896551724137931,
+        "under": 2.1
+      },
+      "extracted_side_lines": {
+        "over": 2.5,
+        "under": 2.5
+      },
+      "original_json_field_label": "close",
+      "original_quote_pointers": {
+        "over": "/events/0/competitions/0/odds/0/total/over/close",
+        "under": "/events/0/competitions/0/odds/0/total/under/close"
+      },
+      "publisher_observed_at_utc": null,
+      "period_verified": false,
+      "opening_or_closing_verified": false,
+      "independent_bookmaker_source_verified": false,
+      "production_eligible": false,
+      "observation_sha256": "4c324a08651e0ea458c726412395f20b01fcd09aed6105d7ff4f8796ad04e021"
     }
   ],
   "source_timestamp_semantics": "LOCAL_CAPTURE_TIME_NOT_BOOKMAKER_QUOTE_TIME",
